@@ -1,0 +1,108 @@
+#!/usr/bin/env python3
+"""Pre-build checks that don't need Xcode. Run: python3 tools/check.py
+
+- every content_<lang>.json matches the model in Models/Content.swift
+- quiz answers are in range, ids are unique, module references exist
+- unit tokens are well formed ({temp:N}, {cm:N}, {m:N}, ranges with '-')
+- every localisation key used in Swift exists in tools/ui_strings/en.txt
+- every UI language has every key (delegates to gen_strings.py)
+"""
+import glob
+import json
+import os
+import re
+import subprocess
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+APP = os.path.join(ROOT, "SkipperFirstAid")
+errors = []
+TOKEN = re.compile(r"\{[^}]*\}")
+VALID_TOKEN = re.compile(r"^\{(temp|cm|m):[0-9.]+(-[0-9.]+)?\}$")
+
+
+def need(obj, keys, where):
+    for k, t in keys.items():
+        if k not in obj:
+            errors.append(f"{where}: missing '{k}'")
+        elif not isinstance(obj[k], t):
+            errors.append(f"{where}: '{k}' should be {t.__name__}")
+
+
+def scan_tokens(text, where):
+    for tok in TOKEN.findall(text):
+        if not VALID_TOKEN.match(tok):
+            errors.append(f"{where}: bad unit token {tok}")
+
+
+def walk_strings(obj, where):
+    if isinstance(obj, str):
+        scan_tokens(obj, where)
+    elif isinstance(obj, list):
+        for i, v in enumerate(obj):
+            walk_strings(v, f"{where}[{i}]")
+    elif isinstance(obj, dict):
+        for k, v in obj.items():
+            walk_strings(v, f"{where}.{k}")
+
+
+for path in sorted(glob.glob(os.path.join(APP, "Resources", "content_*.json"))):
+    name = os.path.basename(path)
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+    need(data, {"version": int, "modules": list, "questions": list, "quickReference": list}, name)
+    ids, module_ids = set(), set()
+    for m in data["modules"]:
+        need(m, {"id": str, "title": str, "summary": str, "symbol": str, "lessons": list}, f"{name}:{m.get('id')}")
+        module_ids.add(m["id"])
+        for l in m["lessons"]:
+            need(l, {"id": str, "title": str, "steps": list}, f"{name}:{l.get('id')}")
+            if l["id"] in ids:
+                errors.append(f"{name}: duplicate lesson id {l['id']}")
+            ids.add(l["id"])
+            for s in l["steps"]:
+                need(s, {"title": str, "body": str}, f"{name}:{l['id']} step")
+            for kf in l.get("keyFacts", []) or []:
+                need(kf, {"value": str, "label": str}, f"{name}:{l['id']} keyFact")
+            if l.get("callout"):
+                need(l["callout"], {"title": str, "body": str}, f"{name}:{l['id']} callout")
+    qids = set()
+    for q in data["questions"]:
+        need(q, {"id": str, "module": str, "prompt": str, "options": list, "answer": int, "explanation": str}, f"{name}:{q.get('id')}")
+        if q["id"] in qids:
+            errors.append(f"{name}: duplicate question id {q['id']}")
+        qids.add(q["id"])
+        if q["module"] not in module_ids:
+            errors.append(f"{name}:{q['id']} unknown module {q['module']}")
+        if not 0 <= q["answer"] < len(q["options"]):
+            errors.append(f"{name}:{q['id']} answer out of range")
+    for c in data["quickReference"]:
+        need(c, {"id": str, "title": str, "symbol": str, "points": list}, f"{name}:{c.get('id')}")
+    walk_strings(data, name)
+    print(f"{name}: {len(data['modules'])} modules, {len(ids)} lessons, {len(qids)} questions, {len(data['quickReference'])} quick-ref cards")
+
+# Localisation keys used in Swift
+with open(os.path.join(ROOT, "tools", "ui_strings", "en.txt"), encoding="utf-8") as f:
+    keys = {line.split(" = ", 1)[0] for line in f if " = " in line}
+key_re = re.compile(r'"((?:tab|badge|welcome|home|module|status|learn|lesson|content|quiz|quickRef|about|settings|common)\.[A-Za-z0-9.]+)((?: \\\([^)]*\)\)?)*)"')
+for swift in glob.glob(os.path.join(APP, "**", "*.swift"), recursive=True):
+    with open(swift, encoding="utf-8") as f:
+        src = f.read()
+    # Accessibility identifiers (used by UI tests) and launch-argument keys are not UI strings.
+    src = re.sub(r'accessibilityIdentifier\("[^"]*"\)', "", src)
+    for m in key_re.finditer(src):
+        base, interp = m.group(1), m.group(2)
+        n = interp.count("\\(")
+        key = base + " %lld" * n
+        if key not in keys:
+            errors.append(f"{os.path.relpath(swift, ROOT)}: key '{key}' not in en.txt")
+
+r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "gen_strings.py")], capture_output=True, text=True)
+print(r.stdout.strip())
+if r.returncode:
+    errors.append(r.stderr.strip() or r.stdout.strip())
+
+if errors:
+    print("\nFAILED:\n" + "\n".join(errors))
+    sys.exit(1)
+print("All checks passed.")

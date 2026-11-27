@@ -1,0 +1,511 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXFileReference section */
+		F1A1D0000000000000000001 /* SkipperFirstAid.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SkipperFirstAid.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F1A1D0000000000000000101 /* SkipperFirstAidTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SkipperFirstAidTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F1A1D0000000000000000201 /* SkipperFirstAidUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SkipperFirstAidUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F1A1D0000000000000000002 /* SkipperFirstAid */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SkipperFirstAid;
+			sourceTree = "<group>";
+		};
+		F1A1D0000000000000000102 /* SkipperFirstAidTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SkipperFirstAidTests;
+			sourceTree = "<group>";
+		};
+		F1A1D0000000000000000202 /* SkipperFirstAidUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SkipperFirstAidUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F1A1D0000000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F1A1D0000000000000000103 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F1A1D0000000000000000203 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F1A1D0000000000000000004 = {
+			isa = PBXGroup;
+			children = (
+				F1A1D0000000000000000002 /* SkipperFirstAid */,
+				F1A1D0000000000000000102 /* SkipperFirstAidTests */,
+				F1A1D0000000000000000202 /* SkipperFirstAidUITests */,
+				F1A1D0000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F1A1D0000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F1A1D0000000000000000001 /* SkipperFirstAid.app */,
+				F1A1D0000000000000000101 /* SkipperFirstAidTests.xctest */,
+				F1A1D0000000000000000201 /* SkipperFirstAidUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F1A1D0000000000000000006 /* SkipperFirstAid */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1A1D0000000000000000007 /* Build configuration list for PBXNativeTarget "SkipperFirstAid" */;
+			buildPhases = (
+				F1A1D0000000000000000008 /* Sources */,
+				F1A1D0000000000000000003 /* Frameworks */,
+				F1A1D0000000000000000009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F1A1D0000000000000000002 /* SkipperFirstAid */,
+			);
+			name = SkipperFirstAid;
+			packageProductDependencies = (
+			);
+			productName = SkipperFirstAid;
+			productReference = F1A1D0000000000000000001 /* SkipperFirstAid.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F1A1D0000000000000000106 /* SkipperFirstAidTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1A1D0000000000000000107 /* Build configuration list for PBXNativeTarget "SkipperFirstAidTests" */;
+			buildPhases = (
+				F1A1D0000000000000000104 /* Sources */,
+				F1A1D0000000000000000103 /* Frameworks */,
+				F1A1D0000000000000000105 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F1A1D000000000000000010A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F1A1D0000000000000000102 /* SkipperFirstAidTests */,
+			);
+			name = SkipperFirstAidTests;
+			packageProductDependencies = (
+			);
+			productName = SkipperFirstAidTests;
+			productReference = F1A1D0000000000000000101 /* SkipperFirstAidTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F1A1D0000000000000000206 /* SkipperFirstAidUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1A1D0000000000000000207 /* Build configuration list for PBXNativeTarget "SkipperFirstAidUITests" */;
+			buildPhases = (
+				F1A1D0000000000000000204 /* Sources */,
+				F1A1D0000000000000000203 /* Frameworks */,
+				F1A1D0000000000000000205 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F1A1D000000000000000020A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F1A1D0000000000000000202 /* SkipperFirstAidUITests */,
+			);
+			name = SkipperFirstAidUITests;
+			packageProductDependencies = (
+			);
+			productName = SkipperFirstAidUITests;
+			productReference = F1A1D0000000000000000201 /* SkipperFirstAidUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F1A1D000000000000000000A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					F1A1D0000000000000000006 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					F1A1D0000000000000000106 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = F1A1D0000000000000000006;
+					};
+					F1A1D0000000000000000206 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = F1A1D0000000000000000006;
+					};
+				};
+			};
+			buildConfigurationList = F1A1D000000000000000000B /* Build configuration list for PBXProject "SkipperFirstAid" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				el,
+				es,
+				it,
+				fr,
+				"pt-PT",
+				de,
+				nl,
+				pl,
+				ru,
+				sr,
+				da,
+				sv,
+				nb,
+				fi,
+				ar,
+			);
+			mainGroup = F1A1D0000000000000000004;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F1A1D0000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F1A1D0000000000000000006 /* SkipperFirstAid */,
+				F1A1D0000000000000000106 /* SkipperFirstAidTests */,
+				F1A1D0000000000000000206 /* SkipperFirstAidUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F1A1D0000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F1A1D0000000000000000105 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F1A1D0000000000000000205 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F1A1D0000000000000000008 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F1A1D0000000000000000104 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F1A1D0000000000000000204 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXContainerItemProxy section */
+		F1A1D000000000000000010B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F1A1D000000000000000000A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F1A1D0000000000000000006;
+			remoteInfo = SkipperFirstAid;
+		};
+		F1A1D000000000000000020B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F1A1D000000000000000000A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F1A1D0000000000000000006;
+			remoteInfo = SkipperFirstAid;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXTargetDependency section */
+		F1A1D000000000000000010A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F1A1D0000000000000000006 /* SkipperFirstAid */;
+			targetProxy = F1A1D000000000000000010B /* PBXContainerItemProxy */;
+		};
+		F1A1D000000000000000020A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F1A1D0000000000000000006 /* SkipperFirstAid */;
+			targetProxy = F1A1D000000000000000020B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F1A1D000000000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = NO;
+				SDKROOT = iphoneos;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F1A1D000000000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = NO;
+				SDKROOT = iphoneos;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F1A1D000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 6Q7HCLY6C6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Skipper Aid";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.meltemiapps.skipperfirstaid;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F1A1D000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 6Q7HCLY6C6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Skipper Aid";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.meltemiapps.skipperfirstaid;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F1A1D0000000000000000108 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 6Q7HCLY6C6;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.meltemiapps.skipperfirstaid.tests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SkipperFirstAid.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SkipperFirstAid";
+			};
+			name = Debug;
+		};
+		F1A1D0000000000000000109 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 6Q7HCLY6C6;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.meltemiapps.skipperfirstaid.tests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SkipperFirstAid.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SkipperFirstAid";
+			};
+			name = Release;
+		};
+		F1A1D0000000000000000208 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 6Q7HCLY6C6;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				PRODUCT_BUNDLE_IDENTIFIER = com.meltemiapps.skipperfirstaid.uitests;
+				TEST_TARGET_NAME = SkipperFirstAid;
+			};
+			name = Debug;
+		};
+		F1A1D0000000000000000209 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 6Q7HCLY6C6;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				PRODUCT_BUNDLE_IDENTIFIER = com.meltemiapps.skipperfirstaid.uitests;
+				TEST_TARGET_NAME = SkipperFirstAid;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F1A1D000000000000000000B /* Build configuration list for PBXProject "SkipperFirstAid" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1A1D000000000000000000C /* Debug */,
+				F1A1D000000000000000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F1A1D0000000000000000007 /* Build configuration list for PBXNativeTarget "SkipperFirstAid" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1A1D000000000000000000E /* Debug */,
+				F1A1D000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F1A1D0000000000000000107 /* Build configuration list for PBXNativeTarget "SkipperFirstAidTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1A1D0000000000000000108 /* Debug */,
+				F1A1D0000000000000000109 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F1A1D0000000000000000207 /* Build configuration list for PBXNativeTarget "SkipperFirstAidUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1A1D0000000000000000208 /* Debug */,
+				F1A1D0000000000000000209 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F1A1D000000000000000000A /* Project object */;
+}

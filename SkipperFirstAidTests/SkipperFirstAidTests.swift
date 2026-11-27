@@ -1,0 +1,220 @@
+import XCTest
+import UIKit
+@testable import SkipperFirstAid
+
+final class UnitFormatterTests: XCTestCase {
+    private let uk = Locale(identifier: "en_GB")
+    private let us = Locale(identifier: "en_US")
+
+    private func formatter(_ t: TemperaturePreference, _ l: LengthPreference, _ locale: Locale? = nil) -> UnitFormatter {
+        UnitFormatter(temperature: t, length: l, locale: locale ?? uk)
+    }
+
+    func testCelsiusAndFahrenheit() {
+        XCTAssertEqual(formatter(.celsius, .metric).render("{temp:35}"), "35\u{00A0}°C")
+        XCTAssertEqual(formatter(.fahrenheit, .metric).render("{temp:35}"), "95\u{00A0}°F")
+        XCTAssertEqual(formatter(.fahrenheit, .metric).render("{temp:0}"), "32\u{00A0}°F")
+        XCTAssertEqual(formatter(.fahrenheit, .metric).render("{temp:37.5}"), "100\u{00A0}°F") // 99.5 rounds half to even
+    }
+
+    func testTemperatureRange() {
+        XCTAssertEqual(formatter(.celsius, .metric).render("{temp:32-35}"), "32–35\u{00A0}°C")
+        XCTAssertEqual(formatter(.fahrenheit, .metric).render("{temp:10-15}"), "50–59\u{00A0}°F")
+    }
+
+    func testCentimetresAndInches() {
+        XCTAssertEqual(formatter(.celsius, .metric).render("{cm:5-6}"), "5–6\u{00A0}cm")
+        XCTAssertEqual(formatter(.celsius, .imperial).render("{cm:5-6}"), "2–2.4\u{00A0}in")
+        XCTAssertEqual(formatter(.celsius, .imperial).render("{cm:2.54}"), "1\u{00A0}in")
+    }
+
+    func testMetresAndFeet() {
+        XCTAssertEqual(formatter(.celsius, .metric).render("{m:2}"), "2\u{00A0}m")
+        XCTAssertEqual(formatter(.celsius, .imperial).render("{m:2}"), "7\u{00A0}ft")
+    }
+
+    func testTokenParsingInSentence() {
+        let text = "Press {cm:5-6} deep; cool for 20 minutes below {temp:20}. Keep {m:2} apart."
+        XCTAssertEqual(formatter(.celsius, .metric).render(text),
+                       "Press 5–6\u{00A0}cm deep; cool for 20 minutes below 20\u{00A0}°C. Keep 2\u{00A0}m apart.")
+        XCTAssertEqual(formatter(.fahrenheit, .imperial).render(text),
+                       "Press 2–2.4\u{00A0}in deep; cool for 20 minutes below 68\u{00A0}°F. Keep 7\u{00A0}ft apart.")
+    }
+
+    func testTextWithoutTokensIsUnchanged() {
+        let text = "Call 112 or 999 {not a token} {km:5}"
+        XCTAssertEqual(formatter(.fahrenheit, .imperial).render(text), text)
+    }
+
+    func testAutomaticFollowsRegion() {
+        XCTAssertEqual(formatter(.automatic, .automatic, uk).render("{temp:35} {cm:5}"), "35\u{00A0}°C 5\u{00A0}cm")
+        XCTAssertEqual(formatter(.automatic, .automatic, us).render("{temp:35} {cm:5}"), "95\u{00A0}°F 2\u{00A0}in")
+    }
+
+    func testLocaleDecimalSeparator() {
+        let de = UnitFormatter(temperature: .celsius, length: .imperial, locale: Locale(identifier: "de_DE"))
+        XCTAssertEqual(de.render("{cm:6}"), "2,4\u{00A0}in")
+    }
+}
+
+final class ProgressStoreTests: XCTestCase {
+    private var defaults: UserDefaults!
+    private var suite: String!
+
+    override func setUp() {
+        suite = "ProgressStoreTests.\(UUID().uuidString)"
+        defaults = UserDefaults(suiteName: suite)
+    }
+
+    override func tearDown() {
+        defaults.removePersistentDomain(forName: suite)
+    }
+
+    private func lesson(_ id: String) -> Lesson {
+        Lesson(id: id, title: id, intro: nil, keyFacts: nil, steps: [], callout: nil)
+    }
+
+    private func module(_ id: String, _ lessons: [Lesson]) -> Module {
+        Module(id: id, title: id, summary: "", symbol: "book", lessons: lessons)
+    }
+
+    func testSaveAndLoad() {
+        let a = lesson("a"), b = lesson("b")
+        let store = ProgressStore(defaults: defaults)
+        XCTAssertFalse(store.isComplete(a))
+        store.setComplete(a, true)
+        store.setComplete(b, true)
+        store.setComplete(b, false)
+
+        let reloaded = ProgressStore(defaults: defaults)
+        XCTAssertTrue(reloaded.isComplete(a))
+        XCTAssertFalse(reloaded.isComplete(b))
+        XCTAssertEqual(reloaded.completed, ["a"])
+    }
+
+    func testReset() {
+        let store = ProgressStore(defaults: defaults)
+        store.setComplete(lesson("a"), true)
+        store.reset()
+        XCTAssertTrue(store.completed.isEmpty)
+        XCTAssertTrue(ProgressStore(defaults: defaults).completed.isEmpty)
+    }
+
+    func testModuleStateAndNextLesson() {
+        let l1 = lesson("1"), l2 = lesson("2"), l3 = lesson("3")
+        let m1 = module("m1", [l1, l2]), m2 = module("m2", [l3])
+        let store = ProgressStore(defaults: defaults)
+        XCTAssertEqual(store.state(of: m1), .notStarted)
+        XCTAssertEqual(store.nextLesson(in: [m1, m2])?.1, l1)
+
+        store.setComplete(l1, true)
+        XCTAssertEqual(store.state(of: m1), .inProgress)
+        XCTAssertEqual(store.nextLesson(in: [m1, m2])?.1, l2)
+
+        store.setComplete(l2, true)
+        XCTAssertEqual(store.state(of: m1), .done)
+        XCTAssertEqual(store.completedModules(in: [m1, m2]), 1)
+        XCTAssertEqual(store.completedLessons(in: [m1, m2]), 2)
+        XCTAssertEqual(store.nextLesson(in: [m1, m2])?.1, l3)
+
+        store.setComplete(l3, true)
+        XCTAssertNil(store.nextLesson(in: [m1, m2]))
+    }
+}
+
+final class QuizSessionTests: XCTestCase {
+    private func question(_ id: String, answer: Int) -> Question {
+        Question(id: id, module: "m", prompt: id, options: ["A", "B", "C"], answer: answer, explanation: "")
+    }
+
+    func testScoringCountsOnlyCorrectFirstAnswers() {
+        var quiz = QuizSession(questions: [question("q1", answer: 0), question("q2", answer: 2), question("q3", answer: 1)])
+        XCTAssertEqual(quiz.pick(0), true)
+        XCTAssertNil(quiz.pick(1), "a second answer to the same question is ignored")
+        XCTAssertEqual(quiz.score, 1)
+        quiz.advance()
+
+        XCTAssertEqual(quiz.pick(1), false)
+        quiz.advance()
+
+        XCTAssertTrue(quiz.isLastQuestion)
+        XCTAssertEqual(quiz.pick(1), true)
+        XCTAssertFalse(quiz.finished)
+        quiz.advance()
+
+        XCTAssertTrue(quiz.finished)
+        XCTAssertNil(quiz.current)
+        XCTAssertEqual(quiz.score, 2)
+        XCTAssertNil(quiz.pick(0), "no answers after the quiz has finished")
+    }
+
+    func testCannotAdvanceWithoutAnswering() {
+        var quiz = QuizSession(questions: [question("q1", answer: 0), question("q2", answer: 0)])
+        quiz.advance()
+        XCTAssertEqual(quiz.index, 0)
+        XCTAssertFalse(quiz.hasAnswered)
+    }
+
+    func testPoolIsLimitedAndShuffled() {
+        let pool = (0..<20).map { question("q\($0)", answer: 0) }
+        var rng = SeededGenerator(seed: 42)
+        let quiz = QuizSession(pool: pool, limit: 10, using: &rng)
+        XCTAssertEqual(quiz.questions.count, 10)
+        XCTAssertEqual(Set(quiz.questions.map(\.id)).count, 10)
+        XCTAssertTrue(Set(quiz.questions).isSubset(of: Set(pool)))
+        XCTAssertEqual(QuizSession(pool: pool, limit: nil).questions.count, 20)
+    }
+
+    func testEmptyQuiz() {
+        var quiz = QuizSession(questions: [])
+        XCTAssertNil(quiz.current)
+        XCTAssertNil(quiz.pick(0))
+        XCTAssertEqual(quiz.score, 0)
+    }
+}
+
+final class ContentTests: XCTestCase {
+    /// Every bundled content file decodes, and English has the published course size.
+    func testBundledContentDecodes() throws {
+        let bundle = Bundle(for: ProgressStore.self)
+        let urls = try XCTUnwrap(bundle.urls(forResourcesWithExtension: "json", subdirectory: nil))
+            .filter { $0.lastPathComponent.hasPrefix("content_") }
+        XCTAssertFalse(urls.isEmpty)
+        for url in urls {
+            let content = try JSONDecoder().decode(CourseContent.self, from: Data(contentsOf: url))
+            let moduleIDs = Set(content.modules.map(\.id))
+            for q in content.questions {
+                XCTAssertTrue(moduleIDs.contains(q.module), "\(q.id) points at unknown module")
+                XCTAssertTrue(q.options.indices.contains(q.answer), "\(q.id) answer out of range")
+            }
+        }
+        let english = ContentStore(bundle: bundle)
+        XCTAssertEqual(english.modules.count, 10)
+        XCTAssertEqual(english.totalLessons, 21)
+        XCTAssertEqual(english.content.questions.count, 31)
+        XCTAssertEqual(english.content.quickReference.count, 9)
+        XCTAssertEqual(english.content.version, 2)
+    }
+
+    /// Every SF Symbol named in the content exists on this OS.
+    func testContentSymbolsExist() {
+        let english = ContentStore(bundle: Bundle(for: ProgressStore.self))
+        let symbols = english.modules.map(\.symbol) + english.content.quickReference.map(\.symbol)
+        for name in symbols {
+            XCTAssertNotNil(UIImage(systemName: name), "Missing SF Symbol: \(name)")
+        }
+    }
+}
+
+/// Small deterministic generator so shuffles are repeatable in tests.
+struct SeededGenerator: RandomNumberGenerator {
+    private var state: UInt64
+    init(seed: UInt64) { state = seed }
+    mutating func next() -> UInt64 {
+        state &+= 0x9E3779B97F4A7C15
+        var z = state
+        z = (z ^ (z >> 30)) &* 0xBF58476D1CE4E5B9
+        z = (z ^ (z >> 27)) &* 0x94D049BB133111EB
+        return z ^ (z >> 31)
+    }
+}

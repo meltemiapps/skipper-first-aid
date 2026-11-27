@@ -1,0 +1,40 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Local signing / secrets – never commit
+*.mobileprovision
+*.p12
+*.cer
+Local.xcconfig
+Review/
+
+# Private, never published
+SHIP_REPORT.md
+CLAUDE.md
+ExportOptions.plist
+tools/make_review_pdf.py
+.playwright-mcp/
+*.xcarchive
+*.p8
+.env

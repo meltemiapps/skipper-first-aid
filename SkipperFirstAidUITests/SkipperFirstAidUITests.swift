@@ -1,0 +1,147 @@
+import XCTest
+
+/// Walks the main journey in four languages (including Arabic, right to left)
+/// and checks the "unofficial" labelling on Welcome, Home and About.
+final class SkipperFirstAidUITests: XCTestCase {
+    /// Language code and the word for "unofficial" as it appears in that language's badges.
+    private let languages: [(code: String, unofficial: String)] = [
+        ("en", "UNOFFICIAL"),
+        ("el", "ΑΝΕΠΙΣΗΜ"),
+        ("de", "INOFFIZIELL"),
+        ("ar", "غير رسمي"),
+    ]
+
+    override func setUp() {
+        continueAfterFailure = false
+    }
+
+    func testJourneyEnglish() { journey(languages[0]) }
+    func testJourneyGreek() { journey(languages[1]) }
+    func testJourneyGerman() { journey(languages[2]) }
+    func testJourneyArabic() { journey(languages[3]) }
+
+    /// Learn tab: pick a module and a lesson in the split view (side by side on iPad,
+    /// a pushed stack on iPhone) and check the lesson opens.
+    func testLearnSplitView() {
+        let app = launch("en")
+        acceptDisclaimers(app)
+        // iPhone shows a bottom tab bar; iPad (iOS 18+) shows tabs along the top, with a different element type.
+        let learnTab = app.descendants(matching: .any)
+            .matching(NSPredicate(format: "label == 'Learn' AND (elementType == %d OR elementType == %d)",
+                                  XCUIElement.ElementType.button.rawValue, XCUIElement.ElementType.tab.rawValue))
+            .firstMatch
+        XCTAssertTrue(learnTab.waitForExistence(timeout: 5), "Learn tab not found:\n\(app.debugDescription)")
+        learnTab.tap()
+
+        let anyModule = app.descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH 'learn.module.'")).firstMatch
+        XCTAssertTrue(anyModule.waitForExistence(timeout: 5), "module list not visible")
+
+        let lesson = app.descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH 'learn.lesson.'")).firstMatch
+        XCTAssertTrue(lesson.waitForExistence(timeout: 5))
+        lesson.tap()
+
+        XCTAssertTrue(element(app, "lesson.quiz").waitForExistence(timeout: 5))
+        if app.windows.firstMatch.frame.width > 1000 {
+            // iPad landscape/portrait split view: the module list stays on screen next to the lesson.
+            XCTAssertTrue(anyModule.exists)
+        }
+        attach(app, "learn-split")
+    }
+
+    // MARK: - Journey
+
+    private func journey(_ language: (code: String, unofficial: String)) {
+        let app = launch(language.code)
+
+        // Welcome
+        assertUnofficial(app, "welcome.unofficial", language.unofficial)
+        acceptDisclaimers(app)
+
+        // Home
+        assertUnofficial(app, "home.unofficial", language.unofficial)
+        attach(app, "\(language.code)-home")
+
+        // Lesson → quiz: answer one question
+        tap(app, "home.continueLesson")
+        tap(app, "lesson.quiz")
+        tap(app, "quiz.option.0")
+        XCTAssertTrue(element(app, "quiz.next").waitForExistence(timeout: 5), "answer feedback did not appear")
+        attach(app, "\(language.code)-quiz")
+        goBack(app, times: 2)
+
+        // Quick reference
+        tap(app, "home.quickRef")
+        XCTAssertTrue(element(app, "quickRef.emergency").waitForExistence(timeout: 5))
+        // 1.1 card (lesson content is English in every language for now). The cards sit in a
+        // LazyVGrid, so later cards only exist once scrolled into view.
+        let anaphylaxis = app.staticTexts["Anaphylaxis"].firstMatch
+        var swipes = 0
+        while !(anaphylaxis.exists && anaphylaxis.isHittable) && swipes < 10 {
+            app.swipeUp()
+            swipes += 1
+        }
+        XCTAssertTrue(anaphylaxis.isHittable, "Anaphylaxis card not visible")
+        attach(app, "\(language.code)-quickref-anaphylaxis")
+        goBack(app, times: 1)
+
+        // About (via the Settings button on Home)
+        tap(app, "home.settings")
+        tap(app, "settings.about")
+        assertUnofficial(app, "about.unofficial", language.unofficial)
+        attach(app, "\(language.code)-about")
+    }
+
+    // MARK: - Helpers
+
+    private func launch(_ language: String) -> XCUIApplication {
+        let app = XCUIApplication()
+        app.launchArguments = ["-uiTestReset", "-AppleLanguages", "(\(language))", "-AppleLocale", language]
+        app.launch()
+        return app
+    }
+
+    private func acceptDisclaimers(_ app: XCUIApplication) {
+        tap(app, "welcome.ack1")
+        tap(app, "welcome.ack2")
+        tap(app, "welcome.continue")
+    }
+
+    private func element(_ app: XCUIApplication, _ id: String) -> XCUIElement {
+        app.descendants(matching: .any)[id].firstMatch
+    }
+
+    private func tap(_ app: XCUIApplication, _ id: String, file: StaticString = #filePath, line: UInt = #line) {
+        let el = element(app, id)
+        XCTAssertTrue(el.waitForExistence(timeout: 5), "\(id) not found", file: file, line: line)
+        var swipes = 0
+        while !el.isHittable && swipes < 8 {
+            app.swipeUp()
+            swipes += 1
+        }
+        XCTAssertTrue(el.isHittable, "\(id) not hittable", file: file, line: line)
+        el.tap()
+    }
+
+    private func assertUnofficial(_ app: XCUIApplication, _ id: String, _ word: String,
+                                  file: StaticString = #filePath, line: UInt = #line) {
+        let el = element(app, id)
+        XCTAssertTrue(el.waitForExistence(timeout: 5), "\(id) not found", file: file, line: line)
+        XCTAssertTrue(el.label.localizedUppercase.contains(word.localizedUppercase),
+                      "\(id) label '\(el.label)' does not contain '\(word)'", file: file, line: line)
+    }
+
+    private func goBack(_ app: XCUIApplication, times: Int) {
+        for _ in 0..<times {
+            let back = app.navigationBars.buttons.firstMatch
+            XCTAssertTrue(back.waitForExistence(timeout: 5), "no back button")
+            back.tap()
+        }
+    }
+
+    private func attach(_ app: XCUIApplication, _ name: String) {
+        let shot = XCTAttachment(screenshot: app.screenshot())
+        shot.name = name
+        shot.lifetime = .keepAlways
+        add(shot)
+    }
+}
