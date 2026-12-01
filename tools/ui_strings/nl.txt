@@ -82,7 +82,8 @@ common.done = Gereed
 welcome.languageHint = Opent in de taal van je apparaat · 16 talen
 home.progressDetail %lld %lld = %1$lld van %2$lld lessen afgerond
 home.emergencyTitle = Snelgids voor noodgevallen
-home.emergencySubtitle = Mayday op marifoonkanaal 16 · bel 112 of 999
+# 1.2 (7): home.emergencySubtitle NEEDS NATIVE REVIEW (machine-assisted; Coastguard phrase reused from quickRef.emergency)
+home.emergencySubtitle = Mayday op marifoonkanaal 16 · bel 112 of 999 en vraag naar de kustwacht
 learn.selectLesson = Kies een les
 lesson.testYourselfShort = Test jezelf
 trainer.title = Ritmetrainer voor reanimatie

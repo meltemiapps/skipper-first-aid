@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "modules": [
     {
       "id": "assessment",
@@ -180,11 +180,11 @@
             },
             {
               "title": "Collapse in a compartment: do not go in",
-              "body": "If someone has collapsed in an enclosed compartment for no obvious reason (engine space, chain or anchor locker, lazarette, fuel, water or holding tank space, or a closed cabin with a heater, generator or engine running), assume the air is toxic or has too little oxygen. Do not go in: one breath can make you collapse too, and rescuers often become the second and third casualties. Raise the alarm and send a Mayday. Stop engines, heaters and generators, open every hatch and ventilate from outside. Try to reach them or pull them out without entering, using a line or harness. Only trained people with breathing apparatus should enter."
+              "body": "If someone has collapsed in an enclosed compartment for no obvious reason (engine space, chain or anchor locker, lazarette, fuel, water or holding tank space, or a closed cabin with a heater, generator or engine running), assume the air is toxic or has too little oxygen. Do not go in: one breath can make you collapse too, and rescuers often become the second and third casualties. Raise the alarm and send a Mayday. Stop engines, heaters and generators if you can do so without entering. Never enter a compartment suspected of containing a toxic or oxygen-deficient atmosphere to rescue a casualty. Ventilation alone does not establish that the compartment is safe. Attempt rescue from outside where possible without exposing yourself to danger. Entry requires appropriately trained and equipped rescuers. Where fuel or gas vapour is suspected, do not operate electrical switches, pumps or other equipment that could ignite it."
             },
             {
               "title": "Getting them on deck",
-              "body": "Moving an unresponsive person up a companionway needs a plan: a halyard, sail or strop and enough crew. Take your time, protect the head and keep the airway clear."
+              "body": "Moving an unresponsive person up a companionway needs competent handling, suitable load-rated lifting equipment and enough crew. Do not delay airway management or resuscitation to move them: treat them where they are if you can. Protect the head and keep the airway clear."
             }
           ],
           "sources": "RCUK Guidelines 2025: First Aid; Published marine first aid course outcomes; Independent clinical review, Nov 2026; MCA MGN 659 (M+F): Enclosed space entry; Code of Safe Working Practices for Merchant Seafarers",
@@ -251,7 +251,7 @@
           "steps": [
             {
               "title": "Call for help",
-              "body": "Ask a crew member to send the DSC distress alert and voice Mayday on VHF Channel 16 at the same time as you start CPR. If you are alone, raise the alarm hands-free without delaying CPR, for example the DSC button, a handheld or a speakerphone. In mobile range, 112 or 999 reaches the Coastguard."
+              "body": "Ask a crew member to send the DSC distress alert and voice Mayday on VHF Channel 16 at the same time as you start CPR. If you are alone, raise the alarm hands-free without delaying CPR, for example the DSC button, a handheld or a speakerphone. In mobile range, call 999 or 112 and ask for the Coastguard."
             },
             {
               "title": "Position",
@@ -669,7 +669,7 @@
               "body": "Help them lie flat if they can breathe comfortably. If breathing is difficult, let them sit up. Do not raise the legs if there is a leg, hip, pelvic, spinal or head injury, or if it makes breathing worse."
             },
             {
-              "title": "Warm and calm",
+              "title": "Temperature and calm",
               "body": "Insulate from the deck and wind unless overheated, loosen tight clothing and reassure them. Nothing to eat or drink; moisten the lips if very thirsty."
             },
             {
@@ -836,7 +836,7 @@
             },
             {
               "title": "Brush, then flush",
-              "body": "Brush off dry powder first. Then flush with plenty of cool running water for at least 20 minutes, and keep going while pain or burning continues or if the chemical is strong (battery acid, oven or drain cleaner, cement). Let the water run off away from unaffected skin."
+              "body": "Carefully brush dry powder off first, where that suits the substance. Then immediately put the area under cool or lukewarm running water, or pour lots of water over it, for about an hour. Let the water run off away from unaffected skin."
             },
             {
               "title": "Remove contaminated clothing",
@@ -844,18 +844,18 @@
             },
             {
               "title": "Eye",
-              "body": "Start rinsing at once and keep rinsing continuously, holding the eyelids open, for at least 20 minutes, longer for alkalis or if pain continues. Keep rinsing while medical advice is obtained. Tilt the head so water runs away from the other eye. Remove contact lenses if easy."
+              "body": "Immediately rinse the eye for at least 20 minutes, holding the eyelids open, and keep rinsing while you obtain urgent medical advice. Tilt the head so water runs away from the other eye. Remove contact lenses if easy."
             },
             {
               "title": "Identify it",
-              "body": "Keep the container or note the product name for the doctor on the radio."
+              "body": "Keep the container or note the product name. If you do not know what it is, check the label or safety data sheet and get urgent advice, without delaying rinsing."
             },
             {
               "title": "Get advice",
-              "body": "Every chemical burn needs medical advice, and any chemical in the eye needs urgent help. Use Pan-Pan for medical advice; send a Mayday if a large area is burned, vision is affected, breathing is difficult or they are getting worse. Hydrofluoric acid (in some teak, hull and metal cleaners) is dangerous even in small splashes: always get urgent help."
+              "body": "Every chemical burn needs medical advice, and any chemical in the eye needs urgent help. Use Pan-Pan for medical advice; send a Mayday if a large area is burned, vision is affected, breathing is difficult or they are getting worse. Hydrofluoric acid (in some teak, hull and metal cleaners) is an urgent medical emergency even for small exposures, and the burn may not hurt at first."
             }
           ],
-          "sources": "NHS conditions pages; Published first aid advice",
+          "sources": "NHS: Acid and chemical burns; UKHSA chemical hazard guidance",
           "reviewed": "2026-12"
         },
         {
@@ -1161,7 +1161,7 @@
             },
             {
               "title": "If drowsy",
-              "body": "Protect the airway. If their response drops, check breathing: start CPR if breathing is not normal; if breathing normally, recovery position, and keep monitoring breathing."
+              "body": "Drowsy but responding: keep them where you can watch their airway and breathing closely, give nothing by mouth, and get urgent medical advice. Unresponsive: check breathing; start CPR if it is not normal while the crew sends the DSC alert and Mayday; if breathing normally, recovery position and keep monitoring breathing."
             }
           ],
           "sources": "RCUK Guidelines 2025: First Aid; NHS conditions pages; Independent clinical review, Nov 2026",
@@ -1262,7 +1262,7 @@
             },
             {
               "title": "If drowsy or unresponsive",
-              "body": "Do not put anything in their mouth. Check response and breathing first; start CPR if breathing is not normal. If breathing normally, recovery position. The crew sends the DSC alert and Mayday at the same time."
+              "body": "Drowsy but responding: keep them where you can watch their airway and breathing closely, give nothing by mouth unless they are fully alert and can swallow safely, and get urgent medical advice. Unresponsive: check breathing; start CPR if it is not normal while the crew sends the DSC alert and Mayday; if breathing normally, recovery position and keep checking breathing."
             },
             {
               "title": "Escalate",
@@ -1314,7 +1314,7 @@
             },
             {
               "title": "Act",
-              "body": "Get everyone into fresh air on deck, switch off the source if it is safe and open hatches. Do not go back below until the boat is ventilated. Never go below to reach someone who has collapsed until the space is ventilated."
+              "body": "Get everyone into fresh air on deck, switch off the source if it is safe and open hatches. Never enter a compartment suspected of containing a toxic or oxygen-deficient atmosphere to rescue a casualty. Ventilation alone does not establish that the compartment is safe. Attempt rescue from outside where possible without exposing yourself to danger. Entry requires appropriately trained and equipped rescuers. Nobody goes back below until the source is off and the boat has been thoroughly aired, and do not treat airing alone as proof it is safe."
             },
             {
               "title": "Get help",
@@ -1374,7 +1374,7 @@
             },
             {
               "title": "Alcohol",
-              "body": "Do not assume drowsiness is just alcohol. Check response and breathing first; start CPR if breathing is not normal. Think about head injury, low blood sugar and other causes. If breathing normally with no injury suspected, recovery position, and never leave them alone: they can vomit, fall overboard or become hypothermic."
+              "body": "Do not assume drowsiness is just alcohol: check response and breathing first, and think about head injury, low blood sugar and other causes. Drowsy but responding: keep them where you can watch their airway and breathing closely, give nothing by mouth unless they are fully alert and can swallow safely, and get urgent medical advice. Unresponsive: check breathing; start CPR if it is not normal while the crew sends the DSC alert and Mayday; if breathing normally, recovery position and keep checking breathing. Never leave them alone: they can vomit, fall overboard or become hypothermic."
             },
             {
               "title": "Opioid overdose",
@@ -1542,11 +1542,11 @@
             },
             {
               "title": "No answer?",
-              "body": "An alert does not guarantee rescue. Repeat the call, use other means: EPIRB or PLB, mobile phone (112 or 999 for the Coastguard in the UK), flares and other vessels."
+              "body": "An alert does not guarantee rescue. Repeat the call, use other means: EPIRB or PLB, mobile phone (call 999 or 112 and ask for the Coastguard), flares and other vessels."
             }
           ],
           "sources": "HM Coastguard and MCA distress procedures; DSC equipment manuals; Independent clinical review, Nov 2026",
-          "reviewed": "2026-11"
+          "reviewed": "2026-12"
         },
         {
           "id": "help.medical-advice",
@@ -2127,7 +2127,7 @@
             },
             {
               "title": "The crew",
-              "body": "Everyone on deck in fresh air; nobody goes back below until ventilated. Never go below to reach someone who has collapsed until the space is ventilated."
+              "body": "Everyone on deck in fresh air. Never enter a compartment suspected of containing a toxic or oxygen-deficient atmosphere to rescue a casualty. Ventilation alone does not establish that the compartment is safe. Attempt rescue from outside where possible without exposing yourself to danger. Entry requires appropriately trained and equipped rescuers."
             },
             {
               "title": "Communications",
@@ -2135,7 +2135,7 @@
             },
             {
               "title": "Casualty care",
-              "body": "Monitor everyone. Anyone drowsy: check response and breathing; CPR if not breathing normally, recovery position if breathing normally."
+              "body": "Monitor everyone. Drowsy but responding: watch airway and breathing closely. Unresponsive: check breathing; CPR if not normal, recovery position if normal."
             },
             {
               "title": "Decision",
@@ -2766,7 +2766,7 @@
     {
       "id": "q33",
       "module": "assessment",
-      "prompt": "A casualty in a narrow bunk is breathing but drowsy. What is acceptable?",
+      "prompt": "A casualty in a narrow bunk is unresponsive but breathing normally. What is acceptable?",
       "options": [
         "Leave them on their back",
         "Any stable side-lying position that keeps the mouth lower than the throat",
@@ -2904,7 +2904,7 @@
         "Rub it"
       ],
       "answer": 1,
-      "explanation": "Rinse continuously for at least 20 minutes, longer for alkalis, letting water run away from the other eye, and get urgent medical help."
+      "explanation": "Rinse immediately for at least 20 minutes, holding the eyelids open, and keep rinsing while you get urgent medical advice. Let the water run away from the other eye."
     },
     {
       "id": "q44",
@@ -2987,7 +2987,7 @@
     {
       "id": "q50",
       "module": "medical",
-      "prompt": "A crew member with diabetes is sweaty and confused but can swallow. What do you give?",
+      "prompt": "A crew member with diabetes is sweaty and shaky, fully alert and able to swallow. What do you give?",
       "options": [
         "Insulin",
         "15–20 g of fast sugar",
@@ -3289,12 +3289,12 @@
       "prompt": "A crew member is found collapsed in the chain locker. What do you do?",
       "options": [
         "Go in at once and pull them out",
-        "Do not go in: raise the alarm, Mayday, ventilate and try to reach them from outside",
+        "Do not go in: raise the alarm, send a Mayday and attempt rescue from outside",
         "Hold your breath and go in quickly",
         "Wait for them to wake up"
       ],
       "answer": 1,
-      "explanation": "The air may have no oxygen or be toxic; would-be rescuers often collapse too. Only trained people with breathing apparatus should enter."
+      "explanation": "Never enter a compartment suspected of containing a toxic or oxygen-deficient atmosphere to rescue a casualty. Ventilation alone does not establish that the compartment is safe. Attempt rescue from outside where possible without exposing yourself to danger. Entry requires appropriately trained and equipped rescuers."
     }
   ],
   "quickReference": [
@@ -3372,7 +3372,7 @@
       "symbol": "flame",
       "points": [
         "Cool with running water for 20 minutes; keep the rest warm.",
-        "Chemicals: brush off powder, flush at least 20 minutes and keep going if still painful; eyes continuously. Always get medical advice.",
+        "Chemicals: brush off powder, then lots of running water for about an hour (eyes: at least 20 minutes and keep going). Always urgent medical advice.",
         "Electrical: isolate the power before touching.",
         "Cling film loosely, never on the face. Serious burns: call."
       ]
@@ -3418,7 +3418,7 @@
         "Sweaty, shaky, confused or odd behaviour, often diabetic.",
         "Awake and can swallow: 15–20 g fast sugar.",
         "Recheck at 15 minutes; repeat if needed, then a starchy snack.",
-        "Drowsy or unresponsive: nothing by mouth. Check breathing: CPR if not normal, recovery position if normal. Mayday."
+        "Drowsy but responding: nothing by mouth unless fully alert, watch closely. Unresponsive: check breathing; CPR if not normal, recovery position if normal. Mayday."
       ]
     },
     {
@@ -3439,7 +3439,7 @@
       "points": [
         "Headache, dizziness, nausea in several crew: think CO.",
         "Everyone on deck in fresh air; stop the source; open hatches.",
-        "Never go below to reach someone who has collapsed until the space is ventilated.",
+        "Never enter to rescue: ventilation alone does not make it safe. Rescue from outside; entry only by trained, equipped rescuers.",
         "Collapsed, confused, pregnant or child: urgent medical care."
       ]
     },
@@ -3473,7 +3473,7 @@
         "Mayday: grave and imminent danger. Pan-Pan: urgent, not yet life-threatening.",
         "DSC alert, then voice Mayday on Channel 16; no DSC: voice Mayday.",
         "DSC sends position only with GPS; always say it in the voice call.",
-        "No answer: repeat, EPIRB or PLB, phone 112 or 999, flares."
+        "No answer: repeat, EPIRB or PLB, call 999 or 112 and ask for the Coastguard, flares."
       ]
     }
   ]

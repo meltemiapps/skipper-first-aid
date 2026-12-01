@@ -82,7 +82,8 @@ common.done = Fertig
 welcome.languageHint = Öffnet sich in der Sprache deines Geräts · 16 Sprachen
 home.progressDetail %lld %lld = %1$lld von %2$lld Lektionen abgeschlossen
 home.emergencyTitle = Notfall-Kurzinfo
-home.emergencySubtitle = Mayday auf UKW-Kanal 16 · 112 oder 999 wählen
+# 1.2 (7): home.emergencySubtitle NEEDS NATIVE REVIEW (machine-assisted; Coastguard phrase reused from quickRef.emergency)
+home.emergencySubtitle = Mayday auf UKW-Kanal 16 · 112 oder 999 wählen und die Seenotrettung verlangen
 learn.selectLesson = Wähle eine Lektion
 lesson.testYourselfShort = Wissen testen
 trainer.title = Rhythmustrainer für die Wiederbelebung

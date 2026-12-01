@@ -84,7 +84,7 @@
 "welcome.languageHint" = "Åbner på din enheds sprog · 16 sprog";
 "home.progressDetail %lld %lld" = "%1$lld af %2$lld lektioner gennemført";
 "home.emergencyTitle" = "Hurtigguide til nødsituationer";
-"home.emergencySubtitle" = "Mayday på VHF-kanal 16 · ring 112 eller 999";
+"home.emergencySubtitle" = "Mayday på VHF-kanal 16 · ring 112 eller 999 og bed om søredningstjenesten";
 "learn.selectLesson" = "Vælg en lektion";
 "lesson.testYourselfShort" = "Test dig selv";
 "trainer.title" = "Rytmetræner til hjerte-lunge-redning";

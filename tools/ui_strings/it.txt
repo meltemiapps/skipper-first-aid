@@ -82,7 +82,8 @@ common.done = Fine
 welcome.languageHint = Si apre nella lingua del dispositivo · 16 lingue
 home.progressDetail %lld %lld = %1$lld di %2$lld lezioni completate
 home.emergencyTitle = Guida rapida per le emergenze
-home.emergencySubtitle = Mayday sul canale 16 VHF · chiama il 112 o il 999
+# 1.2 (7): home.emergencySubtitle NEEDS NATIVE REVIEW (machine-assisted; Coastguard phrase reused from quickRef.emergency)
+home.emergencySubtitle = Mayday sul canale 16 VHF · chiama il 112 o il 999 e chiedi della Guardia Costiera
 learn.selectLesson = Seleziona una lezione
 lesson.testYourselfShort = Mettiti alla prova
 trainer.title = Allenatore del ritmo RCP

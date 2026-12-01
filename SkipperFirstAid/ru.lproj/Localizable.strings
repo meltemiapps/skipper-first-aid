@@ -84,7 +84,7 @@
 "welcome.languageHint" = "Открывается на языке устройства · 16 языков";
 "home.progressDetail %lld %lld" = "Пройдено уроков: %1$lld из %2$lld";
 "home.emergencyTitle" = "Экстренная краткая справка";
-"home.emergencySubtitle" = "Mayday на 16-м канале УКВ · звоните 112 или 999";
+"home.emergencySubtitle" = "Mayday на 16-м канале УКВ · звоните 112 или 999 и вызовите береговую охрану";
 "learn.selectLesson" = "Выберите урок";
 "lesson.testYourselfShort" = "Проверьте себя";
 "trainer.title" = "Тренажёр ритма СЛР";

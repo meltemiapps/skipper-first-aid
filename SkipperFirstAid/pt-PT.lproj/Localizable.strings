@@ -84,7 +84,7 @@
 "welcome.languageHint" = "Abre no idioma do seu dispositivo · 16 idiomas";
 "home.progressDetail %lld %lld" = "%1$lld de %2$lld lições concluídas";
 "home.emergencyTitle" = "Guia rápido de emergência";
-"home.emergencySubtitle" = "Mayday no canal 16 VHF · ligue 112 ou 999";
+"home.emergencySubtitle" = "Mayday no canal 16 VHF · ligue 112 ou 999 e peça a guarda costeira";
 "learn.selectLesson" = "Selecione uma lição";
 "lesson.testYourselfShort" = "Teste-se";
 "trainer.title" = "Treino do ritmo de RCP";

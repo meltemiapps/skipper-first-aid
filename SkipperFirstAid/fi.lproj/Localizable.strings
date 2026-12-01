@@ -84,7 +84,7 @@
 "welcome.languageHint" = "Avautuu laitteesi kielellä · 16 kieltä";
 "home.progressDetail %lld %lld" = "Oppitunteja suoritettu: %1$lld/%2$lld";
 "home.emergencyTitle" = "Hätätilanteen pikaopas";
-"home.emergencySubtitle" = "Mayday VHF-kanavalla 16 · soita 112 tai 999";
+"home.emergencySubtitle" = "Mayday VHF-kanavalla 16 · soita 112 tai 999 ja pyydä meripelastusta";
 "learn.selectLesson" = "Valitse oppitunti";
 "lesson.testYourselfShort" = "Testaa itsesi";
 "trainer.title" = "Elvytyksen rytmiharjoitus";

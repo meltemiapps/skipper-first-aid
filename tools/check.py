@@ -47,8 +47,30 @@ def walk_strings(obj, where):
             walk_strings(v, f"{where}.{k}")
 
 
-FORBIDDEN = ("mayday has gone", "make sure the mayday", "larger than a coin")
+FORBIDDEN = ("mayday has gone", "make sure the mayday", "larger than a coin",
+             # build 7: ventilation is not proof of safety; pain is not the irrigation endpoint; drowsy is not unresponsive
+             "until the space is ventilated", "until the boat is ventilated", "while pain", "if still painful",
+             "recovery position if drowsy", "drowsy: recovery")
 NO_TWO_FINGERS = {"children.choking", "qr.choking"}
+FORBIDDEN_IN = {"assessment.confined": ("take your time",)}
+EMERGENCY_NUMBER = re.compile(r"\b(112|999)\b")
+
+
+def strings_of(obj):
+    if isinstance(obj, str):
+        yield obj
+    elif isinstance(obj, list):
+        for v in obj:
+            yield from strings_of(v)
+    elif isinstance(obj, dict):
+        for v in obj.values():
+            yield from strings_of(v)
+
+
+def check_emergency_numbers(text, where):
+    """Build 7 (A1): every mention of 112 or 999 asks for the Coastguard in the same text."""
+    if EMERGENCY_NUMBER.search(text) and "coastguard" not in text.lower():
+        errors.append(f"{where}: mentions 112 or 999 without 'Coastguard'")
 
 # Image sets anywhere in the asset catalogue (folders such as Illustrations/ are allowed).
 image_sets = {os.path.basename(p)[:-len(".imageset")]
@@ -100,11 +122,19 @@ for path in sorted(glob.glob(os.path.join(APP, "Resources", "content_*.json"))):
                 errors.append(f"{name}:{iid} forbidden phrase '{phrase}'")
         if iid in NO_TWO_FINGERS and "two fingers" in text:
             errors.append(f"{name}:{iid} forbidden phrase 'two fingers' (use two-thumb encircling for choking)")
+        for phrase in FORBIDDEN_IN.get(iid, ()):
+            if phrase in text:
+                errors.append(f"{name}:{iid} forbidden phrase '{phrase}'")
+        for st in strings_of({k: v for k, v in item.items() if k not in ("sources", "reviewed")}):
+            check_emergency_numbers(st, f"{name}:{iid}")
     print(f"{name}: {len(data['modules'])} modules, {len(ids)} lessons, {len(qids)} questions, {len(data['quickReference'])} quick-ref cards")
 
 # Localisation keys used in Swift
 with open(os.path.join(ROOT, "tools", "ui_strings", "en.txt"), encoding="utf-8") as f:
-    keys = {line.split(" = ", 1)[0] for line in f if " = " in line}
+    en_lines = [line.rstrip("\n") for line in f if " = " in line and not line.startswith("#")]
+keys = {line.split(" = ", 1)[0] for line in en_lines}
+for line in en_lines:
+    check_emergency_numbers(line.split(" = ", 1)[1], "ui_strings/en.txt:" + line.split(" = ", 1)[0])
 key_re = re.compile(r'"((?:tab|badge|welcome|home|module|status|learn|lesson|content|quiz|quickRef|about|settings|common|trainer)\.[A-Za-z0-9.]+)((?: \\\([^)]*\)\)?)*)"')
 for swift in glob.glob(os.path.join(APP, "**", "*.swift"), recursive=True):
     with open(swift, encoding="utf-8") as f:

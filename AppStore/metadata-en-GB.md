@@ -59,6 +59,8 @@ Safety corrections after an independent clinical review: drowning resuscitation,
 
 ## What to Test (TestFlight)
 
+1.2 (7): content version 7 after the independent technical review of build 6. Please check Casualty care in confined spaces and Carbon monoxide (never enter to rescue; ventilation is not proof of safety), the CO card and scenario, Chemical burns (about an hour on skin, at least 20 minutes for eyes), calling 999 or 112 (ask for the Coastguard, including the home screen), low blood sugar, stroke and alcohol (drowsy but responding versus unresponsive), the adult CPR illustration, and quiz questions 33, 43, 50 and 73.
+
 1.2 (6): content version 6 after the fourth round of independent clinical review. Please check CPR is never delayed for a radio call (adult CPR, choking, poisoning, quiz questions 4, 32 and 36), Choking in adults and in children and babies, the redrawn choking illustration and the six-point Choking card, Casualty care in confined spaces (collapse in a compartment, Commercial vessels note, new question 73), Chemical burns, the secondary survey temperature step, and low blood sugar, stroke and carbon monoxide (breathing check before the recovery position).
 
 1.2 (5): content version 5. Category C medical stores (Kit module, lesson and quiz question 59) now cite MSN 1905 (M+F) and the MCA's 60 nautical mile interpretation, verified against the notice on GOV.UK. Everything else is as in 1.2 (4).

@@ -82,7 +82,8 @@ common.done = Τέλος
 welcome.languageHint = Ανοίγει στη γλώσσα της συσκευής σας · 16 γλώσσες
 home.progressDetail %lld %lld = %1$lld από %2$lld μαθήματα ολοκληρώθηκαν
 home.emergencyTitle = Γρήγορος οδηγός έκτακτης ανάγκης
-home.emergencySubtitle = Mayday στο κανάλι 16 VHF · καλέστε 112 ή 999
+# 1.2 (7): home.emergencySubtitle NEEDS NATIVE REVIEW (machine-assisted; Coastguard phrase reused from quickRef.emergency)
+home.emergencySubtitle = Mayday στο κανάλι 16 VHF · καλέστε 112 ή 999 και ζητήστε το Λιμενικό
 learn.selectLesson = Επιλέξτε μάθημα
 lesson.testYourselfShort = Αξιολόγηση
 trainer.title = Εξάσκηση ρυθμού ΚΑΡΠΑ

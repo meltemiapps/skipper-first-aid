@@ -84,7 +84,7 @@
 "welcome.languageHint" = "Отвара се на језику уређаја · 16 језика";
 "home.progressDetail %lld %lld" = "Завршене лекције: %1$lld од %2$lld";
 "home.emergencyTitle" = "Подсетник за хитне случајеве";
-"home.emergencySubtitle" = "Mayday на VHF каналу 16 · позовите 112 или 999";
+"home.emergencySubtitle" = "Mayday на VHF каналу 16 · позовите 112 или 999 и тражите обалску стражу";
 "learn.selectLesson" = "Изаберите лекцију";
 "lesson.testYourselfShort" = "Проверите знање";
 "trainer.title" = "Тренер ритма КПР";

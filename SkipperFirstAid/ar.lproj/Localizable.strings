@@ -84,7 +84,7 @@
 "welcome.languageHint" = "يفتح بلغة جهازك · 16 لغة";
 "home.progressDetail %lld %lld" = "الدروس المكتملة: %1$lld من %2$lld";
 "home.emergencyTitle" = "مرجع سريع للطوارئ";
-"home.emergencySubtitle" = "نداء Mayday على القناة 16 لجهاز VHF · اتصل بالرقم 112 أو 999";
+"home.emergencySubtitle" = "نداء Mayday على القناة 16 لجهاز VHF · اتصل بالرقم 112 أو 999 واطلب خفر السواحل";
 "learn.selectLesson" = "اختر درسًا";
 "lesson.testYourselfShort" = "اختبر نفسك";
 "trainer.title" = "مدرّب إيقاع الإنعاش القلبي الرئوي";

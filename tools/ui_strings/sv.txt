@@ -82,7 +82,8 @@ common.done = Klar
 welcome.languageHint = Öppnas på enhetens språk · 16 språk
 home.progressDetail %lld %lld = %1$lld av %2$lld lektioner klara
 home.emergencyTitle = Snabbguide för nödsituationer
-home.emergencySubtitle = Mayday på VHF-kanal 16 · ring 112 eller 999
+# 1.2 (7): home.emergencySubtitle NEEDS NATIVE REVIEW (machine-assisted; Coastguard phrase reused from quickRef.emergency)
+home.emergencySubtitle = Mayday på VHF-kanal 16 · ring 112 eller 999 och be om sjöräddningen
 learn.selectLesson = Välj en lektion
 lesson.testYourselfShort = Testa dig själv
 trainer.title = Rytmtränare för hjärt-lungräddning

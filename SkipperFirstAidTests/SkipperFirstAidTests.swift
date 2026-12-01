@@ -193,11 +193,12 @@ final class ContentTests: XCTestCase {
         XCTAssertEqual(english.totalLessons, 68)
         XCTAssertEqual(english.content.questions.count, 73)
         XCTAssertEqual(english.content.quickReference.count, 16)
-        XCTAssertEqual(english.content.version, 6)
+        XCTAssertEqual(english.content.version, 7)
     }
 
-    /// Build 6: CPR never waits for a call, no "larger than a coin" threshold, and no two-finger chest
-    /// thrusts for a choking baby. Mirrors the forbidden-phrases check in tools/check.py.
+    /// Builds 6 and 7: CPR never waits for a call, no "larger than a coin" threshold, no two-finger chest
+    /// thrusts for a choking baby, ventilation is not proof of safety, pain is not the irrigation endpoint,
+    /// drowsy is not unresponsive, and 112/999 always asks for the Coastguard. Mirrors tools/check.py.
     func testNoForbiddenPhrases() {
         let content = ContentStore(bundle: Bundle(for: ProgressStore.self)).content
         func texts(_ lesson: Lesson) -> [String] {
@@ -210,8 +211,17 @@ final class ContentTests: XCTestCase {
         XCTAssertEqual(items.count, 68 + 73 + 16)
         for (id, strings) in items {
             let text = strings.joined(separator: " ").lowercased()
-            for phrase in ["mayday has gone", "make sure the mayday", "larger than a coin"] {
+            for phrase in ["mayday has gone", "make sure the mayday", "larger than a coin",
+                           "until the space is ventilated", "until the boat is ventilated", "while pain",
+                           "if still painful", "recovery position if drowsy", "drowsy: recovery"] {
                 XCTAssertFalse(text.contains(phrase), "\(id) contains '\(phrase)'")
+            }
+            if id == "assessment.confined" {
+                XCTAssertFalse(text.contains("take your time"), "assessment.confined says 'take your time'")
+            }
+            // Build 7 (A1): 112 or 999 always comes with "ask for the Coastguard" in the same text.
+            for string in strings where string.range(of: #"\b(112|999)\b"#, options: .regularExpression) != nil {
+                XCTAssertTrue(string.lowercased().contains("coastguard"), "\(id): 112 or 999 without the Coastguard")
             }
             if ["children.choking", "qr.choking"].contains(id) {
                 XCTAssertFalse(text.contains("two fingers"), "\(id) mentions two fingers for choking")

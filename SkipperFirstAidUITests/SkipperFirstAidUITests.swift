@@ -125,6 +125,10 @@ final class SkipperFirstAidUITests: XCTestCase {
                       "Confined spaces lesson did not open")
         scrollTo(confined, text(confined, "Collapse in a compartment: do not go in"))
         attach(confined, "\(language.code)-confined-do-not-go-in")
+        // Build 7 (FA-061): ventilation is not proof of safety; lifting needs load-rated equipment.
+        scrollTo(confined, text(confined, "Ventilation alone does not establish that the compartment is safe."))
+        scrollTo(confined, text(confined, "suitable load-rated lifting equipment"))
+        attach(confined, "\(language.code)-confined-getting-them-on-deck")
         scrollTo(confined, text(confined, "Enclosed-space entry is regulated"))
         attach(confined, "\(language.code)-confined-callout")
         confined.terminate()
@@ -134,6 +138,22 @@ final class SkipperFirstAidUITests: XCTestCase {
         scrollTo(choking, element(choking, "lesson.illustration.choking"))
         attach(choking, "\(language.code)-children-choking")
         choking.terminate()
+
+        // Build 7 (FA-062): chemical burns, skin and eye irrigation separated.
+        let chemical = launch(language.code, reset: false, extra: ready + ["-startTab", "learn", "-startLesson", "burns.chemical"])
+        XCTAssertTrue(chemical.staticTexts["Chemical burns and chemicals in the eye"].firstMatch.waitForExistence(timeout: 5),
+                      "Chemical burns lesson did not open")
+        scrollTo(chemical, text(chemical, "for about an hour"))
+        scrollTo(chemical, text(chemical, "Immediately rinse the eye for at least 20 minutes"))
+        attach(chemical, "\(language.code)-chemical-burns")
+        chemical.terminate()
+
+        // Build 7 (FA-061): the carbon monoxide card.
+        let co = launch(language.code, reset: false, extra: ready + ["-startTab", "quickRef"])
+        scrollTo(co, element(co, "quickRef.card.qr.co"))
+        scrollTo(co, text(co, "Never enter to rescue: ventilation alone does not make it safe."))
+        attach(co, "\(language.code)-quickref-co")
+        co.terminate()
     }
 
     /// First static text whose label contains `fragment` (lesson content is English in every language).

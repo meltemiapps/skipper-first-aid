@@ -1,10 +1,26 @@
-# Review changes: version 1.2 (4) to (6)
+# Review changes: version 1.2 (4) to (7)
 
 This lists how version 1.2 (build 4, content version 4, and build 5, content version 5, which completes FA-054) responds to the independent clinical review of build 3 (29 November 2026). The review had 21 items: findings FA-041 to FA-060, FA-036 (illustrations) and a recommendation for the CPR rhythm trainer.
 
 Every content change below is in `SkipperFirstAid/Resources/content_en.json`. Lessons are referred to by id; `qr.*` are quick-reference cards and `q*` are quiz questions. Each correction was checked against the actual lesson, card and question text, not only against the change register.
 
 Lesson content is in English only. The other 15 languages show the English lessons with a notice, so the content corrections need no translation in this version.
+
+## Build 7 (content version 7): technical review of build 6
+
+The independent clinical review of build 6 gave a conditional pass with targeted corrections. Build 7 makes them across all content, by pattern rather than only at the locations listed. Developer corrections are not acceptance: every changed item awaits the reviewer's acceptance.
+
+| Item | Severity | Build 7 | Where |
+|---|---|---|---|
+| FA-061 Confined spaces | Critical | Never enter a suspected toxic or oxygen-deficient compartment to rescue; ventilation alone does not establish safety; rescue from outside; entry only by trained, equipped rescuers; ignition sources; load-rated lifting, no "take your time" | assessment.confined, medical.co, scenarios.co, qr.co, q73 |
+| FA-062 Chemical burns | Major | Skin and eye separated: about an hour of running water on skin, at least 20 minutes for eyes and keep going; pain is not the endpoint; dry powder; unknown chemicals; hydrofluoric acid | burns.chemical, qr.burns, q43 |
+| A1 Calling 999 or 112 | Clarification | Ask for the Coastguard every time | cpr.adult, help.calls, qr.radio, home screen (16 languages) |
+| A5 to A8 Drowsy is not unresponsive | Clarification | Drowsy but responding: watch airway and breathing, nothing by mouth unless fully alert, urgent advice. Unresponsive: check breathing, CPR or recovery position | medical.diabetes, qr.hypo, medical.stroke, scenarios.co, medical.poisoning, q33 |
+| FA-066 Temperature | Major | "Warm and calm" is now "Temperature and calm" | bleeding.shock |
+| FA-064, FA-067 Illustrations | Minor | Each image checked against the reviewer's criteria; adult CPR redrawn with the hands on the centre of the chest | Adult CPR illustration |
+| Quiz | | All 73 questions traced to a supporting sentence; q50 narrowed to "fully alert and able to swallow" | q50 |
+
+`tools/check.py` and a unit test now also fail on "until the space is ventilated", "until the boat is ventilated", "while pain", "if still painful", "recovery position if drowsy", "drowsy: recovery", "take your time" in the confined-spaces lesson, and any 112 or 999 without the Coastguard.
 
 ## Build 6 (content version 6): independent clinical review, round 4
 
@@ -148,4 +164,4 @@ The full register (FA-001 to FA-067, with the before and after text of every cha
 - The hidden `sources` field on each lesson no longer names training organisations. It is metadata for the review and is not shown in the app.
 - Tests cover the new content counts (12 modules, 68 lessons, 72 questions, 16 cards, content version 4), the illustrations, the trainer timing, and a UI journey in English, Greek, German and Arabic. The journey opens the primary survey illustration, Children › CPR and the Choking card on iPhone and iPad.
 
-This version still needs the reviewer to confirm build 6 before it is submitted for App Review.
+This version still needs the reviewer to accept build 7 before it is submitted for App Review.
