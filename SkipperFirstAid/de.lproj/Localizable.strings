@@ -97,3 +97,6 @@
 "settings.about" = "Info, Haftungsausschluss und Datenschutz";
 "settings.sourceCode" = "Quellcode";
 "settings.mitLicence" = "MIT-Lizenz";
+"trainer.note" = "Rhythmus für Erwachsene. Nach Ertrinken zuerst 5 Initialbeatmungen. Für Kinder und Säuglinge siehe das Modul zu Kindern.";
+"lesson.illustration" = "Abbildung";
+"lesson.illustrationHint" = "Öffnet im Vollbild. Zum Zoomen mit zwei Fingern aufziehen.";

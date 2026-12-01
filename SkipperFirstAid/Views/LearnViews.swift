@@ -147,6 +147,8 @@ struct LessonView: View {
     let lesson: Lesson
     /// Width available to the lesson; two columns only when there is room for both.
     @State private var contentWidth: CGFloat = 0
+    /// Illustration shown full screen.
+    @State private var zoomed: IllustrationName?
 
     private var position: Int { (module.lessons.firstIndex(of: lesson) ?? 0) + 1 }
 
@@ -166,6 +168,24 @@ struct LessonView: View {
 
                 if let intro = lesson.intro {
                     Text(units.render(intro)).font(sizeClass == .regular ? .title3 : .body)
+                }
+
+                ForEach(lesson.images ?? [], id: \.self) { name in
+                    Button {
+                        zoomed = IllustrationName(id: name)
+                    } label: {
+                        Image(name)
+                            .resizable()
+                            .scaledToFit()
+                            .frame(maxWidth: .infinity)
+                            .clipShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
+                            .overlay(RoundedRectangle(cornerRadius: 24, style: .continuous)
+                                .strokeBorder(Color.white.opacity(0.18), lineWidth: 1))
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel(Text(verbatim: "\(lesson.title), ") + Text("lesson.illustration"))
+                    .accessibilityHint(Text("lesson.illustrationHint"))
+                    .accessibilityIdentifier("lesson.illustration.\(name)")
                 }
 
                 if sizeClass == .regular && contentWidth >= 760 {
@@ -218,6 +238,9 @@ struct LessonView: View {
         }
         .glowBackground()
         .navigationBarTitleDisplayMode(.inline)
+        .fullScreenCover(item: $zoomed) { item in
+            IllustrationViewer(name: item.id, title: lesson.title)
+        }
     }
 
     @ViewBuilder
@@ -276,6 +299,68 @@ struct LessonView: View {
             .padding(16)
             .frame(maxWidth: .infinity, alignment: .leading)
             .glassCard(cornerRadius: 22, tint: Theme.orange)
+        }
+    }
+}
+
+struct IllustrationName: Identifiable {
+    let id: String
+}
+
+/// A lesson illustration full screen: pinch to zoom, drag to pan when zoomed,
+/// double-tap to toggle zoom.
+struct IllustrationViewer: View {
+    let name: String
+    let title: String
+    @Environment(\.dismiss) private var dismiss
+    @State private var scale: CGFloat = 1
+    @GestureState private var pinch: CGFloat = 1
+    @State private var offset: CGSize = .zero
+    @GestureState private var drag: CGSize = .zero
+
+    var body: some View {
+        NavigationStack {
+            GeometryReader { geo in
+                Image(name)
+                    .resizable()
+                    .scaledToFit()
+                    .clipShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
+                    .padding(16)
+                    .scaleEffect(scale * pinch)
+                    .offset(x: offset.width + drag.width, y: offset.height + drag.height)
+                    .frame(width: geo.size.width, height: geo.size.height)
+                    .contentShape(Rectangle())
+                    .gesture(
+                        MagnifyGesture()
+                            .updating($pinch) { value, state, _ in state = value.magnification }
+                            .onEnded { value in
+                                scale = min(max(scale * value.magnification, 1), 5)
+                                if scale == 1 { offset = .zero }
+                            }
+                            .simultaneously(with: DragGesture()
+                                .updating($drag) { value, state, _ in if scale > 1 { state = value.translation } }
+                                .onEnded { value in
+                                    if scale > 1 {
+                                        offset.width += value.translation.width
+                                        offset.height += value.translation.height
+                                    }
+                                })
+                    )
+                    .onTapGesture(count: 2) {
+                        withAnimation(.easeOut(duration: 0.2)) {
+                            if scale > 1 { scale = 1; offset = .zero } else { scale = 2.5 }
+                        }
+                    }
+                    .accessibilityLabel(Text(verbatim: "\(title), ") + Text("lesson.illustration"))
+                    .accessibilityIdentifier("illustration.full.\(name)")
+            }
+            .background(Theme.navy.ignoresSafeArea())
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("common.done") { dismiss() }
+                        .accessibilityIdentifier("illustration.close")
+                }
+            }
         }
     }
 }

@@ -97,3 +97,6 @@
 "settings.about" = "Info, disclaimer en privacy";
 "settings.sourceCode" = "Broncode";
 "settings.mitLicence" = "MIT-licentie";
+"trainer.note" = "Ritme voor volwassenen. Begin na verdrinking met 5 beademingen. Voor kinderen en baby’s: zie de module over kinderen.";
+"lesson.illustration" = "illustratie";
+"lesson.illustrationHint" = "Opent schermvullend. Knijp om te zoomen.";

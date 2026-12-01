@@ -95,3 +95,7 @@ trainer.breaths = ventilaciones
 settings.about = Información, aviso legal y privacidad
 settings.sourceCode = Código fuente
 settings.mitLicence = Licencia MIT
+# 1.2: NEEDS NATIVE REVIEW (machine-assisted translation of the English below)
+trainer.note = Ritmo para adultos. Tras un ahogamiento, empiece con 5 insuflaciones de rescate. Para niños y bebés, consulte el módulo sobre niños.
+lesson.illustration = ilustración
+lesson.illustrationHint = Se abre a pantalla completa. Pellizque para ampliar.

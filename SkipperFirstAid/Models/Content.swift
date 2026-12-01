@@ -24,6 +24,9 @@ struct Lesson: Decodable, Identifiable, Hashable {
     let keyFacts: [KeyFact]?
     let steps: [Step]
     let callout: Callout?
+    /// Names of illustrations in the asset catalogue, shown under the intro.
+    /// (`sources` and `reviewed` in the JSON are review metadata and are not decoded.)
+    let images: [String]?
 }
 
 struct KeyFact: Decodable, Hashable {

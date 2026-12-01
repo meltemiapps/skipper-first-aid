@@ -95,3 +95,7 @@ trainer.breaths = oddechy
 settings.about = Informacje, zastrzeżenia i prywatność
 settings.sourceCode = Kod źródłowy
 settings.mitLicence = Licencja MIT
+# 1.2: NEEDS NATIVE REVIEW (machine-assisted translation of the English below)
+trainer.note = Rytm dla dorosłych. Po utonięciu zacznij od 5 oddechów ratowniczych. Dzieci i niemowlęta: zobacz moduł o dzieciach.
+lesson.illustration = ilustracja
+lesson.illustrationHint = Otwiera się na pełnym ekranie. Rozsuń palce, aby powiększyć.

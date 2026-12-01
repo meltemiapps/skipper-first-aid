@@ -95,3 +95,7 @@ trainer.breaths = вдохи
 settings.about = О приложении, отказ от ответственности и конфиденциальность
 settings.sourceCode = Исходный код
 settings.mitLicence = Лицензия MIT
+# 1.2: NEEDS NATIVE REVIEW (machine-assisted translation of the English below)
+trainer.note = Ритм для взрослых. После утопления начните с 5 спасательных вдохов. Для детей и младенцев см. модуль о детях.
+lesson.illustration = иллюстрация
+lesson.illustrationHint = Открывается на весь экран. Разведите пальцы для увеличения.

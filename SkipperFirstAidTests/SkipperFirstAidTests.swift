@@ -71,7 +71,7 @@ final class ProgressStoreTests: XCTestCase {
     }
 
     private func lesson(_ id: String) -> Lesson {
-        Lesson(id: id, title: id, intro: nil, keyFacts: nil, steps: [], callout: nil)
+        Lesson(id: id, title: id, intro: nil, keyFacts: nil, steps: [], callout: nil, images: nil)
     }
 
     private func module(_ id: String, _ lessons: [Lesson]) -> Module {
@@ -189,11 +189,25 @@ final class ContentTests: XCTestCase {
             }
         }
         let english = ContentStore(bundle: bundle)
-        XCTAssertEqual(english.modules.count, 10)
-        XCTAssertEqual(english.totalLessons, 21)
-        XCTAssertEqual(english.content.questions.count, 31)
-        XCTAssertEqual(english.content.quickReference.count, 9)
-        XCTAssertEqual(english.content.version, 2)
+        XCTAssertEqual(english.modules.count, 12)
+        XCTAssertEqual(english.totalLessons, 68)
+        XCTAssertEqual(english.content.questions.count, 72)
+        XCTAssertEqual(english.content.quickReference.count, 16)
+        XCTAssertEqual(english.content.version, 4)
+    }
+
+    /// Every illustration named by a lesson is in the asset catalogue, and all 11 are used.
+    func testLessonImagesResolve() {
+        let bundle = Bundle(for: ProgressStore.self)
+        let english = ContentStore(bundle: bundle)
+        let names = Set(english.modules.flatMap(\.lessons).flatMap { $0.images ?? [] })
+        XCTAssertEqual(names, ["primary-survey", "airway", "recovery-position", "cpr-adult", "cpr-infant", "aed-pads",
+                               "choking", "bleeding", "tourniquet", "auto-injector", "insulation"])
+        for name in names {
+            XCTAssertNotNil(UIImage(named: name, in: bundle, compatibleWith: nil), "Missing image: \(name)")
+        }
+        let primary = english.modules.flatMap(\.lessons).first { $0.id == "assessment.primary" }
+        XCTAssertEqual(primary?.images?.first, "primary-survey")
     }
 
     /// Every SF Symbol named in the content exists on this OS.
@@ -203,6 +217,35 @@ final class ContentTests: XCTestCase {
         for name in symbols {
             XCTAssertNotNil(UIImage(systemName: name), "Missing SF Symbol: \(name)")
         }
+    }
+}
+
+/// The CPR rhythm trainer's timing (clinical review: 110/min, 30 compressions, a breath pause
+/// long enough for two 1-second breaths without unnecessary interruption).
+final class RhythmTrainerTests: XCTestCase {
+    func testRateAndCompressions() {
+        XCTAssertEqual(RhythmPlan.beatsPerMinute, 110)
+        XCTAssertEqual(RhythmPlan.beatInterval, 60.0 / 110.0, accuracy: 0.0001)
+        XCTAssertEqual(RhythmPlan.compressions, 30)
+    }
+
+    func testBreathPauseAllowsTwoOneSecondBreaths() {
+        XCTAssertGreaterThanOrEqual(RhythmPlan.breathPause, 3.0)
+        XCTAssertLessThanOrEqual(RhythmPlan.breathPause, 4.0)
+        XCTAssertEqual(RhythmPlan.breathPause, 6 * 60.0 / 110.0, accuracy: 0.0001)  // about 3.27 s
+    }
+
+    /// Walk one full cycle beat by beat and measure each phase.
+    func testOneCycle() {
+        var beat = 1, compressionBeats = 0, pauseBeats = 0
+        repeat {
+            if RhythmPlan.isBreathPause(beat) { pauseBeats += 1 } else { compressionBeats += 1 }
+            beat = RhythmPlan.next(after: beat)
+        } while beat != 1
+        XCTAssertEqual(compressionBeats, 30)
+        XCTAssertEqual(Double(pauseBeats) * RhythmPlan.beatInterval, RhythmPlan.breathPause, accuracy: 0.0001)
+        // 30 compressions at 110/min take about 16.4 s; the whole cycle about 19.6 s.
+        XCTAssertEqual(Double(compressionBeats + pauseBeats) * RhythmPlan.beatInterval, 36 * 60.0 / 110.0, accuracy: 0.0001)
     }
 }
 

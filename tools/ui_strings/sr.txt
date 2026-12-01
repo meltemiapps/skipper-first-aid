@@ -95,3 +95,7 @@ trainer.breaths = удисаји
 settings.about = Инфо, одрицање одговорности и приватност
 settings.sourceCode = Изворни код
 settings.mitLicence = MIT лиценца
+# 1.2: NEEDS NATIVE REVIEW (machine-assisted translation of the English below)
+trainer.note = Ритам за одрасле. После утапања почните са 5 удисаја спасавања. За децу и бебе погледајте модул о деци.
+lesson.illustration = илустрација
+lesson.illustrationHint = Отвара се преко целог екрана. Раширите прсте за увећање.

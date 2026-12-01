@@ -97,3 +97,6 @@
 "settings.about" = "Om, ansvarsfriskrivning och integritet";
 "settings.sourceCode" = "Källkod";
 "settings.mitLicence" = "MIT-licens";
+"trainer.note" = "Rytm för vuxna. Efter drunkning: börja med 5 inblåsningar. För barn och spädbarn, se modulen om barn.";
+"lesson.illustration" = "illustration";
+"lesson.illustrationHint" = "Öppnas i helskärm. Nyp för att zooma.";

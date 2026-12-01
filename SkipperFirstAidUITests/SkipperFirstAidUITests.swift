@@ -89,15 +89,50 @@ final class SkipperFirstAidUITests: XCTestCase {
         tap(app, "settings.about")
         assertUnofficial(app, "about.unofficial", language.unofficial)
         attach(app, "\(language.code)-about")
+        app.terminate()
+
+        // 1.2: lesson illustrations, Children › CPR and the Choking card. Lesson content is English
+        // in every language for now, so content titles are matched in English.
+        let ready = ["-hasAcknowledgedDisclaimer", "YES"]
+        let primary = launch(language.code, reset: false, extra: ready + ["-startTab", "learn", "-startLesson", "assessment.primary"])
+        let illustration = element(primary, "lesson.illustration.primary-survey")
+        scrollTo(primary, illustration)
+        attach(primary, "\(language.code)-primary-survey")
+        illustration.tap()
+        XCTAssertTrue(element(primary, "illustration.full.primary-survey").waitForExistence(timeout: 5), "full-screen illustration did not open")
+        tap(primary, "illustration.close")
+        primary.terminate()
+
+        let children = launch(language.code, reset: false, extra: ready + ["-startTab", "learn", "-startLesson", "children.cpr"])
+        XCTAssertTrue(children.staticTexts["CPR for children and babies"].firstMatch.waitForExistence(timeout: 5), "Children › CPR did not open")
+        scrollTo(children, element(children, "lesson.illustration.cpr-infant"))
+        attach(children, "\(language.code)-children-cpr")
+        children.terminate()
+
+        let cards = launch(language.code, reset: false, extra: ready + ["-startTab", "quickRef"])
+        XCTAssertTrue(element(cards, "trainer.note").waitForExistence(timeout: 5), "trainer note missing")
+        scrollTo(cards, element(cards, "quickRef.card.qr.choking"))
+        attach(cards, "\(language.code)-quickref-choking")
+        cards.terminate()
     }
 
     // MARK: - Helpers
 
-    private func launch(_ language: String) -> XCUIApplication {
+    private func launch(_ language: String, reset: Bool = true, extra: [String] = []) -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-uiTestReset", "-AppleLanguages", "(\(language))", "-AppleLocale", language]
+        app.launchArguments = (reset ? ["-uiTestReset"] : []) + ["-AppleLanguages", "(\(language))", "-AppleLocale", language] + extra
         app.launch()
         return app
+    }
+
+    /// Waits for an element, then scrolls until it is on screen.
+    private func scrollTo(_ app: XCUIApplication, _ el: XCUIElement, file: StaticString = #filePath, line: UInt = #line) {
+        var swipes = 0
+        while !(el.exists && el.isHittable) && swipes < 12 {
+            if swipes == 0 { _ = el.waitForExistence(timeout: 5) } else { app.swipeUp() }
+            swipes += 1
+        }
+        XCTAssertTrue(el.exists && el.isHittable, "\(el) not visible", file: file, line: line)
     }
 
     private func acceptDisclaimers(_ app: XCUIApplication) {

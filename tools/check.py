@@ -3,6 +3,7 @@
 
 - every content_<lang>.json matches the model in Models/Content.swift
 - quiz answers are in range, ids are unique, module references exist
+- every lesson image exists in Assets.xcassets
 - unit tokens are well formed ({temp:N}, {cm:N}, {m:N}, ranges with '-')
 - every localisation key used in Swift exists in tools/ui_strings/en.txt
 - every UI language has every key (delegates to gen_strings.py)
@@ -46,6 +47,10 @@ def walk_strings(obj, where):
             walk_strings(v, f"{where}.{k}")
 
 
+# Image sets anywhere in the asset catalogue (folders such as Illustrations/ are allowed).
+image_sets = {os.path.basename(p)[:-len(".imageset")]
+              for p in glob.glob(os.path.join(APP, "Resources", "Assets.xcassets", "**", "*.imageset"), recursive=True)}
+
 for path in sorted(glob.glob(os.path.join(APP, "Resources", "content_*.json"))):
     name = os.path.basename(path)
     with open(path, encoding="utf-8") as f:
@@ -66,6 +71,9 @@ for path in sorted(glob.glob(os.path.join(APP, "Resources", "content_*.json"))):
                 need(kf, {"value": str, "label": str}, f"{name}:{l['id']} keyFact")
             if l.get("callout"):
                 need(l["callout"], {"title": str, "body": str}, f"{name}:{l['id']} callout")
+            for img in l.get("images", []) or []:
+                if img not in image_sets:
+                    errors.append(f"{name}:{l['id']} image '{img}' not in Assets.xcassets")
     qids = set()
     for q in data["questions"]:
         need(q, {"id": str, "module": str, "prompt": str, "options": list, "answer": int, "explanation": str}, f"{name}:{q.get('id')}")
@@ -84,7 +92,7 @@ for path in sorted(glob.glob(os.path.join(APP, "Resources", "content_*.json"))):
 # Localisation keys used in Swift
 with open(os.path.join(ROOT, "tools", "ui_strings", "en.txt"), encoding="utf-8") as f:
     keys = {line.split(" = ", 1)[0] for line in f if " = " in line}
-key_re = re.compile(r'"((?:tab|badge|welcome|home|module|status|learn|lesson|content|quiz|quickRef|about|settings|common)\.[A-Za-z0-9.]+)((?: \\\([^)]*\)\)?)*)"')
+key_re = re.compile(r'"((?:tab|badge|welcome|home|module|status|learn|lesson|content|quiz|quickRef|about|settings|common|trainer)\.[A-Za-z0-9.]+)((?: \\\([^)]*\)\)?)*)"')
 for swift in glob.glob(os.path.join(APP, "**", "*.swift"), recursive=True):
     with open(swift, encoding="utf-8") as f:
         src = f.read()

@@ -95,3 +95,7 @@ trainer.breaths = Beatmungen
 settings.about = Info, Haftungsausschluss und Datenschutz
 settings.sourceCode = Quellcode
 settings.mitLicence = MIT-Lizenz
+# 1.2: NEEDS NATIVE REVIEW (machine-assisted translation of the English below)
+trainer.note = Rhythmus für Erwachsene. Nach Ertrinken zuerst 5 Initialbeatmungen. Für Kinder und Säuglinge siehe das Modul zu Kindern.
+lesson.illustration = Abbildung
+lesson.illustrationHint = Öffnet im Vollbild. Zum Zoomen mit zwei Fingern aufziehen.

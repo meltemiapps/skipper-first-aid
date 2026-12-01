@@ -1,0 +1,6 @@
+{
+  "images" : [
+    { "filename" : "primary-survey.png", "idiom" : "universal" }
+  ],
+  "info" : { "author" : "xcode", "version" : 1 }
+}

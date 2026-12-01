@@ -95,3 +95,7 @@ trainer.breaths = الأنفاس الإنقاذية
 settings.about = حول التطبيق وإخلاء المسؤولية والخصوصية
 settings.sourceCode = الشيفرة المصدرية
 settings.mitLicence = ترخيص MIT
+# 1.2: NEEDS NATIVE REVIEW (machine-assisted translation of the English below)
+trainer.note = إيقاع البالغين. بعد الغرق، ابدأ بخمسة أنفاس إنقاذ. للأطفال والرضّع، راجع وحدة الأطفال.
+lesson.illustration = رسم توضيحي
+lesson.illustrationHint = يفتح بملء الشاشة. باعد بين إصبعين للتكبير.

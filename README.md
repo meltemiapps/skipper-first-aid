@@ -15,7 +15,7 @@ English lesson content is awaiting review by a qualified first aider; do not rel
 
 ## Features
 
-- 10 modules, 21 lessons, 31 practice questions and 9 offline quick-reference cards
+- 12 modules, 68 lessons, 11 illustrations, 72 practice questions and 16 offline quick-reference cards
 - Interface in 16 languages: English, Greek, Spanish, Italian, French, Portuguese (Portugal), German, Dutch, Polish, Russian, Serbian (Cyrillic), Danish, Swedish, Norwegian Bokmål, Finnish and Arabic (right-to-left)
 - Temperature in °C or °F and measurements in metric or imperial. Both default to the device region and can be changed in Settings
 - Progress stored on the device only. No account, analytics, ads or network access

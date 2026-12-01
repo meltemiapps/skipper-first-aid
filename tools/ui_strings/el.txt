@@ -95,3 +95,7 @@ trainer.breaths = εμφυσήσεις
 settings.about = Πληροφορίες, αποποίηση και απόρρητο
 settings.sourceCode = Πηγαίος κώδικας
 settings.mitLicence = Άδεια MIT
+# 1.2: NEEDS NATIVE REVIEW (machine-assisted translation of the English below)
+trainer.note = Ρυθμός για ενήλικες. Μετά από πνιγμό, ξεκινήστε με 5 εμφυσήσεις διάσωσης. Για παιδιά και βρέφη, δείτε την ενότητα για τα παιδιά.
+lesson.illustration = εικόνα
+lesson.illustrationHint = Ανοίγει σε πλήρη οθόνη. Τσιμπήστε για μεγέθυνση.

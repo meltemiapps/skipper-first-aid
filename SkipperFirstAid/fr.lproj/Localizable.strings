@@ -97,3 +97,6 @@
 "settings.about" = "À propos, avertissement et confidentialité";
 "settings.sourceCode" = "Code source";
 "settings.mitLicence" = "Licence MIT";
+"trainer.note" = "Rythme adulte. Après une noyade, commencez par 5 insufflations. Pour les enfants et les bébés, voir le module sur les enfants.";
+"lesson.illustration" = "illustration";
+"lesson.illustrationHint" = "S’ouvre en plein écran. Pincez pour zoomer.";

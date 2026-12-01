@@ -97,3 +97,6 @@
 "settings.about" = "حول التطبيق وإخلاء المسؤولية والخصوصية";
 "settings.sourceCode" = "الشيفرة المصدرية";
 "settings.mitLicence" = "ترخيص MIT";
+"trainer.note" = "إيقاع البالغين. بعد الغرق، ابدأ بخمسة أنفاس إنقاذ. للأطفال والرضّع، راجع وحدة الأطفال.";
+"lesson.illustration" = "رسم توضيحي";
+"lesson.illustrationHint" = "يفتح بملء الشاشة. باعد بين إصبعين للتكبير.";

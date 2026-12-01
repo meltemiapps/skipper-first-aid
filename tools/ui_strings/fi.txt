@@ -95,3 +95,7 @@ trainer.breaths = puhallukset
 settings.about = Tietoja, vastuuvapaus ja tietosuoja
 settings.sourceCode = Lähdekoodi
 settings.mitLicence = MIT-lisenssi
+# 1.2: NEEDS NATIVE REVIEW (machine-assisted translation of the English below)
+trainer.note = Aikuisen rytmi. Hukkumisen jälkeen aloita 5 puhalluksella. Lapsista ja vauvoista kerrotaan lapsia käsittelevässä moduulissa.
+lesson.illustration = kuva
+lesson.illustrationHint = Avautuu koko näytölle. Zoomaa nipistämällä.

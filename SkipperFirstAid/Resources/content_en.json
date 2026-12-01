@@ -1,107 +1,230 @@
 {
-  "version": 2,
+  "version": 4,
   "modules": [
     {
       "id": "assessment",
-      "title": "Assessing a casualty",
-      "summary": "How to approach an incident on board safely and work out what is wrong, in the right order.",
+      "title": "Taking charge and assessing a casualty",
+      "summary": "Running the boat and the casualty at the same time: safety, early calls for help, the primary and secondary survey, confined spaces and records.",
       "symbol": "stethoscope",
       "lessons": [
         {
+          "id": "assessment.scene",
+          "title": "Taking charge: boat first, then casualty",
+          "intro": "On a boat the first aider is often also the skipper. Keeping the vessel safe and getting help moving are part of the first aid.",
+          "steps": [
+            {
+              "title": "Make the boat safe",
+              "body": "Slow down or heave to, secure the boom and loose lines, and check nothing else is about to go wrong: engine, steering, sea room, traffic, depth."
+            },
+            {
+              "title": "Give out jobs",
+              "body": "Name one person to helm and keep a lookout, one to call for help and handle the radio, and one to help you. Short, clear instructions to named people."
+            },
+            {
+              "title": "Call early",
+              "body": "Do not wait until you are sure. If someone is unresponsive, badly hurt or seriously ill, get the call out straight away and update it later."
+            },
+            {
+              "title": "Protect yourself",
+              "body": "Clip on, keep low and use one hand for the boat. Wear gloves if you can. You cannot help anyone if you become the second casualty."
+            },
+            {
+              "title": "Think ahead",
+              "body": "Where is the nearest safe haven with medical help? What will the weather do? Start the evacuation decision now, not when you are exhausted."
+            }
+          ],
+          "callout": {
+            "title": "Alone or short-handed",
+            "body": "Get someone else to make the call if you possibly can. If you are alone, raise the alarm with whatever is instantly to hand (DSC distress button, handheld VHF or a phone on speaker) and get back to the casualty quickly. Use hands-free so care is not interrupted for long."
+          },
+          "sources": "RCUK Guidelines 2025: First Aid; RCUK Guidelines 2025: Adult Basic Life Support; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
           "id": "assessment.primary",
           "title": "The primary survey",
-          "intro": "The primary survey finds and treats life-threatening problems first. Work through it in order every time, and act on catastrophic bleeding the moment you see it.",
+          "intro": "The primary survey finds and treats life-threatening problems in the right order. Follow it every time, even when the cause seems obvious.",
           "steps": [
             {
               "title": "Danger",
-              "body": "Make the area safe before you help. Slow or stop the boat, secure the boom and loose lines, and do not become a second casualty."
+              "body": "Check the boat, the water and the casualty's surroundings are safe for you and the crew."
             },
             {
               "title": "Catastrophic bleeding",
-              "body": "If blood is pumping or pouring from a wound, press hard on it straight away and get a crew member to keep the pressure on. Uncontrolled bleeding can kill within minutes."
+              "body": "If blood is pumping or pouring from a wound, press hard on it immediately and get a crew member to keep pressing. This comes before everything else."
             },
             {
               "title": "Response",
-              "body": "Speak loudly and gently tap the shoulders. Ask: \"Can you hear me? Open your eyes.\" Note whether they are Alert, respond to Voice, respond only to Pain, or are Unresponsive (AVPU)."
+              "body": "Speak loudly and tap the shoulders. Note whether they are Alert, respond to Voice, respond only to Pain, or are Unresponsive (AVPU)."
             },
             {
-              "title": "Shout for help",
-              "body": "Alert the rest of the crew straight away so someone can help and someone can call for assistance."
+              "title": "Responsive: ABCDE",
+              "body": "Work through Airway (can they speak clearly?), Breathing (rate, effort, colour), Circulation (bleeding, pulse, skin), Disability (AVPU, blood sugar if diabetic, pupils) and Exposure (injuries, temperature). Treat each problem as you find it, then reassess from the start. Call for help if anything is serious."
             },
             {
-              "title": "Airway",
-              "body": "If they do not respond, open the airway: one hand on the forehead, tilt the head back and lift the chin. If they are conscious but cannot speak, cough or breathe, suspect choking and give back blows and abdominal thrusts."
+              "title": "Unresponsive: get help moving",
+              "body": "Shout for the crew and have someone send the DSC alert and Mayday now. If you are alone, press the DSC distress button or call on a handheld or speakerphone, without a long delay. Then open the airway: hand on the forehead, tilt the head back and lift the chin."
             },
             {
-              "title": "Breathing",
-              "body": "Look, listen and feel for normal breathing for no more than 10 seconds. Occasional gasps are not normal breathing."
+              "title": "Check breathing",
+              "body": "Look, listen and feel for normal breathing for no more than 10 seconds. Occasional gasps, or any doubt, means not breathing normally."
             },
             {
-              "title": "Act on what you find",
-              "body": "Not breathing normally: call for help and start CPR. Breathing normally: control any remaining bleeding, then place them in the recovery position unless you suspect a spinal injury."
+              "title": "Not breathing normally",
+              "body": "Start CPR immediately and get an AED if there is one on board. After drowning, give 5 rescue breaths first."
+            },
+            {
+              "title": "Breathing normally",
+              "body": "No injury suspected: recovery position. After trauma: keep them still on their back with the airway protected and roll them only if they vomit or the airway is at risk. Check breathing continuously and be ready to start CPR."
             }
           ],
           "callout": {
-            "title": "On a moving boat",
-            "body": "Your own safety comes first. Clip on, keep low and use one hand for yourself and one for the casualty."
-          }
-        },
-        {
-          "id": "assessment.secondary",
-          "title": "Secondary survey and monitoring",
-          "intro": "Once life-threatening problems are dealt with, check the casualty from head to toe and keep a record.",
-          "steps": [
-            {
-              "title": "Ask what happened",
-              "body": "Find out how the injury happened, any symptoms, allergies, medicines and medical history."
-            },
-            {
-              "title": "Head-to-toe check",
-              "body": "Look and feel for bleeding, swelling, deformity or tenderness, starting at the head and working down."
-            },
-            {
-              "title": "Monitor and record",
-              "body": "Note breathing rate, level of response and skin colour every few minutes. Write the times down. This information helps the medical team."
-            },
-            {
-              "title": "Keep them warm",
-              "body": "Protect the casualty from wind, spray and cold surfaces, even on a warm day."
-            }
+            "title": "Choking",
+            "body": "If a conscious casualty suddenly cannot speak, breathe or cough, especially while eating, treat for choking straight away (see Choking)."
+          },
+          "sources": "RCUK Guidelines 2025: First Aid; RCUK Guidelines 2025: Adult Basic Life Support; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11",
+          "images": [
+            "primary-survey",
+            "airway"
           ]
         },
         {
-          "id": "assessment.recovery",
-          "title": "The recovery position",
-          "intro": "An unresponsive casualty who is breathing normally and has no suspected spinal injury should be placed on their side to keep the airway open.",
+          "id": "assessment.secondary",
+          "title": "Secondary survey and observations",
+          "intro": "Once life-threatening problems are under control, find everything else and keep a written record.",
           "steps": [
             {
-              "title": "Prepare",
-              "body": "Kneel beside them. Place the nearer arm at a right angle to the body, palm up."
+              "title": "History",
+              "body": "Ask about symptoms, allergies, medicines (especially blood thinners and insulin), past medical problems, last food and drink, and events leading up to it."
             },
             {
-              "title": "Roll",
-              "body": "Bring the far arm across the chest and hold the back of the hand against their near cheek. Bend the far knee and pull on it to roll them towards you."
+              "title": "Never delay treatment",
+              "body": "The secondary survey comes after life-threatening problems are treated and must not hold up treatment, the call for help or evacuation. In an unstable casualty, keep reassessing the ABCDE instead."
+            },
+            {
+              "title": "Head-to-toe",
+              "body": "Look and feel from head to toe for bleeding, swelling, deformity, wounds and tenderness, including under foul-weather gear. Do not roll a casualty with a suspected spinal injury just to check the back."
+            },
+            {
+              "title": "Observations",
+              "body": "Record level of response (AVPU), breathing rate, pulse rate, skin colour and temperature, and any pain score, with times. Repeat every 5 to 10 minutes in a stable casualty, and as often as you can in an unstable one."
+            },
+            {
+              "title": "Look for change",
+              "body": "A casualty who is getting worse (more drowsy, faster breathing, paler, more pain) needs a higher priority call. Update the Coastguard."
+            },
+            {
+              "title": "Keep them warm",
+              "body": "Insulate them from the deck and wind, even on a warm day. Shock and blood loss make people cold quickly."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid; Published marine first aid course outcomes",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "assessment.recovery",
+          "title": "The recovery position, including small spaces",
+          "steps": [
+            {
+              "title": "When to use it",
+              "body": "For a casualty who is breathing normally but has a reduced level of response, and has no suspected injury. Not for abnormal (agonal) breathing, which needs CPR."
+            },
+            {
+              "title": "Trauma: do not roll routinely",
+              "body": "After a fall, blow or other injury, leave a casualty who is breathing normally on their back and protect the airway. Roll them only if they vomit, the airway is at risk or you must move them for safety."
+            },
+            {
+              "title": "Roll them",
+              "body": "Kneel beside them, place the near arm at a right angle, bring the far arm across the chest with the back of the hand against their cheek, bend the far knee and roll them towards you."
             },
             {
               "title": "Open the airway",
-              "body": "Tilt the head back so the airway stays open and any fluid can drain from the mouth."
+              "body": "Tilt the head back so the airway stays open and fluid drains from the mouth. Keep checking breathing."
             },
             {
-              "title": "Keep checking",
-              "body": "Check breathing regularly. If breathing stops or becomes abnormal, roll them onto their back and start CPR."
+              "title": "Small spaces",
+              "body": "In a cockpit, bunk or narrow cabin, any stable side-lying position that keeps the mouth lower than the throat will do. Use cushions, sail bags or your knees to stop them rolling with the boat."
+            },
+            {
+              "title": "If you must roll an injured casualty",
+              "body": "Roll them as a unit with helpers, keeping head, neck and body in line. The airway always comes first."
+            },
+            {
+              "title": "Long periods on their side",
+              "body": "If someone has to stay in the recovery position for a long time and it is safe to move them, consider turning them to the other side about every 30 minutes to protect the lower arm. Do not turn an injured casualty for this reason."
             }
           ],
-          "callout": {
-            "title": "Suspected spinal injury",
-            "body": "After a fall or heavy blow, keep them on their back with the head and neck still and watch the airway closely. Roll them onto their side, keeping head, neck and body in line, only if they vomit, the airway is at risk or you have to leave them."
-          }
+          "sources": "RCUK Guidelines 2025: First Aid; Published marine first aid course outcomes; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11",
+          "images": [
+            "recovery-position"
+          ]
+        },
+        {
+          "id": "assessment.confined",
+          "title": "Casualty care in confined spaces",
+          "intro": "Boats are full of small spaces where it is hard to reach, position and resuscitate a casualty.",
+          "steps": [
+            {
+              "title": "Work where they are",
+              "body": "Below deck it is often safer to treat in place than to move someone up a steep companionway. Make room by clearing the floor and lifting the table."
+            },
+            {
+              "title": "Your position",
+              "body": "Brace yourself against bunks or the galley. Kneel or sit facing the casualty's head so you can watch the airway as the boat moves."
+            },
+            {
+              "title": "CPR below deck",
+              "body": "CPR needs a firm surface: the cabin sole, not a bunk. If you cannot do effective compressions where they are, move them to the nearest flat area quickly."
+            },
+            {
+              "title": "Fore-cabin, heads and engine space",
+              "body": "If someone collapses in a small compartment, check for fumes (carbon monoxide, fuel, battery gas) before you go in. Ventilate, and get them out to fresh air if it is safe to do so."
+            },
+            {
+              "title": "Getting them on deck",
+              "body": "Moving an unresponsive person up a companionway needs a plan: a halyard, sail or strop and enough crew. Take your time, protect the head and keep the airway clear."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid; Published marine first aid course outcomes; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "assessment.records",
+          "title": "Incident records and reporting",
+          "intro": "A short written record helps the doctor on the radio, the rescuers and the hospital, and protects you.",
+          "steps": [
+            {
+              "title": "Start a log",
+              "body": "Write down the time of the incident, what happened, what you found and every treatment, with times. Use the log book if there is nothing else."
+            },
+            {
+              "title": "Observations chart",
+              "body": "Record AVPU, breathing, pulse and skin every 5 to 10 minutes. Trends matter more than single readings."
+            },
+            {
+              "title": "Medicines given",
+              "body": "Note the name, dose, time and who gave each medicine, including the casualty's own (inhalers, auto-injectors, insulin)."
+            },
+            {
+              "title": "Hand it over",
+              "body": "Give a copy of your record to the lifeboat, helicopter crew or hospital. It saves time and avoids repeated doses."
+            },
+            {
+              "title": "Reporting",
+              "body": "Commercial vessels must report accidents and serious injuries to the authorities; check your flag state's current rules (in the UK, the MAIB). Leisure skippers should still keep a record."
+            }
+          ],
+          "sources": "Published marine first aid course outcomes; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
         }
       ]
     },
     {
       "id": "cpr",
-      "title": "CPR and resuscitation",
-      "summary": "Cardiopulmonary resuscitation for adults, the drowning sequence and using a defibrillator.",
+      "title": "CPR, defibrillation and choking",
+      "summary": "Adult CPR, the drowning sequence, using an AED on a boat, and choking in adults.",
       "symbol": "heart.text.square",
       "lessons": [
         {
@@ -124,280 +247,538 @@
           "steps": [
             {
               "title": "Call for help",
-              "body": "Send a Mayday on VHF Channel 16 or press the DSC distress button. In mobile range, call 112 (or 999 in the UK) and ask for the Coastguard."
+              "body": "Ask a crew member to send the DSC distress alert and voice Mayday on VHF Channel 16. If you are alone, press the DSC button or call on a handheld or speakerphone, then start CPR straight away. In mobile range, 112 or 999 reaches the Coastguard."
             },
             {
               "title": "Position",
-              "body": "Lay the casualty on their back on a firm, flat surface. On a small boat, the cockpit sole is often the best place."
+              "body": "Lay them on their back on a firm, flat surface. On a small boat the cockpit sole or cabin sole is usually best."
             },
             {
               "title": "Compressions",
-              "body": "Heel of one hand in the centre of the chest, the other hand on top. Arms straight, push down {cm:5-6} and let the chest fully rise between compressions."
+              "body": "Heel of one hand in the centre of the chest, other hand on top, arms straight. Push down {cm:5-6} at 100 to 120 a minute and let the chest come fully back up."
             },
             {
               "title": "Rescue breaths",
-              "body": "After 30 compressions, open the airway, pinch the nose and give 2 breaths, each lasting about 1 second, watching the chest rise."
+              "body": "After 30 compressions, open the airway, pinch the nose and give 2 breaths of about 1 second each, just enough to make the chest rise."
             },
             {
               "title": "Keep going",
-              "body": "Continue 30 : 2 until help takes over, the casualty starts breathing normally or you are too exhausted. Swap rescuers every 2 minutes if you can."
+              "body": "Continue 30 : 2 until help takes over, they start breathing normally or you are too exhausted. Swap rescuers every 2 minutes with minimal pause."
             },
             {
-              "title": "Defibrillator",
-              "body": "If an AED is available, switch it on and follow its voice prompts as soon as it arrives. Keep compressions going while the pads are attached."
+              "title": "AED",
+              "body": "As soon as an AED arrives, switch it on and follow the prompts. Keep compressions going while the pads go on."
             }
           ],
           "callout": {
-            "title": "Unable to give breaths?",
-            "body": "Give continuous chest compressions without stopping. Compressions alone are far better than doing nothing. After drowning, breaths matter most: give them if you possibly can."
-          }
+            "title": "Unable or unwilling to give breaths?",
+            "body": "Give continuous chest compressions. They are far better than nothing. After drowning, give breaths if you possibly can."
+          },
+          "sources": "RCUK Guidelines 2025: Adult Basic Life Support; RCUK AED guidance",
+          "reviewed": "2026-11",
+          "images": [
+            "cpr-adult"
+          ]
         },
         {
           "id": "cpr.drowning",
           "title": "Resuscitating a drowning casualty",
-          "intro": "In drowning the heart usually stops because of a lack of oxygen, so getting oxygen in comes first. Breaths are essential, not optional.",
+          "intro": "In drowning the heart stops from lack of oxygen, so getting oxygen in comes first.",
           "steps": [
             {
               "title": "Do not become a casualty",
-              "body": "Reach or throw a line, lifebuoy or rescue sling rather than entering the water. Only trained, equipped crew should go in, and only after help has been called."
+              "body": "Reach or throw a line, lifebuoy or rescue sling. Only trained, equipped crew should enter the water, and only after help has been called."
             },
             {
-              "title": "Call for help early",
-              "body": "Send a Mayday on VHF Channel 16 or press the DSC distress button. Ask a crew member to do this while you start care."
+              "title": "Call early",
+              "body": "Send the DSC alert and voice Mayday as soon as someone goes into the water."
             },
             {
-              "title": "Recover horizontally",
-              "body": "Get the casualty aboard as horizontally as you can and handle them gently. A vertical lift after long immersion can cause collapse."
+              "title": "Recover quickly",
+              "body": "Get them aboard as fast as is safe. Keep them horizontal if you can, but never let that delay getting them out or starting lifesaving care."
             },
             {
-              "title": "Check breathing",
-              "body": "Open the airway and check for normal breathing for no more than 10 seconds."
-            },
-            {
-              "title": "5 initial rescue breaths",
-              "body": "If they are not breathing normally, give 5 rescue breaths, each about 1 second, watching the chest rise. Use a face shield if you have one."
+              "title": "5 rescue breaths",
+              "body": "If they are unresponsive and not breathing normally, open the airway and give 5 rescue breaths, watching the chest rise."
             },
             {
               "title": "Start CPR",
-              "body": "Give 30 compressions then 2 breaths, and keep going. Do not try to drain water from the lungs; it delays oxygen."
+              "body": "Then 30 compressions to 2 breaths. Do not try to drain water from the lungs. If you cannot deliver breaths, do not hold back: give continuous compressions and add breaths when you can."
             },
             {
-              "title": "Use an AED",
-              "body": "As soon as one arrives, move the casualty away from standing water, dry the chest quickly and attach the pads while CPR continues."
+              "title": "AED",
+              "body": "Move them out of standing water, dry the chest quickly and attach the pads while CPR continues."
             },
             {
-              "title": "Expect vomiting",
-              "body": "Water and stomach contents often come up. Turn them onto their side, clear the mouth, roll them back and continue."
+              "title": "Vomiting",
+              "body": "Expect it. Turn them onto their side, clear the mouth, roll them back and continue."
             },
             {
-              "title": "If they start breathing",
-              "body": "Place them in the recovery position, keep them warm and sheltered, and monitor breathing continuously. Be ready to restart CPR."
+              "title": "If they recover",
+              "body": "Recovery position, keep them warm and sheltered, and watch breathing continuously. Breathing problems can develop hours later."
             }
           ],
           "callout": {
             "title": "Always hospital",
-            "body": "Anyone who has needed rescue breaths or CPR, or who coughs, is breathless or confused after inhaling water, must be assessed in hospital even if they seem to recover. Breathing problems can develop hours later. Arrange evacuation or head for port."
-          }
+            "body": "Anyone who needed rescue breaths or CPR, or who coughs, is breathless or confused after inhaling water, must be assessed in hospital, even if they seem well."
+          },
+          "sources": "RCUK Guidelines 2025: First Aid; RCUK Guidelines 2025: Adult Basic Life Support; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
         },
         {
           "id": "cpr.aed",
-          "title": "Using a defibrillator (AED)",
-          "intro": "An automated external defibrillator analyses the heart rhythm and tells you exactly what to do.",
+          "title": "Using a defibrillator (AED) on a boat",
+          "intro": "An AED analyses the heart rhythm and tells you exactly what to do. Using one early saves lives.",
           "steps": [
             {
               "title": "Switch on",
-              "body": "Turn the AED on and follow the spoken instructions. Keep CPR going while someone else prepares it."
+              "body": "Turn it on and follow the voice prompts. One person keeps CPR going while another prepares the AED."
             },
             {
-              "title": "Away from water",
-              "body": "Move the casualty out of standing water and off wet metal if you can. The AED is safe to use on a wet deck once the chest is dry and nobody is touching the casualty."
+              "title": "Water and metal",
+              "body": "Move the casualty out of standing water and off wet metal if you can. The AED is safe on a wet deck once the chest is dry and nobody touches the casualty during analysis or the shock."
             },
             {
               "title": "Bare, dry chest",
-              "body": "Remove or cut away clothing and the lifejacket from the chest. Wipe the chest dry so the pads stick, and remove any medication patches."
+              "body": "Open or cut away clothing and the lifejacket. Wipe the chest dry and remove medication patches. Shave or rip off thick chest hair if pads will not stick."
             },
             {
-              "title": "Attach the pads",
-              "body": "Adults: place the pads exactly as shown on the pictures, one below the right collarbone and one on the left side of the chest below the armpit. Avoid placing a pad directly over an implanted device under the skin."
+              "title": "Adult pads",
+              "body": "Place them exactly as the pictures show: one below the right collarbone, one on the left side below the armpit. Avoid placing a pad directly over an implanted device."
             },
             {
-              "title": "Children",
-              "body": "For a child under about 8 years, use paediatric pads or the AED's child setting if it has one, placing pads front and back as the pictures show. If neither is available, use the adult pads; do not delay."
+              "title": "Children under 25 kg",
+              "body": "Roughly under 8 years: use the child pads or child mode if the AED has them, and place pads as the device pictures show, usually one on the front and one on the back. Pads must never touch or overlap."
             },
             {
-              "title": "Stand clear",
-              "body": "Make sure nobody touches the casualty while the AED analyses or delivers a shock."
+              "title": "No child option?",
+              "body": "Use adult pads and adult mode without delay, front and back if they would otherwise touch."
             },
             {
-              "title": "Resume CPR",
-              "body": "Restart compressions straight away when told to and keep following the prompts until help takes over."
+              "title": "Stand clear and resume",
+              "body": "Nobody touches the casualty during analysis or shock. Restart compressions immediately when told to."
             }
+          ],
+          "sources": "RCUK AED guidance; RCUK Guidelines 2025: Adult Basic Life Support; RCUK Guidelines 2025: Paediatric Life Support",
+          "reviewed": "2026-11",
+          "images": [
+            "aed-pads"
+          ]
+        },
+        {
+          "id": "cpr.choking-adult",
+          "title": "Choking in adults",
+          "steps": [
+            {
+              "title": "Recognise it",
+              "body": "Sudden inability to speak, breathe or cough, often while eating, sometimes clutching the throat. Ask: \"Are you choking?\""
+            },
+            {
+              "title": "Effective cough",
+              "body": "If they can cough strongly, encourage them to keep coughing and stay with them. Do nothing else yet."
+            },
+            {
+              "title": "Back blows",
+              "body": "If the cough becomes ineffective, lean them forward and give up to 5 sharp blows between the shoulder blades with the heel of your hand, checking after each."
+            },
+            {
+              "title": "Abdominal thrusts",
+              "body": "If that fails, stand behind them, fist just above the navel, other hand over it, and pull sharply inwards and upwards up to 5 times."
+            },
+            {
+              "title": "Call and repeat",
+              "body": "If still choking, call for help (Mayday if they are deteriorating) and keep alternating 5 back blows and 5 abdominal thrusts."
+            },
+            {
+              "title": "If they become unresponsive",
+              "body": "Lower them carefully to the deck, make sure the Mayday has gone, and start CPR. Never do blind finger sweeps; only remove an object you can clearly see."
+            },
+            {
+              "title": "Afterwards",
+              "body": "Anyone who needed abdominal thrusts or chest compressions must be checked by a doctor, as internal injury is possible."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid",
+          "reviewed": "2026-11",
+          "images": [
+            "choking"
           ]
         }
       ]
     },
     {
       "id": "cold",
-      "title": "Cold water and hypothermia",
-      "summary": "Cold water shock, swim failure and hypothermia, and how to treat a casualty recovered from cold water.",
+      "title": "Cold water, recovery and hypothermia",
+      "summary": "Cold water shock, recovering a person from the water, hypothermia from mild to severe, and cold injuries.",
       "symbol": "thermometer.snowflake",
       "lessons": [
         {
           "id": "cold.immersion",
           "title": "Stages of cold water immersion",
-          "intro": "Water below {temp:15} can be dangerous. Most immersion deaths happen long before hypothermia sets in.",
           "keyFacts": [
             {
-              "value": "1 min",
-              "label": "cold shock: gasping"
+              "value": "~1 min",
+              "label": "cold shock (illustrative)"
             },
             {
-              "value": "10–30 min",
-              "label": "swim failure"
+              "value": "~10–30 min",
+              "label": "swim failure (illustrative)"
             },
             {
               "value": "30 min +",
-              "label": "hypothermia"
+              "label": "hypothermia (illustrative)"
             }
           ],
           "steps": [
             {
               "title": "Cold water shock",
-              "body": "Sudden immersion causes uncontrolled gasping and fast breathing. If the head is under water, water can be inhaled."
+              "body": "Sudden immersion in water below {temp:15} causes gasping and fast breathing for about a minute. If the head goes under, water is inhaled."
             },
             {
               "title": "Float first",
-              "body": "Fight the urge to swim hard. Lean back, spread your arms and legs and float until your breathing settles, usually within a minute or two."
+              "body": "Lean back, spread arms and legs and float until breathing settles. Do not try to swim hard straight away."
             },
             {
               "title": "Swim failure",
-              "body": "Cold muscles in the arms and legs stop working, making it hard to swim or hold on."
+              "body": "Cold arms and legs stop working, usually within the first 30 minutes, making it hard to swim, hold a line or climb out."
             },
             {
               "title": "Hypothermia",
-              "body": "The core temperature falls below {temp:35}. A lifejacket keeps the airway clear long enough for rescue."
+              "body": "Core temperature falls below {temp:35}. In cold water this typically takes 30 minutes or more; a lifejacket keeps the airway clear long enough for rescue."
+            },
+            {
+              "title": "The timings vary",
+              "body": "The times shown are illustrative, not predictions. Water temperature, clothing, body build, sea state and exhaustion all change them. Act fast whatever the numbers say."
             }
           ],
           "callout": {
             "title": "Wear a lifejacket",
-            "body": "A correctly fitted lifejacket with a crotch strap is the single most effective protection against drowning."
-          }
+            "body": "A correctly fitted lifejacket with a crotch strap, and a spray hood in rough water, is the most effective protection against drowning."
+          },
+          "sources": "RCUK Guidelines 2025: First Aid; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "cold.recovery",
+          "title": "Recovering a person from the water",
+          "intro": "Recovery is often the most dangerous part of a man overboard for both casualty and crew.",
+          "steps": [
+            {
+              "title": "Keep sight of them",
+              "body": "Shout \"Man overboard\", point continuously, press MOB on the plotter and throw a lifebuoy or danbuoy."
+            },
+            {
+              "title": "Call early",
+              "body": "Send the DSC alert and Mayday while you manoeuvre. Others may get there first."
+            },
+            {
+              "title": "Get them out",
+              "body": "Use a recovery sling, parbuckle, halyard or bathing ladder. Horizontal recovery is best after long immersion, but speed matters more if they are unresponsive."
+            },
+            {
+              "title": "Post-rescue collapse",
+              "body": "A cold casualty can collapse during or just after rescue. Handle them gently, keep them lying down and do not let them walk or climb if they have been in for a long time."
+            },
+            {
+              "title": "Assess straight away",
+              "body": "Primary survey on deck. If not breathing normally: 5 rescue breaths, then CPR."
+            },
+            {
+              "title": "Monitor",
+              "body": "Watch breathing, response and temperature closely for the next hours. Any cough, breathlessness or confusion needs hospital assessment."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11",
+          "images": [
+            "insulation"
+          ]
         },
         {
           "id": "cold.hypothermia",
           "title": "Recognising and treating hypothermia",
-          "intro": "Hypothermia can develop in the water, in a wet boat or after long exposure to wind and spray.",
           "steps": [
             {
-              "title": "Recognise it",
-              "body": "Shivering, pale cold skin, clumsiness and confusion. As it gets worse, shivering may stop and the casualty becomes drowsy or unresponsive."
+              "title": "Mild",
+              "body": "Shivering, cold pale skin, clumsiness, poor judgement. Still able to talk sensibly."
             },
             {
-              "title": "Handle gently",
-              "body": "Lift a casualty from the water horizontally if possible and avoid rough handling. Sudden movement can trigger collapse."
+              "title": "Moderate to severe",
+              "body": "Shivering may stop. Confusion, drowsiness, slow breathing, weak pulse, then unresponsiveness. This is life-threatening."
             },
             {
               "title": "Shelter and insulate",
-              "body": "Move them out of the wind. Replace wet clothes with dry ones if sheltered, then wrap them in blankets or a survival bag, covering the head."
+              "body": "Get them out of the wind. Gently remove wet clothing in shelter, then wrap in dry blankets, sleeping bags or a survival bag, covering the head. Insulate from the deck."
             },
             {
-              "title": "Warm drinks if alert",
-              "body": "Give warm, sweet drinks only if they are fully alert and able to swallow. No alcohol."
+              "title": "Handle gently",
+              "body": "Keep a moderate to severe casualty lying flat and still. Rough handling can trigger a dangerous heart rhythm."
             },
             {
-              "title": "Avoid",
-              "body": "Do not rub the limbs, apply direct heat to the skin or put them in a hot shower."
+              "title": "Warm drinks only if alert",
+              "body": "Warm, sweet drinks only if fully alert and able to swallow. No alcohol, no hot baths, no rubbing, no direct heat on the skin."
             },
             {
-              "title": "Get help",
-              "body": "Seek medical help. Monitor breathing closely and be ready to start CPR."
+              "title": "Severe hypothermia",
+              "body": "Send a Mayday; they need hospital rewarming. Only when you suspect severe hypothermia, take up to a minute to check breathing, because it may be very slow. If not breathing normally, start CPR and continue. In every other situation, including drowning, check for no more than 10 seconds."
             }
+          ],
+          "callout": {
+            "title": "Never assume they are dead",
+            "body": "A very cold casualty can survive prolonged resuscitation. Keep going until help takes over."
+          },
+          "sources": "RCUK Guidelines 2025: First Aid; RCUK Guidelines 2025: Adult Basic Life Support; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11",
+          "images": [
+            "insulation"
           ]
+        },
+        {
+          "id": "cold.injuries",
+          "title": "Cold injuries: frostbite and immersion foot",
+          "steps": [
+            {
+              "title": "Immersion foot",
+              "body": "Feet or hands that stay cold and wet for many hours become numb, swollen and painful when they warm. Prevent it with dry socks and gloves and regular checks on long passages."
+            },
+            {
+              "title": "Frostbite",
+              "body": "Hard, white or grey, numb skin, usually fingers, toes, nose or ears, in freezing conditions."
+            },
+            {
+              "title": "Treatment",
+              "body": "Shelter, remove tight items and rewarm gently in body heat or warm (not hot) water only if there is no risk of refreezing. Do not rub."
+            },
+            {
+              "title": "Get advice",
+              "body": "Blisters, colour change or loss of feeling need medical assessment. Get radio medical advice offshore."
+            }
+          ],
+          "sources": "NHS conditions pages",
+          "reviewed": "2026-11"
         }
       ]
     },
     {
       "id": "bleeding",
-      "title": "Bleeding and shock",
-      "summary": "Controlling serious bleeding and recognising and treating shock.",
+      "title": "Bleeding, wounds and shock",
+      "summary": "Life-threatening bleeding, amputation and crush injuries, shock, minor injuries, dressings and bandages, and preventing infection.",
       "symbol": "drop",
       "lessons": [
         {
           "id": "bleeding.control",
           "title": "Controlling serious bleeding",
+          "keyFacts": [
+            {
+              "value": "{cm:5-7}",
+              "label": "tourniquet above wound"
+            },
+            {
+              "value": "Time",
+              "label": "write it on the tourniquet"
+            }
+          ],
           "steps": [
             {
-              "title": "Protect yourself",
-              "body": "Wear disposable gloves if you have them, but do not delay pressure on a life-threatening bleed to find them."
+              "title": "Press hard, now",
+              "body": "Press firmly on the exact bleeding point with a dressing or any clean cloth. Do not delay for gloves or to look for a kit."
             },
             {
-              "title": "Direct pressure",
-              "body": "Press firmly on the wound with a sterile dressing or clean pad and keep the pressure on without lifting to look."
+              "title": "Keep the pressure on",
+              "body": "Do not lift to check. If blood soaks through, press harder on the bleeding point. One extra pad on top is fine, but a pile of dressings hides the wound and spreads the pressure."
             },
             {
-              "title": "If blood seeps through",
-              "body": "Do not remove the first dressing. Add another pad on top and press harder."
+              "title": "Pack deep wounds",
+              "body": "For a deep wound in a limb, junction (groin, armpit) or neck, pack gauze or a haemostatic dressing firmly into the wound and press for several minutes. Do not pack chest or abdominal wounds."
             },
             {
-              "title": "Haemostatic dressing",
-              "body": "If your kit has one and you have been trained, pack it into a deep wound and keep firm pressure on it for several minutes. Do not pack wounds to the chest, abdomen or neck."
+              "title": "Tourniquet",
+              "body": "If limb bleeding is life-threatening and not controlled by pressure, apply a commercial tourniquet {cm:5-7} above the wound, not over a joint, and tighten until bleeding stops. It hurts. Write the time on it."
             },
             {
-              "title": "Tourniquet for a limb",
-              "body": "If life-threatening bleeding from an arm or leg is not controlled by pressure, apply a commercial tourniquet {cm:5-7} above the wound, not over a joint, and tighten until the bleeding stops. It will hurt. Note the time and never loosen it yourself."
+              "title": "Second tourniquet",
+              "body": "If bleeding continues, apply a second tourniquet just above the first. Never loosen or remove a tourniquet; only a healthcare professional should."
             },
             {
               "title": "Bandage",
-              "body": "Once bleeding is controlled, secure the dressing with a firm bandage. Check fingers or toes beyond it stay warm and pink."
+              "body": "When bleeding is controlled by pressure, apply a firm bandage over the dressing. With ordinary bandages, check fingers or toes stay warm and pink; loosen and re-apply if they go cold, blue or numb. This check does not apply to a tourniquet."
             },
             {
-              "title": "Call for help",
-              "body": "Life-threatening bleeding needs a Mayday and urgent evacuation. Watch for signs of shock."
+              "title": "Mayday and shock",
+              "body": "Life-threatening bleeding needs a Mayday and urgent evacuation. Treat for shock."
             }
           ],
           "callout": {
-            "title": "Tourniquets and training",
-            "body": "Improvised tourniquets often fail. Carry a commercial tourniquet only if you have been shown how to use it. Do not pull out an embedded object: press around it and pad either side before bandaging."
-          }
+            "title": "Embedded objects",
+            "body": "Do not remove them. Press around the object and pad either side before bandaging."
+          },
+          "sources": "RCUK Guidelines 2025: First Aid; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11",
+          "images": [
+            "bleeding",
+            "tourniquet"
+          ]
+        },
+        {
+          "id": "bleeding.trauma",
+          "title": "Amputation, crush and propeller injuries",
+          "steps": [
+            {
+              "title": "Stop the engine",
+              "body": "For a propeller or winch injury, stop the engine or winch and make the area safe before anything else."
+            },
+            {
+              "title": "Control the bleeding",
+              "body": "Direct pressure, packing and tourniquet as for serious bleeding. Propeller wounds are often multiple and deep; treat the worst bleeding first."
+            },
+            {
+              "title": "Amputated part",
+              "body": "Wrap it in a damp clean cloth, seal it in a plastic bag and keep it cool, not in direct contact with ice. Send it with the casualty."
+            },
+            {
+              "title": "Crush injuries",
+              "body": "Release a trapped limb as quickly as possible. Expect shock and severe pain; watch for collapse after release."
+            },
+            {
+              "title": "Mayday",
+              "body": "These are life-threatening injuries: Mayday, evacuation, and treat for shock and hypothermia."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid; Published first aid advice",
+          "reviewed": "2026-11"
         },
         {
           "id": "bleeding.shock",
           "title": "Recognising and treating shock",
-          "intro": "Shock is a life-threatening drop in circulation, often caused by blood loss, burns or severe illness.",
+          "intro": "Shock means the body's organs are not getting enough blood. It can follow bleeding, burns, severe illness or allergy.",
           "steps": [
             {
               "title": "Signs",
-              "body": "Pale, cold, clammy skin; fast, weak pulse; fast, shallow breathing; thirst, anxiety or confusion."
+              "body": "Pale, cold, clammy skin; fast, weak pulse; fast, shallow breathing; thirst; anxiety, confusion, then drowsiness. Blue-grey lips are a late sign."
             },
             {
               "title": "Treat the cause",
-              "body": "Control any bleeding first."
+              "body": "Stop any bleeding first. Think about hidden causes: chest, abdominal or pelvic injury, burns, severe infection or allergy."
             },
             {
-              "title": "Position for comfort and safety",
-              "body": "Help them lie flat if they can breathe comfortably that way. If breathing is difficult, let them sit up. Do not raise the legs if they have a leg, hip, pelvic, spinal or head injury, or if it makes breathing harder."
+              "title": "Position",
+              "body": "Help them lie flat if they can breathe comfortably. If breathing is difficult, let them sit up. Do not raise the legs if there is a leg, hip, pelvic, spinal or head injury, or if it makes breathing worse."
             },
             {
-              "title": "Keep warm and reassure",
-              "body": "Loosen tight clothing and insulate them from the deck and wind. Give nothing to eat or drink; moisten the lips if they are very thirsty."
+              "title": "Warm and calm",
+              "body": "Insulate from the deck and wind, loosen tight clothing and reassure them. Nothing to eat or drink; moisten the lips if very thirsty."
             },
             {
-              "title": "Call for help",
-              "body": "Shock is a medical emergency. Send a Mayday or Pan-Pan as appropriate, record breathing, pulse and response every few minutes and be ready to start CPR."
+              "title": "Call: Mayday",
+              "body": "Shock with signs of getting worse is grave and imminent danger: send a Mayday. Use Pan-Pan only if the situation is urgent but not yet life-threatening."
+            },
+            {
+              "title": "Monitor",
+              "body": "Record response, breathing and pulse every 5 minutes. Be ready to start CPR."
             }
-          ]
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid; HM Coastguard and MCA distress procedures; DSC equipment manuals; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "bleeding.minor",
+          "title": "Minor injuries: cuts, grazes, bruises, splinters",
+          "steps": [
+            {
+              "title": "Cuts and grazes",
+              "body": "Rinse with clean drinking water until visibly clean, pat dry and cover with a sterile dressing or plaster. Seawater and bilge water are not clean."
+            },
+            {
+              "title": "When to get help",
+              "body": "Deep, gaping or dirty wounds, wounds from fish, rope or machinery, bites, and wounds over joints may need closure, antibiotics or a tetanus check."
+            },
+            {
+              "title": "Bruises",
+              "body": "Rest, a cold compress wrapped in cloth for up to 20 minutes, and raise the part if comfortable."
+            },
+            {
+              "title": "Splinters",
+              "body": "Remove small, shallow splinters with clean tweezers, pulling in the line they went in. Leave deep or glass splinters for a clinician."
+            },
+            {
+              "title": "Fish hooks",
+              "body": "If the barb is buried, do not pull it back out. Cut the line, pad around it and get it removed ashore unless you have been trained."
+            },
+            {
+              "title": "Rope burns and nosebleeds",
+              "body": "Cool rope burns under clean water and cover. For a nosebleed, sit leaning forward and pinch the soft part of the nose for 10 to 15 minutes."
+            }
+          ],
+          "sources": "NHS conditions pages; Published first aid advice; Published marine first aid course outcomes",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "bleeding.dressings",
+          "title": "Dressings, bandages and improvising",
+          "steps": [
+            {
+              "title": "Sterile dressings",
+              "body": "Pick one larger than the wound. Hold the pad by the edges and place it straight on; do not slide it."
+            },
+            {
+              "title": "Roller bandages",
+              "body": "Wrap firmly from below the injury upwards, each turn covering two-thirds of the last. Check circulation beyond it."
+            },
+            {
+              "title": "Triangular bandages",
+              "body": "Make an arm sling to support an injured arm, or fold into a broad bandage to secure a splint."
+            },
+            {
+              "title": "Improvise",
+              "body": "Clean T-shirts, tea towels and sail ties make pads and bandages. Cling film covers burns. Rolled sleeping mats, magazines and battens make splints."
+            },
+            {
+              "title": "Keep it clean",
+              "body": "Wash or gel your hands, wear gloves if you have them, and do not touch the side of the dressing that goes on the wound."
+            }
+          ],
+          "sources": "Published marine first aid course outcomes; Published first aid advice",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "bleeding.infection",
+          "title": "Preventing infection and protecting yourself",
+          "steps": [
+            {
+              "title": "Hands",
+              "body": "Wash with soap and water or use alcohol gel before and after treating anyone. Fresh water is precious on board; gel saves it."
+            },
+            {
+              "title": "Barriers",
+              "body": "Wear disposable gloves for blood and body fluids. Use a face shield or pocket mask for rescue breaths if you have one."
+            },
+            {
+              "title": "Spills",
+              "body": "Clean blood or vomit with disposable cloths and diluted bleach where you have it; bag the waste and seal it."
+            },
+            {
+              "title": "Sharps",
+              "body": "Keep needles from auto-injectors or insulin in a rigid container."
+            },
+            {
+              "title": "Wound infection",
+              "body": "Increasing redness, heat, swelling, pus, red streaks or fever after a wound need medical advice. Offshore, get radio medical advice early."
+            }
+          ],
+          "sources": "Published marine first aid course outcomes; NHS conditions pages",
+          "reviewed": "2026-11"
         }
       ]
     },
     {
       "id": "burns",
-      "title": "Burns and scalds",
-      "summary": "Treating burns from galley stoves, hot liquids, engines and the sun.",
+      "title": "Burns, scalds, chemicals, electricity and smoke",
+      "summary": "Heat burns and scalds from galleys and engines, chemical and electrical burns, and smoke inhalation.",
       "symbol": "flame",
       "lessons": [
         {
-          "id": "burns.treatment",
-          "title": "Treating burns and scalds",
+          "id": "burns.thermal",
+          "title": "Burns and scalds",
           "keyFacts": [
             {
               "value": "20 min",
@@ -405,193 +786,606 @@
             },
             {
               "value": "Cling film",
-              "label": "to cover it loosely"
+              "label": "loosely, never on the face"
             }
           ],
           "steps": [
             {
               "title": "Stop the burning",
-              "body": "Remove the casualty from the heat source safely. Turn off gas at the cylinder if it is safe to do so."
+              "body": "Remove them from the heat safely. Turn off gas at the cylinder if it is safe. Remove clothing soaked in hot liquid unless it is stuck."
             },
             {
-              "title": "Cool it",
-              "body": "Cool the burn under cool or lukewarm running water for 20 minutes. Use clean fresh water if you have it."
+              "title": "Cool for 20 minutes",
+              "body": "Cool the burn under cool or lukewarm running water for 20 minutes. Use clean fresh water if you can; seawater is better than nothing."
+            },
+            {
+              "title": "Prevent hypothermia",
+              "body": "Cool only the burn and keep the rest of the body covered and warm, especially children and large burns."
             },
             {
               "title": "Remove jewellery",
-              "body": "Take off rings, watches and clothing near the burn before it swells, unless they are stuck to the skin."
+              "body": "Take off rings, watches and tight items near the burn before it swells."
             },
             {
               "title": "Cover",
-              "body": "Cover loosely with cling film or a clean plastic bag. Do not wrap cling film around a limb."
+              "body": "Lay cling film loosely along a limb or use a clean plastic bag over a hand. Do not wrap it round a limb, and never put cling film on the face; cool the face with wet cloths instead."
             },
             {
               "title": "Do not",
-              "body": "Do not use ice, creams or butter, and do not burst blisters."
+              "body": "No ice, creams, butter or toothpaste. Do not burst blisters."
             },
             {
-              "title": "Get help",
-              "body": "Seek medical advice for burns larger than the casualty's hand, deep burns, or burns to the face, hands, feet or genitals."
+              "title": "Serious burns",
+              "body": "Send a Pan-Pan for radio medical advice, or a Mayday if breathing is affected, for burns larger than the casualty's hand, deep burns, and burns to the face, neck, hands, feet, genitals or all the way round a limb. Any burn in a child or older person needs advice."
             }
           ],
-          "callout": {
-            "title": "Keep them warm",
-            "body": "Cooling a large burn can cause hypothermia. Keep the rest of the body warm while you cool the burned area."
-          }
+          "sources": "NHS conditions pages; Published first aid advice; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "burns.chemical",
+          "title": "Chemical burns and chemicals in the eye",
+          "steps": [
+            {
+              "title": "Protect yourself",
+              "body": "Gloves and eye protection if you have them. Ventilate the space; battery acid, cleaners and antifouling all give off fumes."
+            },
+            {
+              "title": "Brush, then flush",
+              "body": "Brush off dry powder first. Then flush the skin with plenty of running water for at least 20 minutes, letting the water run away from unaffected skin."
+            },
+            {
+              "title": "Remove contaminated clothing",
+              "body": "Cut it away rather than pulling it over the head. Bag it."
+            },
+            {
+              "title": "Eye",
+              "body": "Hold the eye open and rinse with clean water for at least 20 minutes, tilting the head so the water runs away from the other eye. Remove contact lenses if easy."
+            },
+            {
+              "title": "Identify it",
+              "body": "Keep the container or note the product name for the doctor on the radio."
+            },
+            {
+              "title": "Get advice",
+              "body": "All chemical eye injuries and any chemical burn larger than a coin need urgent medical advice."
+            }
+          ],
+          "sources": "NHS conditions pages; Published first aid advice",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "burns.electrical",
+          "title": "Electrical injuries and lightning",
+          "steps": [
+            {
+              "title": "Isolate first",
+              "body": "Do not touch the casualty until the power is off: shore power at the pontoon and on board, inverter, generator and battery isolators."
+            },
+            {
+              "title": "Boat systems",
+              "body": "12 and 24 volt systems rarely cause electric shock, but short circuits cause serious burns and fire. 230 volt shore power and inverters can kill."
+            },
+            {
+              "title": "Primary survey",
+              "body": "Electric shock can stop the heart. If not breathing normally, start CPR and use an AED."
+            },
+            {
+              "title": "Burns",
+              "body": "Cool entry and exit burns for 20 minutes and cover. They are often deeper than they look."
+            },
+            {
+              "title": "Lightning",
+              "body": "A person struck by lightning carries no charge and is safe to touch. Start CPR immediately if needed; several casualties may need help."
+            },
+            {
+              "title": "Always assessed",
+              "body": "Anyone who has had a significant electric shock or lightning strike needs hospital assessment, even if they seem fine."
+            }
+          ],
+          "sources": "Published first aid advice; NHS conditions pages; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "burns.smoke",
+          "title": "Fire, smoke and fumes",
+          "steps": [
+            {
+              "title": "Get out",
+              "body": "Get everyone into fresh air on deck, upwind of the smoke. Do not go back below for belongings."
+            },
+            {
+              "title": "Airway burns",
+              "body": "Soot around the mouth or nose, singed facial hair, a hoarse voice or noisy breathing mean the airway may swell: Mayday."
+            },
+            {
+              "title": "Smoke inhalation",
+              "body": "Coughing, breathlessness, headache and confusion. Sit them up in fresh air and monitor closely. Fire smoke often contains carbon monoxide."
+            },
+            {
+              "title": "Burns",
+              "body": "Cool burns as usual once everyone is safe."
+            }
+          ],
+          "sources": "NHS conditions pages; Published first aid advice",
+          "reviewed": "2026-11"
         }
       ]
     },
     {
       "id": "injuries",
-      "title": "Fractures, sprains and head injuries",
-      "summary": "Broken bones, sprains and head injuries, including boom strikes and falls below deck.",
+      "title": "Fractures, head, spine, chest and other injuries",
+      "summary": "Broken bones, dislocations, head and spinal injuries, chest and abdominal injuries, and injuries to the eyes and teeth.",
       "symbol": "figure.fall",
       "lessons": [
         {
           "id": "injuries.fractures",
-          "title": "Fractures and sprains",
+          "title": "Fractures",
           "steps": [
             {
-              "title": "Fracture signs",
-              "body": "Pain, swelling, deformity, difficulty moving the limb, or a grating feeling."
+              "title": "Signs",
+              "body": "Pain, swelling, deformity, bruising, difficulty using the limb. Do not move the limb to test for grating."
             },
             {
-              "title": "Support it",
-              "body": "Keep the injured part still in the position you found it. Support it with padding, a sling or splint."
+              "title": "Support it as found",
+              "body": "Keep the injured part still in the position you found it, supported with padding, a sling or a splint."
+            },
+            {
+              "title": "Splinting",
+              "body": "Pad the splint, immobilise the joints above and below, and tie it firmly but not tightly."
+            },
+            {
+              "title": "Check circulation",
+              "body": "Check colour, warmth and feeling beyond the injury before and after splinting, and every 15 minutes. Loosen if they go cold, pale, blue or numb."
             },
             {
               "title": "Open fractures",
-              "body": "If bone has broken the skin, cover the wound with a sterile dressing and control bleeding without pressing on the bone."
+              "body": "If bone has broken the skin, cover the wound with a sterile dressing and control bleeding by pressing around it, not on the bone."
+            },
+            {
+              "title": "Calling for help",
+              "body": "Thigh, pelvis and open fractures can cause major blood loss. Mayday if there are signs of shock or heavy bleeding; Pan-Pan for urgent advice if they are stable, upgrading if they deteriorate."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid; Published first aid advice; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "injuries.dislocations",
+          "title": "Dislocations and sprains",
+          "steps": [
+            {
+              "title": "Dislocation",
+              "body": "A joint (often shoulder, finger or kneecap) that looks out of shape, with severe pain and no movement."
+            },
+            {
+              "title": "Do not put it back",
+              "body": "Support it in the most comfortable position and get medical advice. Only someone trained should attempt to reduce it."
             },
             {
               "title": "Sprains",
-              "body": "Rest the injury, apply a cold compress wrapped in cloth for up to 20 minutes, give comfortable support and raise it."
+              "body": "Rest, a cold compress wrapped in cloth for up to 20 minutes, comfortable support and raise it."
             },
             {
-              "title": "Get advice",
-              "body": "Seek medical advice and watch for signs of shock."
+              "title": "Check circulation",
+              "body": "Check colour, warmth and feeling beyond the injury, as for fractures."
             }
-          ]
+          ],
+          "sources": "Published first aid advice; NHS conditions pages",
+          "reviewed": "2026-11"
         },
         {
           "id": "injuries.head",
-          "title": "Head injuries",
-          "intro": "A blow from the boom or a fall in a rolling boat can cause a head injury that worsens over the following hours.",
+          "title": "Head injuries and concussion",
+          "intro": "A blow from the boom or a fall in a rolling boat can cause a head injury that worsens over hours.",
           "steps": [
             {
               "title": "Treat the wound",
-              "body": "Control bleeding with a dressing and gentle pressure."
+              "body": "Scalp wounds bleed heavily. Control bleeding with a dressing and gentle pressure, but if you feel a dip or soft area in the skull, press around it, not on it."
             },
             {
-              "title": "Rest and observe",
-              "body": "Have them rest and stay with them. Check their level of response regularly."
+              "title": "Blood thinners",
+              "body": "Anyone taking blood thinners (anticoagulants such as warfarin, apixaban or rivaroxaban, or antiplatelets such as clopidogrel) needs urgent medical assessment after any head injury, even if they feel fine."
             },
             {
               "title": "Red flags",
-              "body": "Get urgent help for drowsiness, repeated vomiting, confusion, worsening headache, unequal pupils, a seizure, or clear fluid from the nose or ears."
+              "body": "Get urgent help for drowsiness, repeated vomiting, confusion, worsening headache, unequal pupils, a seizure, weakness, or clear fluid or blood from the nose or ears."
+            },
+            {
+              "title": "Concussion",
+              "body": "Suspect it with headache, dizziness, feeling foggy, memory problems or behaving differently after a blow."
+            },
+            {
+              "title": "Concussion rules",
+              "body": "Stop activity. No helming, watchkeeping, climbing or diving. Do not leave them alone for 24 hours, no alcohol, and get medical assessment."
             },
             {
               "title": "If unresponsive",
-              "body": "Open the airway, check breathing and be ready to start CPR."
+              "body": "Primary survey: airway first, with the head and neck kept as still as possible."
             }
           ],
-          "callout": {
-            "title": "Neck injury",
-            "body": "If you suspect a neck injury, keep the head and neck still unless the airway is at risk."
-          }
+          "sources": "NICE NG232 Head injury (2023, updated 2025); RCUK Guidelines 2025: First Aid; NHS conditions pages; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "injuries.spinal",
+          "title": "Neck and back injuries",
+          "steps": [
+            {
+              "title": "Suspect it",
+              "body": "After a fall from height or down a companionway, a heavy wave impact on a fast boat, a diving injury, or a heavy blow to the head."
+            },
+            {
+              "title": "If alert",
+              "body": "Ask them to keep still and hold their own head in a comfortable position. Never force their head into line."
+            },
+            {
+              "title": "If unresponsive on their back",
+              "body": "Kneel behind the head and hold it steady with your hands. Open the airway with a jaw thrust if you can, but if the airway is not clear, tilt the head: breathing comes first."
+            },
+            {
+              "title": "Rolling",
+              "body": "If they vomit or must be moved, roll them as a unit with helpers, keeping head, neck and body in line."
+            },
+            {
+              "title": "Calling for help",
+              "body": "Mayday if they have reduced response, breathing difficulty, weakness or loss of feeling, or are getting worse: that is grave and imminent danger. Pan-Pan if they are stable and alert but need urgent advice and evacuation; upgrade to Mayday if they deteriorate. Avoid moving them on deck if the rescuers can come to them."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "injuries.chest-abdomen",
+          "title": "Chest and abdominal injuries",
+          "steps": [
+            {
+              "title": "Chest injuries",
+              "body": "Struck by a boom or thrown against a winch: watch for painful, difficult or one-sided breathing and coughing blood."
+            },
+            {
+              "title": "Position",
+              "body": "Help them into the position they find easiest to breathe in, usually half-sitting, leaning towards the injured side."
+            },
+            {
+              "title": "Open chest wound",
+              "body": "Leave the wound exposed. Do not cover or seal it; a specialised vented chest dressing is only for trained responders. Control bleeding by pressing around the edges without blocking the wound. Send a Mayday."
+            },
+            {
+              "title": "Abdominal injuries",
+              "body": "Severe pain, a rigid tummy or signs of shock after a blow suggest internal bleeding. Lie them down with knees bent, nothing to eat or drink."
+            },
+            {
+              "title": "Mayday",
+              "body": "Chest injuries with breathing difficulty and abdominal injuries with shock are life-threatening."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid; Published first aid advice",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "injuries.eye-dental",
+          "title": "Eye and dental injuries",
+          "steps": [
+            {
+              "title": "Grit in the eye",
+              "body": "Rinse with clean water from the inside corner outwards. Do not rub."
+            },
+            {
+              "title": "Embedded or penetrating object",
+              "body": "Do not remove it. Cover the eye with a pad that does not press on it, and ask them to keep both eyes still. Get urgent medical advice."
+            },
+            {
+              "title": "Blow to the eye",
+              "body": "Cold compress wrapped in cloth. Blurred or double vision, or blood inside the eye, needs urgent assessment."
+            },
+            {
+              "title": "Knocked-out adult tooth",
+              "body": "Hold it by the crown, not the root. Rinse briefly in milk or clean water and push it back into the socket, then bite on a cloth. If you cannot, keep it in milk or in the cheek and get to a dentist within an hour if possible."
+            },
+            {
+              "title": "Children's baby teeth",
+              "body": "Do not re-insert a baby tooth."
+            }
+          ],
+          "sources": "NHS conditions pages; Published first aid advice",
+          "reviewed": "2026-11"
         }
       ]
     },
     {
       "id": "medical",
       "title": "Medical emergencies",
-      "summary": "Heart attack, stroke, asthma, severe allergic reaction, low blood sugar and seizures.",
+      "summary": "Heart attack, stroke, breathing problems, anaphylaxis, diabetes, seizures, carbon monoxide, sepsis, abdominal emergencies and poisoning.",
       "symbol": "waveform.path.ecg",
       "lessons": [
         {
-          "id": "medical.heart-stroke",
-          "title": "Heart attack and stroke",
+          "id": "medical.heart",
+          "title": "Heart attack and angina",
           "steps": [
             {
-              "title": "Heart attack signs",
-              "body": "Persistent, crushing chest pain that may spread to the arms, jaw or back, with breathlessness, sweating or nausea."
+              "title": "Classic signs",
+              "body": "Crushing, heavy or tight central chest pain lasting more than a few minutes, which may spread to the arms, jaw, neck or back, with breathlessness, sweating or nausea."
             },
             {
-              "title": "Heart attack care",
-              "body": "Call for help. Help them into a comfortable half-sitting position with knees bent and keep them still. Give one 300 mg aspirin to chew slowly only if they are an adult (16 or over), fully alert, able to swallow and not allergic to aspirin. If unsure, ask for radio medical advice first. Help them use their own angina spray if they have one."
+              "title": "Atypical signs",
+              "body": "Women, older people and people with diabetes may have only breathlessness, indigestion-like discomfort, sudden tiredness, nausea or pain in the jaw or back. Take it seriously."
             },
             {
-              "title": "Stroke: FAST",
+              "title": "Call early",
+              "body": "Call straight away; do not wait to see if it settles. Pan-Pan for urgent medical advice and evacuation; Mayday if they collapse, become very breathless or are getting worse."
+            },
+            {
+              "title": "Position and rest",
+              "body": "Half-sitting with knees bent, supported. Keep them still and calm, and take them off all duties."
+            },
+            {
+              "title": "Aspirin",
+              "body": "Help them chew one 300 mg aspirin only if they are 16 or over, fully alert, able to swallow and not allergic. If they are on blood thinners or unsure, ask the doctor on the radio."
+            },
+            {
+              "title": "Their own medicines",
+              "body": "Help them use their angina spray or tablets if they carry them."
+            },
+            {
+              "title": "Be ready",
+              "body": "Monitor and have the AED ready. If they collapse and are not breathing normally, start CPR."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid; NHS conditions pages; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "medical.stroke",
+          "title": "Stroke",
+          "steps": [
+            {
+              "title": "FAST",
               "body": "Face drooping, Arm weakness, Speech problems: Time to call for help."
             },
             {
-              "title": "Stroke care",
-              "body": "Call for help immediately and note the time symptoms started. Keep them comfortable and give nothing to eat or drink, including aspirin. Monitor breathing and response."
+              "title": "Other signs",
+              "body": "Sudden loss of vision, dizziness or loss of balance, severe sudden headache, or confusion."
+            },
+            {
+              "title": "Time last known well",
+              "body": "Note the time they were last seen completely normal. If they woke with symptoms, that is when they went to sleep. Doctors need this."
+            },
+            {
+              "title": "Care",
+              "body": "Stroke is time-critical: Pan-Pan for urgent evacuation, or Mayday if their response drops, breathing is affected or they are getting worse. Keep them comfortable and supported. Nothing to eat or drink, including aspirin."
+            },
+            {
+              "title": "If drowsy",
+              "body": "Protect the airway; recovery position if their response drops, and monitor breathing."
             }
-          ]
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid; NHS conditions pages; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
         },
         {
-          "id": "medical.breathing-allergy",
-          "title": "Asthma and severe allergic reaction",
+          "id": "medical.breathing",
+          "title": "Asthma and breathing difficulty",
           "steps": [
             {
               "title": "Asthma",
-              "body": "Help them sit upright, leaning slightly forward, and use their reliever inhaler, with a spacer if they have one. Call for help if it does not improve, they cannot speak in sentences or they become exhausted."
+              "body": "Help them sit upright, leaning slightly forward, and follow their own asthma action plan if they have one: usually their reliever inhaler through a spacer."
             },
             {
-              "title": "Anaphylaxis signs",
-              "body": "Rapidly developing problems with the airway (swelling of the tongue or throat, hoarse voice), breathing (wheeze, breathlessness) or circulation (pale, clammy, faint, collapse), usually with a rash or swelling."
+              "title": "Severe signs",
+              "body": "Cannot speak in full sentences, very fast breathing, exhaustion, blue-grey lips, confusion or no improvement with their inhaler: Mayday."
+            },
+            {
+              "title": "While waiting",
+              "body": "Keep giving the reliever as their plan or the doctor on the radio instructs. Keep them calm and upright."
+            },
+            {
+              "title": "Other causes",
+              "body": "Sudden breathlessness can also be anaphylaxis, a heart attack, carbon monoxide, a collapsed lung or panic. If unsure, treat it as serious."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid; NHS conditions pages; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "medical.anaphylaxis",
+          "title": "Anaphylaxis",
+          "steps": [
+            {
+              "title": "Recognise it",
+              "body": "Rapid problems with the Airway (swollen tongue or throat, hoarse voice), Breathing (wheeze, breathlessness) or Circulation (pale, clammy, faint, collapse). There is often, but not always, a rash or swelling."
             },
             {
               "title": "Adrenaline first",
-              "body": "Help them use their adrenaline auto-injector into the outer thigh immediately, through clothing if needed. Do not wait to see if it gets better."
+              "body": "Help them use their adrenaline auto-injector into the outer thigh immediately, through clothing if needed. Do not wait."
             },
             {
-              "title": "Call for help",
-              "body": "Send a Mayday at once: anaphylaxis can be fatal within minutes and needs hospital care even if they improve."
+              "title": "Mayday",
+              "body": "Anaphylaxis can kill within minutes and they need hospital care even if they improve."
             },
             {
-              "title": "Do not stand or walk",
-              "body": "Keep them lying flat. If breathing is difficult, let them sit up with legs out straight. Never stand them up or walk them, even to get ashore; this can cause sudden collapse."
+              "title": "Position",
+              "body": "Keep them lying flat. If breathing is difficult, let them sit up with legs out straight. If they are pregnant, lie them on their left side. Never stand or walk them."
             },
             {
               "title": "Second dose",
-              "body": "If they are no better after 5 minutes, give a second auto-injector, ideally in the other thigh. Keep monitoring and be ready to start CPR."
+              "body": "If they are no better after 5 minutes, give a second auto-injector, ideally in the other thigh."
+            },
+            {
+              "title": "Be ready",
+              "body": "If they stop breathing normally, start CPR."
             }
           ],
           "callout": {
-            "title": "Known allergies on board",
-            "body": "Find out at the crew briefing who carries an auto-injector and where it is stowed. Ask them to carry two."
-          }
+            "title": "Crew briefing",
+            "body": "Find out who carries auto-injectors and where. Ask them to carry two, and show the crew how to use them."
+          },
+          "sources": "RCUK Emergency treatment of anaphylaxis (2021); RCUK Guidelines 2025: First Aid; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11",
+          "images": [
+            "auto-injector"
+          ]
         },
         {
-          "id": "medical.diabetes-seizures",
-          "title": "Low blood sugar and seizures",
+          "id": "medical.diabetes",
+          "title": "Low blood sugar (hypoglycaemia)",
+          "keyFacts": [
+            {
+              "value": "15–20 g",
+              "label": "fast glucose"
+            },
+            {
+              "value": "15 min",
+              "label": "recheck and repeat"
+            }
+          ],
           "steps": [
             {
-              "title": "Low blood sugar",
-              "body": "Signs include sweating, shaking, confusion or unusual behaviour. If they are alert and can swallow, give a sugary drink or glucose tablets, then a snack."
+              "title": "Recognise it",
+              "body": "Sweating, shaking, hunger, pale skin, confusion, irritability or odd behaviour, often in someone with diabetes. Seasickness and missed meals make it more likely."
             },
             {
-              "title": "Seizure: protect",
-              "body": "Clear space around them and cushion the head. Do not restrain them or put anything in their mouth."
+              "title": "If awake and can swallow",
+              "body": "Give 15 to 20 g of fast sugar: glucose tablets, 150 to 200 ml of fruit juice or a sugary (not diet) drink, or glucose gel."
             },
             {
-              "title": "After the seizure",
-              "body": "Check breathing and place them in the recovery position. Stay with them as they recover."
+              "title": "Recheck after 15 minutes",
+              "body": "If they still have symptoms, or their meter reads below 4 mmol/L, give the same again."
             },
             {
-              "title": "When to call for help",
-              "body": "If the seizure lasts more than 5 minutes, repeats, it is their first, or they are injured."
+              "title": "Once recovered",
+              "body": "Give a starchy snack such as biscuits or a sandwich, and keep checking them."
+            },
+            {
+              "title": "If drowsy or unresponsive",
+              "body": "Do not put anything in their mouth. Recovery position, Mayday, and be ready to start CPR."
+            },
+            {
+              "title": "Escalate",
+              "body": "Call for medical advice if they do not improve after two treatments, or symptoms keep coming back."
             }
-          ]
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "medical.seizures",
+          "title": "Seizures",
+          "steps": [
+            {
+              "title": "Protect",
+              "body": "Clear the space, cushion the head and note the time it started. Do not restrain them or put anything in their mouth."
+            },
+            {
+              "title": "In the water",
+              "body": "Support them with the head above water, then get them out once the seizure stops. Anyone who has a seizure in the water needs hospital assessment."
+            },
+            {
+              "title": "Afterwards",
+              "body": "Check breathing. If breathing normally, recovery position. If not breathing normally, start CPR."
+            },
+            {
+              "title": "Call for help if",
+              "body": "It lasts more than 5 minutes, another starts before they recover, it is their first seizure, they are injured, pregnant or have diabetes, or they do not wake up normally."
+            },
+            {
+              "title": "Stay with them",
+              "body": "They may be confused and tired for some time. Keep them away from the rail and off watch."
+            }
+          ],
+          "sources": "NHS conditions pages; Published first aid advice; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "medical.co",
+          "title": "Carbon monoxide poisoning",
+          "steps": [
+            {
+              "title": "Sources",
+              "body": "Engine or generator exhaust, cabin heaters, solid-fuel stoves, gas cookers and the exhaust of neighbouring boats. It is invisible and has no smell."
+            },
+            {
+              "title": "Signs",
+              "body": "Headache, dizziness, nausea, tiredness and confusion, often in several people at once and easily mistaken for seasickness or a hangover. Then collapse."
+            },
+            {
+              "title": "Act",
+              "body": "Get everyone into fresh air on deck, switch off the source if it is safe and open hatches. Do not go back below until the boat is ventilated."
+            },
+            {
+              "title": "Get help",
+              "body": "Call for medical advice. Anyone who collapsed, is confused, pregnant, a child or has chest pain needs urgent hospital care."
+            },
+            {
+              "title": "Prevent it",
+              "body": "Fit and test CO alarms in sleeping areas and the saloon. Service appliances and never run a generator with the exhaust near an open hatch."
+            }
+          ],
+          "sources": "Boat Safety Scheme: carbon monoxide on boats; NHS conditions pages; Published first aid advice; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "medical.sepsis-abdomen",
+          "title": "Serious infection, sepsis and abdominal emergencies",
+          "steps": [
+            {
+              "title": "Sepsis signs",
+              "body": "Slurred speech or confusion, extreme shivering or muscle pain, no urine for a day, severe breathlessness, mottled or discoloured skin, or a feeling that something is very wrong."
+            },
+            {
+              "title": "Red flags: Mayday",
+              "body": "Any of these sepsis signs needs immediate emergency assistance: send a Mayday, not just a request for advice."
+            },
+            {
+              "title": "Possible infection without red flags",
+              "body": "Fever, feeling unwell or a worsening wound: get radio medical advice early, ask \"Could it be sepsis?\" and keep checking for red flags."
+            },
+            {
+              "title": "Abdominal pain",
+              "body": "Severe or worsening pain, a rigid tummy, vomiting blood or green fluid, black stools, or pain with fever all need urgent advice."
+            },
+            {
+              "title": "Possible pregnancy",
+              "body": "Severe abdominal pain in anyone who could be pregnant, especially with vaginal bleeding, shoulder-tip pain, faintness or collapse, may be an ectopic pregnancy: emergency assistance, Mayday."
+            },
+            {
+              "title": "Care",
+              "body": "Keep them comfortable and warm, nothing to eat, sips of water only if the doctor agrees, and record their observations."
+            }
+          ],
+          "sources": "UK Sepsis Trust and NHS sepsis guidance; NHS conditions pages",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "medical.poisoning",
+          "title": "Poisoning and overdose",
+          "steps": [
+            {
+              "title": "Swallowed",
+              "body": "Fuel, cleaning products, medicines or plants. Do not make them sick. Keep the container and find out what, how much and when."
+            },
+            {
+              "title": "Get advice promptly",
+              "body": "Get medical advice promptly for any suspected harmful swallowing or overdose, even if they have no symptoms. Do not make them sick and give nothing to eat or drink unless advised. Fuel coughed into the lungs is serious."
+            },
+            {
+              "title": "Alcohol",
+              "body": "Do not assume drowsiness is just alcohol. Check response and breathing first; start CPR if breathing is not normal. Think about head injury, low blood sugar and other causes. If breathing normally with no injury suspected, recovery position, and never leave them alone: they can vomit, fall overboard or become hypothermic."
+            },
+            {
+              "title": "Opioid overdose",
+              "body": "Slow or absent breathing, extreme drowsiness and pinpoint pupils. Mayday, CPR if not breathing normally, and naloxone if available and you are trained."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid; NHS conditions pages",
+          "reviewed": "2026-11"
         }
       ]
     },
     {
       "id": "environment",
-      "title": "Seasickness, heat and sun",
-      "summary": "Seasickness and dehydration, sunburn, heat exhaustion and heatstroke.",
+      "title": "Seasickness, heat, sun and marine stings",
+      "summary": "Seasickness and dehydration, heat exhaustion and heatstroke, sunburn, and stings from jellyfish and weever fish.",
       "symbol": "sun.max",
       "lessons": [
         {
@@ -600,25 +1394,31 @@
           "steps": [
             {
               "title": "Prevention",
-              "body": "Take seasickness medication before sailing, as directed on the pack. Avoid heavy meals and alcohol beforehand."
+              "body": "Take seasickness medicine before sailing, as the pack directs. Light meals, no alcohol, rest beforehand."
             },
             {
               "title": "On board",
-              "body": "Keep them on deck in fresh air, looking at the horizon, clipped on and wearing a lifejacket. Steering can help, but only under supervision and only if they are alert: seasickness medicines can cause drowsiness, and a drowsy or impaired crew member must not helm or keep watch alone."
+              "body": "Fresh air, eyes on the horizon, small sips of water and plain snacks."
             },
             {
-              "title": "Fluids",
-              "body": "Offer small, frequent sips of water and plain snacks."
+              "title": "Off duty",
+              "body": "Seasick or drowsy crew (many seasickness medicines cause drowsiness) must be removed from safety-critical duties such as helming, watchkeeping and foredeck work, even with supervision."
             },
             {
-              "title": "Safety",
-              "body": "A seasick crew member is at risk of falling overboard. Keep them clipped on and never let them be sick over the side alone."
+              "title": "Keep them safe",
+              "body": "Clipped on, wearing a lifejacket, and never sick over the side alone."
             },
             {
-              "title": "Get advice",
-              "body": "Persistent vomiting can cause dangerous dehydration. Seek radio medical advice."
+              "title": "When it becomes serious",
+              "body": "Unable to keep fluids down, dark or no urine, dizziness, confusion or drowsiness mean dehydration. Get radio medical advice and plan a safe diversion. If drowsy, protect the airway: vomit can be inhaled."
+            },
+            {
+              "title": "If the skipper is affected",
+              "body": "A seasick or drowsy skipper should hand over command to the named deputy until fit, and the crew should consider a safe diversion."
             }
-          ]
+          ],
+          "sources": "NHS conditions pages; Published marine first aid course outcomes; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
         },
         {
           "id": "environment.heat",
@@ -626,120 +1426,918 @@
           "steps": [
             {
               "title": "Heat exhaustion",
-              "body": "Headache, dizziness, sweating, pale clammy skin, cramps and nausea. Move them into shade, give water and help them rest."
+              "body": "Headache, dizziness, heavy sweating, pale clammy skin, cramps and nausea. Shade, rest, cool water to sip, and cool them down. They should improve within 30 minutes."
             },
             {
               "title": "Heatstroke",
-              "body": "Suspect heatstroke in anyone who is hot and becomes confused, behaves oddly, has a seizure or collapses. They may still be sweating, and you do not need a thermometer reading to act. This is a medical emergency."
+              "body": "Anyone who is hot and becomes confused, agitated, behaves oddly, has a seizure or collapses. They may still be sweating and you do not need a thermometer."
             },
             {
-              "title": "Cool rapidly",
-              "body": "Cool first, then transfer. Call for help, move them into shade and remove outer clothing. Douse them continuously with cool water and fan them, or immerse the body (not the head) in cool water under close supervision. Keep cooling until they are back to normal or help takes over."
+              "title": "Cool first",
+              "body": "Call for help and start cooling at once: shade, remove clothing, and soak them continuously with water while fanning. Add cold packs to the neck, armpits and groin. Do not put them in the sea."
             },
             {
-              "title": "Monitor",
-              "body": "If they become unresponsive, check breathing and be ready to start CPR."
+              "title": "How long",
+              "body": "Keep cooling for at least 15 minutes or until their confusion clears, whichever comes first, then reassess. Cool again if they are still hot or confused, and keep cooling during transfer."
+            },
+            {
+              "title": "Nothing by mouth",
+              "body": "Give no fluids to anyone who is confused or drowsy."
+            },
+            {
+              "title": "If unresponsive",
+              "body": "Check breathing at once. Not breathing normally: CPR and AED. Breathing normally: protect the airway and keep cooling."
             }
           ],
           "callout": {
-            "title": "Sun on the water",
-            "body": "Reflection off the water increases sun exposure. Use high-factor sun cream, a hat and sunglasses."
-          }
+            "title": "Cool first, transfer second",
+            "body": "Rapid cooling on board saves lives; do not stop cooling to move them."
+          },
+          "sources": "RCUK Guidelines 2025: First Aid; NHS conditions pages; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "environment.sun",
+          "title": "Sunburn and sun protection",
+          "steps": [
+            {
+              "title": "Protect",
+              "body": "High-factor sunscreen reapplied often, hats, sunglasses and covering clothing. Reflection off water and sails doubles exposure."
+            },
+            {
+              "title": "Sunburn",
+              "body": "Get out of the sun, cool the skin with cool water and give fluids. Pain relief as the pack directs."
+            },
+            {
+              "title": "Get advice",
+              "body": "Blistering over a large area, fever, vomiting or confusion, and any sunburn in a baby."
+            }
+          ],
+          "sources": "NHS conditions pages",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "environment.stings",
+          "title": "Jellyfish, weever fish and other stings",
+          "steps": [
+            {
+              "title": "Rinse with seawater",
+              "body": "Rinse the area with seawater, not fresh water, which can release more venom."
+            },
+            {
+              "title": "Remove",
+              "body": "Remove tentacles or spines with tweezers or the edge of a bank card. Do not rub."
+            },
+            {
+              "title": "Hot water",
+              "body": "Soak the area in very warm water, as hot as can be tolerated without burning, for at least 30 minutes. This helps weever fish stings in particular."
+            },
+            {
+              "title": "Watch for anaphylaxis",
+              "body": "Breathing difficulty, swelling of the face or collapse: treat as anaphylaxis and send a Mayday."
+            },
+            {
+              "title": "Get advice",
+              "body": "Stings to the face or genitals, severe pain, or symptoms such as nausea, chest pain or spreading redness."
+            }
+          ],
+          "sources": "NHS conditions pages",
+          "reviewed": "2026-11"
         }
       ]
     },
     {
       "id": "help",
-      "title": "Calling for help at sea",
-      "summary": "Distress and urgency calls, radio medical advice and preparing for evacuation.",
+      "title": "Calling for help, evacuation and handover",
+      "summary": "Mayday and Pan-Pan, DSC, radio medical advice, deciding whether to evacuate, helicopter and lifeboat transfers, handover and skipper incapacitation.",
       "symbol": "antenna.radiowaves.left.and.right",
       "lessons": [
         {
           "id": "help.calls",
-          "title": "Mayday and Pan-Pan",
+          "title": "Mayday, Pan-Pan and DSC",
           "steps": [
             {
               "title": "Mayday",
-              "body": "Use Mayday when there is grave and imminent danger to life, such as a casualty who is not breathing."
+              "body": "For grave and imminent danger to a person or vessel needing immediate help: not breathing, life-threatening bleeding, anaphylaxis, severe shock, unresponsive."
             },
             {
               "title": "Pan-Pan",
-              "body": "Use Pan-Pan for an urgent situation that is not immediately life-threatening, such as a casualty who needs medical help."
+              "body": "For urgent situations that are not immediately life-threatening: a casualty who needs medical advice or evacuation soon. Upgrade to Mayday as soon as they deteriorate."
             },
             {
-              "title": "DSC",
-              "body": "On a DSC radio, lift the cover and hold the distress button. Your position is sent only if the radio has a valid GPS feed or a recently entered position; check the screen. Always follow up with a voice Mayday on Channel 16 that includes your position."
+              "title": "DSC first, then voice",
+              "body": "If you have DSC, lift the cover and hold the distress button, then follow with a voice Mayday on Channel 16 as soon as practicable. Without DSC, go straight to a voice Mayday."
+            },
+            {
+              "title": "Position",
+              "body": "DSC sends your position only if the radio has a working GPS feed or a recently entered position. Always say your position in the voice call."
             },
             {
               "title": "What to say",
-              "body": "Your vessel's name and call sign, position, the nature of the problem, the help you need and the number of people on board."
+              "body": "Mayday x3, this is (vessel name x3, call sign, MMSI). Mayday (vessel), position, nature of distress, help needed, persons on board, other information. Over."
             },
             {
-              "title": "By phone",
-              "body": "In mobile range, call 112 (or 999 in the UK) and ask for the Coastguard."
+              "title": "No answer?",
+              "body": "An alert does not guarantee rescue. Repeat the call, use other means: EPIRB or PLB, mobile phone (112 or 999 for the Coastguard in the UK), flares and other vessels."
             }
-          ]
+          ],
+          "sources": "HM Coastguard and MCA distress procedures; DSC equipment manuals; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
         },
         {
-          "id": "help.evacuation",
-          "title": "Radio medical advice and evacuation",
+          "id": "help.medical-advice",
+          "title": "Getting radio medical advice",
           "steps": [
             {
-              "title": "Medical advice",
-              "body": "The Coastguard can connect you to a doctor by radio or phone for advice on treating the casualty."
+              "title": "Ask the Coastguard",
+              "body": "Call on VHF or by phone and ask for medical advice. They can link you to a doctor (in the UK, through the Coastguard's medical advice service)."
             },
             {
-              "title": "Have information ready",
-              "body": "Your observations, the times you noted them, and any treatment and medication given."
+              "title": "Have ready",
+              "body": "Age and sex, what happened and when, symptoms, your observations with times, medical history, allergies, medicines, treatment given, and what medical stores you carry."
             },
             {
-              "title": "Helicopter",
-              "body": "Follow the helicopter crew's instructions exactly; they lead the transfer. Secure loose gear and sails, and hold a steady course if asked. If they lower a hi-line, let it touch the deck or water first to discharge static, take in slack only when told, and never tie it to the boat. Do not touch the winchman until signalled."
+              "title": "Your situation",
+              "body": "Position, distance and time to the nearest port, weather, crew available and their training."
+            },
+            {
+              "title": "Write it down",
+              "body": "Note the advice, doses and times. Read back anything important."
+            },
+            {
+              "title": "Keep in touch",
+              "body": "Agree when you will call back and call sooner if they get worse."
+            }
+          ],
+          "sources": "HM Coastguard and MCA distress procedures; DSC equipment manuals; MCA MSN 1905 (M+F) Amendment 5: Ships' medical stores",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "help.decisions",
+          "title": "Evacuate, divert or carry on?",
+          "intro": "Deciding what to do with a casualty at sea is one of the skipper's hardest calls. Decide early and review often.",
+          "steps": [
+            {
+              "title": "Life-threatening now",
+              "body": "Not breathing, severe bleeding, anaphylaxis, severe chest pain, stroke, severe head injury, heatstroke, sepsis: Mayday and evacuation."
+            },
+            {
+              "title": "Could get worse",
+              "body": "Head injuries, abdominal pain, fractures, dehydration, worsening infection: Pan-Pan for advice and plan to divert to the nearest port with medical help."
+            },
+            {
+              "title": "Weigh the boat",
+              "body": "Weather, daylight, crew fatigue and who can still sail. Losing your skipper or strongest crew changes everything."
+            },
+            {
+              "title": "Weigh the transfer",
+              "body": "A helicopter or lifeboat transfer has its own risks. The doctor and Coastguard will help you decide; give them the full picture."
+            },
+            {
+              "title": "Review regularly",
+              "body": "Reassess the casualty and the plan every 30 minutes and whenever anything changes."
+            }
+          ],
+          "sources": "Independent clinical review, Nov 2026; HM Coastguard and MCA distress procedures; DSC equipment manuals",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "help.helicopter",
+          "title": "Helicopter and lifeboat transfer",
+          "steps": [
+            {
+              "title": "Follow the rescuers",
+              "body": "The helicopter or lifeboat crew lead the transfer. Do exactly what they tell you by radio or signal."
+            },
+            {
+              "title": "Prepare the boat",
+              "body": "Secure loose gear, sails, aerials and anything that could fly. Hold the course and speed they ask for. Lower sails if told to."
+            },
+            {
+              "title": "Hi-line",
+              "body": "If they lower a hi-line, let it touch the deck or water first to discharge static. One crew member takes in slack only when told. Never tie it to the boat."
+            },
+            {
+              "title": "Winchman",
+              "body": "Do not touch the winchman or the hook until signalled. Do not try to help unless asked."
             },
             {
               "title": "Lifeboat",
-              "body": "Prepare the casualty, their medication and your written notes so they can be handed over quickly. Follow the lifeboat crew's instructions for coming alongside."
+              "body": "Prepare the casualty, their medicines and your notes. Follow the coxswain's instructions for coming alongside."
             }
-          ]
+          ],
+          "sources": "MCA MGN 161: Helicopter hi-line technique; HM Coastguard and MCA distress procedures; DSC equipment manuals; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "help.handover",
+          "title": "Handing over the casualty",
+          "steps": [
+            {
+              "title": "Use a structure",
+              "body": "Age, Time of incident, Mechanism (what happened), Injuries or illness found, Signs (observations and trend), Treatment given (ATMIST)."
+            },
+            {
+              "title": "Medicines",
+              "body": "What was given, dose and time, including the casualty's own medicines."
+            },
+            {
+              "title": "Hand over the paperwork",
+              "body": "Give your written record and observation chart, and send their medicines and the amputated part, if any, with them."
+            },
+            {
+              "title": "Who goes with them",
+              "body": "Decide whether a crew member goes too, and make sure the rest of the crew can still sail the boat."
+            }
+          ],
+          "sources": "Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "help.incapacitation",
+          "title": "If the skipper is the casualty",
+          "steps": [
+            {
+              "title": "Plan before you sail",
+              "body": "At the briefing, name a deputy and make sure at least one other person can start the engine, use the radio and DSC, read the plotter and stop the boat."
+            },
+            {
+              "title": "Crew actions",
+              "body": "Stop or heave to, call for help (DSC alert and Mayday if life is in danger, Pan-Pan if urgent but not), give first aid and keep a lookout."
+            },
+            {
+              "title": "Radio and position",
+              "body": "Make sure the crew know where the radio, handheld VHF, EPIRB or PLB, MOB button and lifejackets are, and how to find your position."
+            },
+            {
+              "title": "Simple cards",
+              "body": "Keep a laminated card by the radio with the Mayday script and your boat's details."
+            }
+          ],
+          "sources": "Independent clinical review, Nov 2026; HM Coastguard and MCA distress procedures; DSC equipment manuals",
+          "reviewed": "2026-11"
         }
       ]
     },
     {
       "id": "kit",
-      "title": "First aid kit on board",
-      "summary": "What to carry, how to store it and how to keep it ready.",
+      "title": "Kit, medical stores and passage planning",
+      "summary": "Choosing first aid kit for the voyage, Category C medical stores for commercial vessels, and medical planning before you sail.",
       "symbol": "bag",
       "lessons": [
         {
           "id": "kit.contents",
-          "title": "Stocking and checking your kit",
+          "title": "Choosing kit for the voyage",
           "steps": [
             {
               "title": "Day sailing and coastal",
-              "body": "Sterile dressings in several sizes, bandages, tape, plasters, gloves, scissors, tweezers, a resuscitation face shield, survival blankets, cling film for burns, seasickness tablets, sun cream and rehydration sachets."
+              "body": "Assorted sterile dressings, trauma dressing, bandages, tape, plasters, gloves, scissors, tweezers, face shield, survival blankets, cling film, seasickness medicine, sun cream, rehydration sachets and pain relief."
             },
             {
-              "title": "Offshore passages",
-              "body": "Add larger trauma dressings, a commercial tourniquet if crew are trained, splints, more pain relief and seasickness medicine, and a plan for radio medical advice. Ask a pharmacist or doctor to advise on medicines for the passage length."
+              "title": "Serious bleeding equipment",
+              "body": "Decide on trauma dressings, a commercial tourniquet and haemostatic gauze by your hazards (winches, propellers, knives, machinery, tenders) and how long rescue could take, not just distance offshore. Make sure crew are trained to use them."
             },
             {
-              "title": "Commercial vessels",
-              "body": "Medical stores for commercial operation are set by regulation and depend on the vessel's category and distance from a safe haven. Check the current MCA requirements for your operation; a leisure kit is not enough."
+              "title": "Longer passages",
+              "body": "Add splints, eye wash, a thermometer, more medicines as advised by a doctor or pharmacist, and a plan for radio medical advice."
             },
             {
-              "title": "Personal medication",
-              "body": "Each crew member should bring enough of their own medicines for the trip plus spare, including inhalers and two adrenaline auto-injectors where prescribed, and tell the skipper confidentially where they are."
+              "title": "AED",
+              "body": "Decide on carrying an AED by your crew's health risks, how remote you will be and how long it would take for a defibrillator to arrive, not by the size of the boat. Check battery and pad dates."
             },
             {
-              "title": "Storage",
-              "body": "Keep the kit in a waterproof container that everyone can reach quickly, with an AED, if carried, stowed dry and charged."
+              "title": "Personal medicines",
+              "body": "Crew bring enough of their own medicines for the trip plus spare (inhalers, two auto-injectors, insulin and glucose), and tell the skipper where they are."
             },
             {
-              "title": "Check it",
-              "body": "Check contents, expiry dates and AED battery and pads at the start of each season and before long passages, and replace anything used."
+              "title": "Before each voyage",
+              "body": "Check contents, expiry dates and the AED. Restock anything used. Make sure everyone knows where the kit is."
             }
           ],
-          "intro": "Match the kit to the voyage. A day sail near the coast, an offshore passage and a commercial vessel need very different medical stores."
+          "sources": "Published marine first aid course outcomes; MCA MSN 1905 (M+F) Amendment 5: Ships' medical stores; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "kit.category-c",
+          "title": "Commercial vessels: Category C medical stores",
+          "intro": "Leisure boats are not required to carry these stores, but Category C is a useful benchmark. Always check the exact current notice and your vessel's code for what applies to you.",
+          "steps": [
+            {
+              "title": "When it applies",
+              "body": "In the UK, the MCA notice on ships' medical stores (MSN 1905 at the time of writing) sets categories for vessels it applies to. Category C covers harbour vessels and craft staying close to shore, within 60 miles of a safe haven. Survival craft also carry Category C kits. It is not a universal requirement: small commercial vessels working under a code of practice may have their own medical requirements."
+            },
+            {
+              "title": "Other categories",
+              "body": "Category B covers vessels within a set distance of a port with adequate medical facilities, and Category A all others. Check the current notice for the exact boundaries and exceptions."
+            },
+            {
+              "title": "What it contains",
+              "body": "The checklist in the current MSN annex sets the mandatory treatments and minimum items, including pain relief and resuscitation equipment such as a pocket mask. Keep a copy of the checklist with the kit."
+            },
+            {
+              "title": "Training",
+              "body": "The person responsible for first aid on board must hold a recognised first aid qualification that covers the use of Category C stores, such as a marine first aid course or STCW Elementary First Aid."
+            },
+            {
+              "title": "Records and checks",
+              "body": "Keep the checklist with the kit, record use and restocking, and replace items by expiry date. Survival-craft kits are usually replaced as a sealed unit."
+            },
+            {
+              "title": "Check your rules",
+              "body": "Requirements depend on the flag state, code of practice and area of operation, and a risk assessment may require more. Always check the current regulations for your vessel."
+            }
+          ],
+          "sources": "MCA MSN 1905 (M+F) Amendment 5: Ships' medical stores; Published marine first aid course outcomes; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "kit.passage-planning",
+          "title": "Medical passage planning",
+          "steps": [
+            {
+              "title": "Crew health",
+              "body": "Ask crew confidentially about medical conditions, allergies, medicines and swimming ability. Plan for diabetes, asthma, allergies, heart conditions and pregnancy."
+            },
+            {
+              "title": "Who is trained",
+              "body": "Know who has first aid training and who can run the boat if you cannot."
+            },
+            {
+              "title": "Help along the route",
+              "body": "Note ports with hospitals, Coastguard and lifeboat coverage, and where mobile coverage ends."
+            },
+            {
+              "title": "Remote passages",
+              "body": "For offshore or ocean passages, arrange a medical advice service, carry stores for the distance from help, and consider a medical course beyond basic first aid."
+            },
+            {
+              "title": "Briefing",
+              "body": "Cover the location of first aid kit, AED, auto-injectors, grab bag, EPIRB and radio, and the Mayday procedure."
+            }
+          ],
+          "sources": "Independent clinical review, Nov 2026; Published marine first aid course outcomes",
+          "reviewed": "2026-11"
+        }
+      ]
+    },
+    {
+      "id": "children",
+      "title": "Children and infants on board",
+      "summary": "CPR and choking for children and babies, recognising a seriously ill child, and keeping children safe afloat.",
+      "symbol": "figure.and.child.holdinghands",
+      "lessons": [
+        {
+          "id": "children.cpr",
+          "title": "CPR for children and babies",
+          "keyFacts": [
+            {
+              "value": "5",
+              "label": "rescue breaths first"
+            },
+            {
+              "value": "30 : 2",
+              "label": "or 15 : 2 if trained"
+            },
+            {
+              "value": "1/3",
+              "label": "of chest depth"
+            }
+          ],
+          "steps": [
+            {
+              "title": "Who is a child",
+              "body": "Infant: under 1 year. Child: 1 year to puberty. If they look like an adult, use adult CPR."
+            },
+            {
+              "title": "Call early",
+              "body": "Have someone send the DSC alert and Mayday. If you are alone, raise the alarm with whatever is instantly to hand without a long delay; if nothing is within reach, give about 1 minute of CPR first, then call."
+            },
+            {
+              "title": "5 rescue breaths",
+              "body": "Open the airway (infant: head in a neutral position) and give 5 rescue breaths. For a baby, seal your mouth over the mouth and nose; for a child, mouth to mouth with the nose pinched."
+            },
+            {
+              "title": "Compressions",
+              "body": "Push on the lower half of the breastbone by one third of the chest depth at 100 to 120 a minute. Baby: about {cm:4}, preferably with both thumbs, hands encircling the chest; use two fingers if you cannot encircle. Child: about {cm:5}, one or two hands."
+            },
+            {
+              "title": "Ratio",
+              "body": "Use 30 compressions to 2 breaths, or 15 : 2 if you have been trained in paediatric life support."
+            },
+            {
+              "title": "AED",
+              "body": "Use it as soon as it arrives: child pads or child mode under about 25 kg if available, otherwise adult pads, placed front and back so they do not touch."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: Paediatric Life Support; RCUK AED guidance",
+          "reviewed": "2026-11",
+          "images": [
+            "cpr-infant",
+            "aed-pads"
+          ]
+        },
+        {
+          "id": "children.choking",
+          "title": "Choking in children and babies",
+          "steps": [
+            {
+              "title": "Effective cough",
+              "body": "If the child is coughing strongly, encourage it and stay with them."
+            },
+            {
+              "title": "Baby under 1: back blows",
+              "body": "Lay the baby face down along your forearm or thigh, head low and supported, and give up to 5 sharp back blows between the shoulder blades."
+            },
+            {
+              "title": "Baby under 1: chest thrusts",
+              "body": "Turn the baby face up, head low, and give up to 5 chest thrusts with two fingers on the lower breastbone. Never give abdominal thrusts to a baby."
+            },
+            {
+              "title": "Child over 1",
+              "body": "Up to 5 back blows with the child leaning forward or across your lap, then up to 5 abdominal thrusts from behind."
+            },
+            {
+              "title": "Call and repeat",
+              "body": "If still choking, call for help (Mayday) and keep alternating until it clears or the child becomes unresponsive."
+            },
+            {
+              "title": "Unresponsive",
+              "body": "Open the airway, give 5 rescue breaths and start CPR. No blind finger sweeps."
+            },
+            {
+              "title": "Afterwards",
+              "body": "Any child who needed chest or abdominal thrusts must be checked by a doctor."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: Paediatric Life Support; NHS conditions pages",
+          "reviewed": "2026-11",
+          "images": [
+            "choking"
+          ]
+        },
+        {
+          "id": "children.ill",
+          "title": "Recognising a seriously ill child",
+          "steps": [
+            {
+              "title": "Emergency: Mayday",
+              "body": "Not breathing normally, hard to wake or floppy, grunting or sucking in under the ribs, blue or grey lips or skin, a rash that does not fade when pressed, a fit, or a stiff neck."
+            },
+            {
+              "title": "Urgent advice",
+              "body": "Breathing fast, pale or blotchy skin, no wee for 12 hours, not feeding, or getting worse: get urgent radio medical advice and plan to get ashore."
+            },
+            {
+              "title": "Babies",
+              "body": "A temperature of {temp:38} or more under 3 months, or {temp:39} or more at 3 to 6 months, needs urgent medical assessment."
+            },
+            {
+              "title": "Dehydration",
+              "body": "Fewer wet nappies, dry mouth, no tears, sunken eyes or soft spot, and drowsiness. Seasickness and heat dehydrate children quickly."
+            },
+            {
+              "title": "Fever",
+              "body": "Keep them comfortable, not over-wrapped, and offer fluids. Children's pain and fever medicines differ in strength between products: check age, weight, strength and warnings on the pack each time. Avoid ibuprofen if the child is dehydrated."
+            },
+            {
+              "title": "Trust your instinct",
+              "body": "If you think a child is seriously unwell, get radio medical advice early. Ask: \"Could it be sepsis?\""
+            }
+          ],
+          "sources": "UK Sepsis Trust and NHS sepsis guidance; NHS conditions pages",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "children.safety",
+          "title": "Keeping children safe afloat",
+          "steps": [
+            {
+              "title": "Lifejackets",
+              "body": "A buoyancy aid is not a lifejacket. Children need a correctly sized and fitted lifejacket of the right type, with the crotch strap if it is designed for one, on deck and in the tender, and continuous supervision."
+            },
+            {
+              "title": "Cold and heat",
+              "body": "Children lose heat faster in water and wind, and overheat faster in sun. Check them often."
+            },
+            {
+              "title": "Galley and engines",
+              "body": "Scalds from kettles and pans are common. Keep children out of the galley under way and away from hot engines and exhausts."
+            },
+            {
+              "title": "Medicines",
+              "body": "Bring their own medicines, children's pain relief and rehydration sachets, with doses checked against the pack."
+            },
+            {
+              "title": "Drowning risk",
+              "body": "Children can drown quickly and silently, including in the marina. Watch them constantly near water."
+            }
+          ],
+          "sources": "NHS conditions pages; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        }
+      ]
+    },
+    {
+      "id": "scenarios",
+      "title": "Skipper scenarios",
+      "summary": "Realistic incidents that test boat handling, crew roles, communications and casualty care together.",
+      "symbol": "map",
+      "lessons": [
+        {
+          "id": "scenarios.mob",
+          "title": "Man overboard, not breathing",
+          "intro": "Practise this scenario: think through each heading before reading it.",
+          "steps": [
+            {
+              "title": "Situation",
+              "body": "A crew member goes overboard in a cold sea and is recovered after 15 minutes, unresponsive."
+            },
+            {
+              "title": "The vessel",
+              "body": "Get sail down or engine on, keep sight, MOB button, recovery sling."
+            },
+            {
+              "title": "The crew",
+              "body": "One spotter pointing, one on the radio, one helping recover; skipper coordinates."
+            },
+            {
+              "title": "Communications",
+              "body": "DSC distress alert and Mayday as soon as they go in; update when recovered."
+            },
+            {
+              "title": "Casualty care",
+              "body": "Not breathing normally: 5 rescue breaths, then CPR 30 : 2, AED when available, keep warm."
+            },
+            {
+              "title": "Decision",
+              "body": "Continue CPR until rescuers take over. Hospital for anyone recovered after immersion."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid; RCUK Guidelines 2025: Adult Basic Life Support",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "scenarios.boom",
+          "title": "Boom strike in a gybe",
+          "intro": "Practise this scenario: think through each heading before reading it.",
+          "steps": [
+            {
+              "title": "Situation",
+              "body": "An accidental gybe knocks a crew member down. They are confused and vomit once."
+            },
+            {
+              "title": "The vessel",
+              "body": "Sheet in, stop the boom swinging, slow down."
+            },
+            {
+              "title": "The crew",
+              "body": "One helms, one stays with the casualty, one takes the radio."
+            },
+            {
+              "title": "Communications",
+              "body": "Pan-Pan for radio medical advice; Mayday if response drops."
+            },
+            {
+              "title": "Casualty care",
+              "body": "Head injury care: airway, bleeding control, keep head and neck still, observations every 10 minutes, note blood thinners."
+            },
+            {
+              "title": "Decision",
+              "body": "Head injury red flags: divert or evacuate. No return to duties."
+            }
+          ],
+          "sources": "NICE NG232 Head injury (2023, updated 2025); RCUK Guidelines 2025: First Aid",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "scenarios.skipper-heart",
+          "title": "Skipper has chest pain at night",
+          "intro": "Practise this scenario: think through each heading before reading it.",
+          "steps": [
+            {
+              "title": "Situation",
+              "body": "The skipper has crushing chest pain and sweating 20 miles offshore at 0200."
+            },
+            {
+              "title": "The vessel",
+              "body": "Crew must take over: heave to or motor gently on a safe course."
+            },
+            {
+              "title": "The crew",
+              "body": "Deputy takes command; one person with the casualty; one on the radio."
+            },
+            {
+              "title": "Communications",
+              "body": "Pan-Pan with position for urgent medical advice; upgrade to Mayday if he collapses or worsens."
+            },
+            {
+              "title": "Casualty care",
+              "body": "Half-sitting, aspirin if criteria met, their own spray, AED ready, CPR if they collapse."
+            },
+            {
+              "title": "Decision",
+              "body": "Evacuation is likely. Prepare for helicopter or lifeboat transfer."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "scenarios.anaphylaxis",
+          "title": "Anaphylaxis offshore",
+          "intro": "Practise this scenario: think through each heading before reading it.",
+          "steps": [
+            {
+              "title": "Situation",
+              "body": "A guest eats a nut snack and within minutes has a swollen tongue and wheeze."
+            },
+            {
+              "title": "The vessel",
+              "body": "Slow down, keep the motion easy."
+            },
+            {
+              "title": "The crew",
+              "body": "One gives adrenaline, one sends the Mayday, one records times."
+            },
+            {
+              "title": "Communications",
+              "body": "Mayday immediately with position."
+            },
+            {
+              "title": "Casualty care",
+              "body": "Auto-injector into the thigh, lie flat or sit with legs out, never stand, second dose after 5 minutes."
+            },
+            {
+              "title": "Decision",
+              "body": "Evacuation even if they improve."
+            }
+          ],
+          "sources": "RCUK Emergency treatment of anaphylaxis (2021)",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "scenarios.propeller",
+          "title": "Propeller injury in the water",
+          "intro": "Practise this scenario: think through each heading before reading it.",
+          "steps": [
+            {
+              "title": "Situation",
+              "body": "A swimmer is hit by a tender's propeller and has deep leg wounds bleeding heavily."
+            },
+            {
+              "title": "The vessel",
+              "body": "Kill the engine before anything else. Recover the swimmer."
+            },
+            {
+              "title": "The crew",
+              "body": "Two on bleeding control, one on the radio, one preparing kit."
+            },
+            {
+              "title": "Communications",
+              "body": "Mayday."
+            },
+            {
+              "title": "Casualty care",
+              "body": "Direct pressure, packing, tourniquet (and a second if needed), shock and hypothermia prevention."
+            },
+            {
+              "title": "Decision",
+              "body": "Urgent evacuation."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "scenarios.co",
+          "title": "Headaches below deck",
+          "intro": "Practise this scenario: think through each heading before reading it.",
+          "steps": [
+            {
+              "title": "Situation",
+              "body": "At anchor with the heater running, three crew wake with headaches and nausea; one is confused."
+            },
+            {
+              "title": "The vessel",
+              "body": "Stop the heater and engine, open all hatches."
+            },
+            {
+              "title": "The crew",
+              "body": "Everyone on deck in fresh air; nobody goes back below until ventilated."
+            },
+            {
+              "title": "Communications",
+              "body": "Pan-Pan for medical advice; Mayday if anyone collapses."
+            },
+            {
+              "title": "Casualty care",
+              "body": "Monitor everyone; recovery position if drowsy; CPR if needed."
+            },
+            {
+              "title": "Decision",
+              "body": "Hospital for the confused crew member and anyone pregnant or a child."
+            }
+          ],
+          "sources": "Boat Safety Scheme: carbon monoxide on boats; NHS conditions pages",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "scenarios.child-choking",
+          "title": "Child choking in the cockpit",
+          "intro": "Practise this scenario: think through each heading before reading it.",
+          "steps": [
+            {
+              "title": "Situation",
+              "body": "A 3-year-old is eating grapes and suddenly cannot cough or cry."
+            },
+            {
+              "title": "The vessel",
+              "body": "Someone else takes the helm."
+            },
+            {
+              "title": "The crew",
+              "body": "One adult treats, one calls."
+            },
+            {
+              "title": "Communications",
+              "body": "Mayday if it does not clear quickly."
+            },
+            {
+              "title": "Casualty care",
+              "body": "Back blows then abdominal thrusts, alternating; CPR with 5 rescue breaths if unresponsive."
+            },
+            {
+              "title": "Decision",
+              "body": "Medical check after any abdominal thrusts."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: Paediatric Life Support",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "scenarios.heatstroke",
+          "title": "Heatstroke in the Mediterranean",
+          "intro": "Practise this scenario: think through each heading before reading it.",
+          "steps": [
+            {
+              "title": "Situation",
+              "body": "After hours on deck in {temp:36} heat, a crew member becomes confused and staggers."
+            },
+            {
+              "title": "The vessel",
+              "body": "Get into shade, bimini up, slow down."
+            },
+            {
+              "title": "The crew",
+              "body": "Two cooling, one on the radio."
+            },
+            {
+              "title": "Communications",
+              "body": "Mayday: confusion in heatstroke is life-threatening."
+            },
+            {
+              "title": "Casualty care",
+              "body": "Strip, soak continuously and fan, cold packs, nothing by mouth while confused; cool for at least 15 minutes and reassess."
+            },
+            {
+              "title": "Decision",
+              "body": "Cool first, transfer second."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "scenarios.hypo",
+          "title": "Hypoglycaemia on passage",
+          "intro": "Practise this scenario: think through each heading before reading it.",
+          "steps": [
+            {
+              "title": "Situation",
+              "body": "A crew member with diabetes has been seasick all day and is now sweaty and irritable."
+            },
+            {
+              "title": "The vessel",
+              "body": "Keep the motion easy; consider a sheltered course."
+            },
+            {
+              "title": "The crew",
+              "body": "One helps, the rest keep the boat going."
+            },
+            {
+              "title": "Communications",
+              "body": "Radio medical advice if no improvement."
+            },
+            {
+              "title": "Casualty care",
+              "body": "15 to 20 g of fast sugar, recheck at 15 minutes, starchy snack; nothing by mouth if drowsy."
+            },
+            {
+              "title": "Decision",
+              "body": "Divert if they cannot keep food down."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "scenarios.fire",
+          "title": "Engine room fire and burns",
+          "intro": "Practise this scenario: think through each heading before reading it.",
+          "steps": [
+            {
+              "title": "Situation",
+              "body": "A fire in the engine space burns the engineer's hands and face."
+            },
+            {
+              "title": "The vessel",
+              "body": "Fire procedure: stop the engine, shut fuel, use the extinguisher or fire port, prepare to abandon."
+            },
+            {
+              "title": "The crew",
+              "body": "One fights the fire, one treats, one on the radio."
+            },
+            {
+              "title": "Communications",
+              "body": "Mayday."
+            },
+            {
+              "title": "Casualty care",
+              "body": "Cool burns for 20 minutes, watch for airway burns, no cling film on the face, prevent hypothermia."
+            },
+            {
+              "title": "Decision",
+              "body": "Evacuation."
+            }
+          ],
+          "sources": "NHS conditions pages; Published first aid advice",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "scenarios.seasick-night",
+          "title": "Severe seasickness on a night passage",
+          "intro": "Practise this scenario: think through each heading before reading it.",
+          "steps": [
+            {
+              "title": "Situation",
+              "body": "A crew member has vomited for 10 hours, is dizzy and has not passed urine."
+            },
+            {
+              "title": "The vessel",
+              "body": "Ease the motion; consider a safe course change."
+            },
+            {
+              "title": "The crew",
+              "body": "Remove them from the watch rota; rearrange watches."
+            },
+            {
+              "title": "Communications",
+              "body": "Radio medical advice."
+            },
+            {
+              "title": "Casualty care",
+              "body": "Small sips, rehydration sachets, keep warm, clipped on below or in the cockpit."
+            },
+            {
+              "title": "Decision",
+              "body": "Divert if dehydration worsens."
+            }
+          ],
+          "sources": "NHS conditions pages; Independent clinical review, Nov 2026",
+          "reviewed": "2026-11"
+        },
+        {
+          "id": "scenarios.wave-impact",
+          "title": "High-speed wave impact",
+          "intro": "Practise this scenario: think through each heading before reading it.",
+          "steps": [
+            {
+              "title": "Situation",
+              "body": "On a RIB, a passenger lands heavily after a wave and has severe back pain."
+            },
+            {
+              "title": "The vessel",
+              "body": "Slow right down; keep the boat level."
+            },
+            {
+              "title": "The crew",
+              "body": "One holds the head still, one drives gently, one calls."
+            },
+            {
+              "title": "Communications",
+              "body": "Pan-Pan if alert and stable; Mayday if response drops, breathing is affected or limbs go weak or numb."
+            },
+            {
+              "title": "Casualty care",
+              "body": "Spinal precautions: keep still, protect airway, insulate, monitor."
+            },
+            {
+              "title": "Decision",
+              "body": "Let rescuers come to you if possible."
+            }
+          ],
+          "sources": "RCUK Guidelines 2025: First Aid",
+          "reviewed": "2026-11"
         }
       ]
     }
@@ -756,7 +2354,7 @@
         "Check for bleeding"
       ],
       "answer": 1,
-      "explanation": "Always check for danger first. On a boat that means the boom, lines, moving deck and the water. You cannot help if you become a casualty yourself."
+      "explanation": "Always check for danger first: boom, lines, moving deck and water. Then deal with catastrophic bleeding at once."
     },
     {
       "id": "q2",
@@ -769,12 +2367,12 @@
         "Until help arrives"
       ],
       "answer": 0,
-      "explanation": "Check for no more than 10 seconds so that CPR is not delayed."
+      "explanation": "No more than 10 seconds so CPR is not delayed. Only when you suspect severe hypothermia may you take up to a minute."
     },
     {
       "id": "q3",
       "module": "assessment",
-      "prompt": "An unresponsive casualty with no suspected spinal injury is breathing normally. What should you do?",
+      "prompt": "An unresponsive casualty is breathing normally and there is no suspected spinal injury. What should you do?",
       "options": [
         "Start CPR",
         "Sit them upright",
@@ -782,7 +2380,7 @@
         "Give them a drink"
       ],
       "answer": 2,
-      "explanation": "The recovery position keeps the airway open and lets fluid drain from the mouth. After a fall or heavy blow, keep them on their back with the head still and watch the airway instead."
+      "explanation": "The recovery position protects the airway. It is not for abnormal (agonal) breathing. After trauma, do not roll routinely: protect the airway and roll only if they vomit or the airway is at risk."
     },
     {
       "id": "q4",
@@ -795,7 +2393,7 @@
         "Nothing to worry about"
       ],
       "answer": 1,
-      "explanation": "Occasional gasps are not normal breathing. Call for help and start CPR."
+      "explanation": "Gasps are not normal breathing. Make sure the Mayday has gone and start CPR straight away."
     },
     {
       "id": "q5",
@@ -808,7 +2406,7 @@
         "30 : 5"
       ],
       "answer": 1,
-      "explanation": "Give 30 compressions followed by 2 rescue breaths, and repeat."
+      "explanation": "30 compressions then 2 rescue breaths, repeated."
     },
     {
       "id": "q6",
@@ -821,7 +2419,7 @@
         "{cm:8-10}"
       ],
       "answer": 2,
-      "explanation": "Push down {cm:5-6} and let the chest rise fully between compressions."
+      "explanation": "Push down {cm:5-6} and let the chest come fully back up."
     },
     {
       "id": "q7",
@@ -834,12 +2432,12 @@
         "140–160 per minute"
       ],
       "answer": 2,
-      "explanation": "Aim for 100 to 120 compressions per minute."
+      "explanation": "100 to 120 compressions a minute."
     },
     {
       "id": "q8",
       "module": "cpr",
-      "prompt": "A crew member pulled from the water is unresponsive and not breathing normally. Help has been called. What do you do first?",
+      "prompt": "A crew member pulled from the water is unresponsive and not breathing normally. What do you do first?",
       "options": [
         "Start 30 chest compressions",
         "Give 5 initial rescue breaths",
@@ -847,7 +2445,7 @@
         "Wait for the lifeboat"
       ],
       "answer": 1,
-      "explanation": "In drowning the heart stops from lack of oxygen, so give 5 initial rescue breaths, then continue CPR at 30 : 2 and use an AED as soon as one arrives."
+      "explanation": "After drowning give 5 rescue breaths, then CPR at 30 : 2. If you cannot deliver breaths, give compressions anyway; never withhold them."
     },
     {
       "id": "q9",
@@ -860,12 +2458,12 @@
         "Wait for a doctor's permission"
       ],
       "answer": 1,
-      "explanation": "Move the casualty out of standing water, bare and dry the chest, then attach the pads while CPR continues. Nobody touches them during analysis or the shock."
+      "explanation": "Out of standing water, bare and dry chest, pads on while CPR continues, nobody touching during analysis or shock."
     },
     {
       "id": "q10",
       "module": "cpr",
-      "prompt": "Someone who needed rescue breaths after near-drowning now seems fine. What should happen?",
+      "prompt": "Someone who needed rescue breaths after drowning now seems fine. What should happen?",
       "options": [
         "Nothing, they have recovered",
         "They should rest on board for an hour",
@@ -873,7 +2471,7 @@
         "Give them a warm shower"
       ],
       "answer": 2,
-      "explanation": "Breathing problems can develop hours later. Anyone who needed rescue breaths or CPR, or who inhaled water and has symptoms, must be assessed in hospital."
+      "explanation": "Breathing problems can develop hours later. Anyone who needed rescue breaths or CPR, or has symptoms after inhaling water, must go to hospital."
     },
     {
       "id": "q11",
@@ -886,7 +2484,7 @@
         "Sunburn"
       ],
       "answer": 1,
-      "explanation": "Cold water shock causes uncontrolled gasping. Float on your back until breathing settles."
+      "explanation": "Cold water shock causes uncontrolled gasping. Float until breathing settles."
     },
     {
       "id": "q12",
@@ -899,20 +2497,20 @@
         "{temp:30}"
       ],
       "answer": 2,
-      "explanation": "Hypothermia is a core temperature below {temp:35}."
+      "explanation": "Below {temp:35}."
     },
     {
       "id": "q13",
       "module": "cold",
-      "prompt": "How should a hypothermic casualty ideally be lifted from the water?",
+      "prompt": "How should a casualty be lifted from cold water after a long immersion?",
       "options": [
         "Vertically, as fast as possible",
-        "Horizontally and gently",
+        "Horizontally and gently, without delaying urgent care",
         "By the arms",
         "It makes no difference"
       ],
       "answer": 1,
-      "explanation": "Lift horizontally and handle gently. Rough or vertical recovery can trigger collapse."
+      "explanation": "Horizontal and gentle is best, but it must never delay getting an unresponsive casualty out or starting resuscitation."
     },
     {
       "id": "q14",
@@ -925,7 +2523,7 @@
         "Cover their head"
       ],
       "answer": 2,
-      "explanation": "Do not rub the limbs or apply direct heat. Insulate, shelter and warm them gradually."
+      "explanation": "No rubbing and no direct heat. Insulate, shelter and handle gently."
     },
     {
       "id": "q15",
@@ -938,20 +2536,20 @@
         "Never"
       ],
       "answer": 1,
-      "explanation": "Warm, sweet drinks only if the casualty is fully alert and can swallow. Never give alcohol."
+      "explanation": "Only if fully alert and able to swallow. Never alcohol."
     },
     {
       "id": "q16",
       "module": "bleeding",
-      "prompt": "Blood is seeping through the dressing on a wound. What should you do?",
+      "prompt": "Blood is soaking through the dressing on a serious wound. What should you do?",
       "options": [
-        "Remove it and apply a new one",
-        "Add another pad on top and keep pressing",
+        "Remove it and start again",
+        "Press harder on the bleeding point and escalate if it continues",
         "Release the pressure",
-        "Wash the wound"
+        "Keep adding dressings on top"
       ],
       "answer": 1,
-      "explanation": "Leave the first dressing in place, add another on top and press harder. If limb bleeding is still life-threatening, a trained crew member may apply a tourniquet."
+      "explanation": "Press harder on the exact bleeding point. One extra pad is fine, but piling dressings spreads the pressure. Pack deep wounds and use a tourniquet for limb bleeding that will not stop."
     },
     {
       "id": "q17",
@@ -964,7 +2562,7 @@
         "Deep, slow breathing"
       ],
       "answer": 2,
-      "explanation": "Shock causes pale, cold, clammy skin, a fast weak pulse and fast shallow breathing."
+      "explanation": "Pale, cold, clammy skin, fast weak pulse and fast shallow breathing."
     },
     {
       "id": "q18",
@@ -977,7 +2575,7 @@
         "Give a sugary drink"
       ],
       "answer": 2,
-      "explanation": "Give nothing by mouth, as they may need surgery. Moisten the lips if they are very thirsty, keep them warm and monitor them."
+      "explanation": "Nothing by mouth; moisten the lips if very thirsty."
     },
     {
       "id": "q19",
@@ -990,25 +2588,25 @@
         "20 minutes"
       ],
       "answer": 3,
-      "explanation": "Cool the burn for 20 minutes with cool or lukewarm running water."
+      "explanation": "20 minutes with cool or lukewarm running water, keeping the rest of the body warm."
     },
     {
       "id": "q20",
       "module": "burns",
-      "prompt": "What is the best way to cover a burn after cooling?",
+      "prompt": "What is the best way to cover a burned arm after cooling?",
       "options": [
         "Butter or cream",
         "A fluffy cotton dressing",
-        "Loosely with cling film",
-        "Tightly with a bandage"
+        "Cling film laid loosely along it",
+        "Cling film wrapped tightly round it"
       ],
       "answer": 2,
-      "explanation": "Lay cling film loosely over the burn. Do not wrap it round a limb and do not use creams."
+      "explanation": "Lay cling film loosely along the limb, never wrapped round it and never on the face."
     },
     {
       "id": "q21",
       "module": "injuries",
-      "prompt": "After a boom strike to the head, which sign needs urgent medical help?",
+      "prompt": "After a boom strike to the head, which needs urgent medical help?",
       "options": [
         "A small bruise",
         "Repeated vomiting",
@@ -1016,7 +2614,7 @@
         "A mild headache that improves"
       ],
       "answer": 1,
-      "explanation": "Repeated vomiting, drowsiness, confusion, unequal pupils or clear fluid from the nose or ears all need urgent help."
+      "explanation": "Repeated vomiting, drowsiness, confusion, unequal pupils, a fit or fluid from the nose or ears are red flags. Anyone on blood thinners needs urgent assessment even if well."
     },
     {
       "id": "q22",
@@ -1025,11 +2623,11 @@
       "options": [
         "Straighten the limb",
         "Keep it still and support it as found",
-        "Ask them to walk it off",
+        "Move it to check for grating",
         "Rub it to reduce swelling"
       ],
       "answer": 1,
-      "explanation": "Support the injured part in the position you found it and keep it still."
+      "explanation": "Support it as found; never move it to test for grating. Check circulation beyond it before and after splinting."
     },
     {
       "id": "q23",
@@ -1042,33 +2640,33 @@
         "Feet, Arms, Spine, Temperature"
       ],
       "answer": 1,
-      "explanation": "Face drooping, Arm weakness, Speech problems: Time to call for help."
+      "explanation": "Face, Arm, Speech: Time to call. Note when they were last known well."
     },
     {
       "id": "q24",
       "module": "medical",
-      "prompt": "An adult who is fully alert, able to swallow and not allergic to aspirin has persistent crushing chest pain. After calling for help, what can you give?",
+      "prompt": "An adult has crushing chest pain. When can you help them take 300 mg aspirin?",
       "options": [
-        "Two paracetamol",
-        "One 300 mg aspirin to chew",
-        "A glass of water only",
-        "Nothing at all"
+        "Always, straight away",
+        "Only if 16 or over, fully alert, able to swallow and not allergic",
+        "Only if they have had a stroke",
+        "Never at sea"
       ],
       "answer": 1,
-      "explanation": "One 300 mg aspirin to chew slowly, only for adults who are alert, can swallow and are not allergic. If unsure, ask for radio medical advice."
+      "explanation": "Aspirin to chew only if 16 or over, fully alert, able to swallow and not allergic. If on blood thinners or unsure, ask the doctor on the radio."
     },
     {
       "id": "q25",
       "module": "medical",
       "prompt": "A crew member has a severe allergic reaction and carries an auto-injector. What comes first?",
       "options": [
-        "Give antihistamine tablets",
-        "Help them use the adrenaline auto-injector",
+        "Antihistamine tablets",
+        "The adrenaline auto-injector",
         "Wait to see if it improves",
-        "Give them food"
+        "Walk them to fresh air"
       ],
       "answer": 1,
-      "explanation": "Adrenaline straight away and a Mayday. Keep them lying down or sitting if breathing is hard, never stand them up, and give a second dose after 5 minutes if there is no improvement."
+      "explanation": "Adrenaline immediately, then Mayday. Lie flat or sit with legs out; never stand or walk. Second dose after 5 minutes if no better."
     },
     {
       "id": "q26",
@@ -1077,29 +2675,29 @@
       "options": [
         "Hold them down",
         "Put something in their mouth",
-        "Protect their head and clear the space",
+        "Time it, protect the head and clear the space",
         "Pour water on them"
       ],
       "answer": 2,
-      "explanation": "Cushion the head and clear the space. Never restrain them or put anything in the mouth."
+      "explanation": "Time it and protect them. Afterwards check breathing. Call for help if it lasts over 5 minutes, repeats, is their first, or happened in the water."
     },
     {
       "id": "q27",
       "module": "environment",
-      "prompt": "Why is a seasick crew member a safety risk?",
+      "prompt": "A crew member is seasick and has taken a drowsy seasickness tablet. Should they helm?",
       "options": [
-        "They may fall overboard",
-        "They are contagious",
-        "They cannot use a radio",
-        "They will get sunburn"
+        "Yes, helming helps seasickness",
+        "Yes, if someone supervises",
+        "No, remove them from safety-critical duties",
+        "Only at night"
       ],
-      "answer": 0,
-      "explanation": "Seasickness causes weakness and poor judgement. Keep them clipped on and never let them be sick over the side alone."
+      "answer": 2,
+      "explanation": "Impaired crew must come off safety-critical duties, even with supervision. Keep them clipped on and never sick over the side alone."
     },
     {
       "id": "q28",
       "module": "environment",
-      "prompt": "Which sign suggests heatstroke rather than heat exhaustion?",
+      "prompt": "Which sign means heatstroke rather than heat exhaustion?",
       "options": [
         "Sweating",
         "Thirst",
@@ -1107,7 +2705,7 @@
         "Mild headache"
       ],
       "answer": 2,
-      "explanation": "Confusion, a seizure or collapse in someone who is very hot means heatstroke, even if they are still sweating and no thermometer is available. Cool them rapidly and call for help."
+      "explanation": "Confusion, a fit or collapse in a hot person means heatstroke, even if sweating. Cool first: at least 15 minutes or until confusion clears, then reassess."
     },
     {
       "id": "q29",
@@ -1130,10 +2728,10 @@
         "Grab it as soon as you can reach it",
         "Let it touch the deck first, then follow the crew's instructions",
         "Tie it to a cleat so it cannot blow away",
-        "Wave it away and wait for the winchman"
+        "Wave it away"
       ],
       "answer": 1,
-      "explanation": "Let the line earth on the deck or water to discharge static, take in slack only when told and never secure it to the boat. The helicopter crew lead the transfer."
+      "explanation": "Let it earth first, take in slack only when told and never secure it to the boat."
     },
     {
       "id": "q31",
@@ -1141,12 +2739,545 @@
       "prompt": "When should the first aid kit be checked?",
       "options": [
         "Only after it is used",
-        "At the start of each season and after use",
+        "Before each voyage and after use",
         "Every five years",
         "Never, if sealed"
       ],
       "answer": 1,
-      "explanation": "Check contents and expiry dates each season and replace anything used."
+      "explanation": "Check contents, expiry dates and the AED before each voyage and restock after use."
+    },
+    {
+      "id": "q32",
+      "module": "assessment",
+      "prompt": "When should you call for help for an unresponsive casualty?",
+      "options": [
+        "After 2 minutes of CPR",
+        "As soon as you find they are unresponsive",
+        "Once you are sure they are not breathing",
+        "When the AED arrives"
+      ],
+      "answer": 1,
+      "explanation": "Have the crew send the DSC alert and Mayday at once. If alone, raise the alarm hands-free without a long delay, then start care."
+    },
+    {
+      "id": "q33",
+      "module": "assessment",
+      "prompt": "A casualty in a narrow bunk is breathing but drowsy. What is acceptable?",
+      "options": [
+        "Leave them on their back",
+        "Any stable side-lying position that keeps the mouth lower than the throat",
+        "Sit them upright",
+        "Prop them face down"
+      ],
+      "answer": 1,
+      "explanation": "In small spaces, modify the recovery position: stable on their side, mouth draining, wedged against the boat's motion."
+    },
+    {
+      "id": "q34",
+      "module": "assessment",
+      "prompt": "Why keep a written record of observations?",
+      "options": [
+        "It is only for insurance",
+        "Trends help the radio doctor and rescuers, and avoid repeated doses",
+        "It replaces calling for help",
+        "It is not needed at sea"
+      ],
+      "answer": 1,
+      "explanation": "Times, observations and treatments help the doctor, the rescuers and the hospital."
+    },
+    {
+      "id": "q35",
+      "module": "cpr",
+      "prompt": "An adult is choking and can no longer cough. What do you do first?",
+      "options": [
+        "Abdominal thrusts",
+        "Up to 5 back blows",
+        "Blind finger sweep",
+        "Give water"
+      ],
+      "answer": 1,
+      "explanation": "Up to 5 back blows, then up to 5 abdominal thrusts, alternating. Never blind finger sweeps."
+    },
+    {
+      "id": "q36",
+      "module": "cpr",
+      "prompt": "A choking adult becomes unresponsive. What next?",
+      "options": [
+        "Keep giving abdominal thrusts",
+        "Lower them down, Mayday and start CPR",
+        "Recovery position",
+        "Wait for help"
+      ],
+      "answer": 1,
+      "explanation": "Lower them carefully, make sure help is called and start CPR."
+    },
+    {
+      "id": "q37",
+      "module": "cpr",
+      "prompt": "An AED has no child pads or mode, and a 5-year-old is in cardiac arrest. You should:",
+      "options": [
+        "Not use the AED",
+        "Use adult pads, front and back so they do not touch",
+        "Use one adult pad only",
+        "Wait for the helicopter"
+      ],
+      "answer": 1,
+      "explanation": "Use adult pads without delay, placed so they do not touch, usually front and back."
+    },
+    {
+      "id": "q38",
+      "module": "cold",
+      "prompt": "You suspect severe hypothermia and the casualty appears lifeless. How long should you check breathing?",
+      "options": [
+        "2 seconds",
+        "Up to 1 minute",
+        "5 minutes",
+        "Do not check"
+      ],
+      "answer": 1,
+      "explanation": "Only in suspected severe hypothermia: breathing may be very slow, so take up to a minute. In all other cases, including drowning, no more than 10 seconds."
+    },
+    {
+      "id": "q39",
+      "module": "cold",
+      "prompt": "The cold water timings (1 minute, 10–30 minutes, 30 minutes+) are:",
+      "options": [
+        "Exact predictions",
+        "Illustrative and vary a lot",
+        "Only for warm water",
+        "Legal limits"
+      ],
+      "answer": 1,
+      "explanation": "They vary with water temperature, clothing, body build and sea state. Act fast regardless."
+    },
+    {
+      "id": "q40",
+      "module": "bleeding",
+      "prompt": "A tourniquet has been applied but the limb is still bleeding heavily. What next?",
+      "options": [
+        "Loosen and re-tie it",
+        "Apply a second tourniquet just above the first",
+        "Remove it",
+        "Raise the leg only"
+      ],
+      "answer": 1,
+      "explanation": "Apply a second tourniquet above the first. Never loosen or remove one yourself."
+    },
+    {
+      "id": "q41",
+      "module": "bleeding",
+      "prompt": "What is the best way to clean a small cut on board?",
+      "options": [
+        "Seawater",
+        "Clean drinking water",
+        "Bilge water",
+        "Do not clean it"
+      ],
+      "answer": 1,
+      "explanation": "Rinse with clean drinking water, pat dry and cover."
+    },
+    {
+      "id": "q42",
+      "module": "bleeding",
+      "prompt": "Shock is getting worse. Which call is right?",
+      "options": [
+        "Securité",
+        "Pan-Pan",
+        "Mayday",
+        "No call"
+      ],
+      "answer": 2,
+      "explanation": "Worsening shock is grave and imminent danger: Mayday. Pan-Pan is for urgent but not yet life-threatening."
+    },
+    {
+      "id": "q43",
+      "module": "burns",
+      "prompt": "Battery acid splashes into a crew member's eye. What do you do?",
+      "options": [
+        "Cover it and wait",
+        "Rinse with clean water for at least 20 minutes",
+        "Use eye drops only",
+        "Rub it"
+      ],
+      "answer": 1,
+      "explanation": "Rinse for at least 20 minutes, letting water run away from the other eye, and get urgent advice."
+    },
+    {
+      "id": "q44",
+      "module": "burns",
+      "prompt": "Someone is in contact with a faulty 230 volt shore power lead. What first?",
+      "options": [
+        "Pull them off",
+        "Isolate the power",
+        "Throw water on them",
+        "Start CPR"
+      ],
+      "answer": 1,
+      "explanation": "Switch off at the pontoon and on board before touching them."
+    },
+    {
+      "id": "q45",
+      "module": "burns",
+      "prompt": "A crew member has been struck by lightning. Is it safe to touch them?",
+      "options": [
+        "No, they carry a charge",
+        "Yes, start first aid immediately",
+        "Only with gloves",
+        "Wait 10 minutes"
+      ],
+      "answer": 1,
+      "explanation": "Lightning casualties carry no charge. Start CPR immediately if needed."
+    },
+    {
+      "id": "q46",
+      "module": "injuries",
+      "prompt": "Who needs urgent assessment after even a minor head injury?",
+      "options": [
+        "Anyone over 20",
+        "Anyone taking blood thinners",
+        "Only children",
+        "Nobody if they feel fine"
+      ],
+      "answer": 1,
+      "explanation": "Blood thinners increase the risk of bleeding inside the skull."
+    },
+    {
+      "id": "q47",
+      "module": "injuries",
+      "prompt": "A crew member has concussion. What should they avoid?",
+      "options": [
+        "Resting",
+        "Helming, watchkeeping and being left alone",
+        "Drinking water",
+        "Sitting down"
+      ],
+      "answer": 1,
+      "explanation": "Off duties, not alone for 24 hours, no alcohol, medical assessment."
+    },
+    {
+      "id": "q48",
+      "module": "injuries",
+      "prompt": "How should a first aider treat an open chest wound?",
+      "options": [
+        "Seal it tightly with plastic",
+        "Leave it exposed and control bleeding around the edges",
+        "Pack it with gauze",
+        "Ignore it"
+      ],
+      "answer": 1,
+      "explanation": "Leave it exposed; do not cover or seal it. Press around the edges to control bleeding, position them as comfortable and send a Mayday. Vented dressings are for trained responders."
+    },
+    {
+      "id": "q49",
+      "module": "injuries",
+      "prompt": "An adult's front tooth is knocked out. What should you do?",
+      "options": [
+        "Throw it away",
+        "Hold it by the crown, rinse briefly and put it back",
+        "Scrub the root clean",
+        "Keep it dry in a tissue"
+      ],
+      "answer": 1,
+      "explanation": "Hold by the crown, rinse briefly in milk or clean water and re-insert, or keep it in milk. Never re-insert a baby tooth."
+    },
+    {
+      "id": "q50",
+      "module": "medical",
+      "prompt": "A crew member with diabetes is sweaty and confused but can swallow. What do you give?",
+      "options": [
+        "Insulin",
+        "15–20 g of fast sugar",
+        "A large meal",
+        "Nothing"
+      ],
+      "answer": 1,
+      "explanation": "15–20 g of fast sugar, recheck after 15 minutes and repeat if needed, then a starchy snack."
+    },
+    {
+      "id": "q51",
+      "module": "medical",
+      "prompt": "Can anaphylaxis happen without a rash?",
+      "options": [
+        "No, a rash is always present",
+        "Yes",
+        "Only in children",
+        "Only after stings"
+      ],
+      "answer": 1,
+      "explanation": "Often there is a rash, but not always. Airway, breathing or circulation problems are the key."
+    },
+    {
+      "id": "q52",
+      "module": "medical",
+      "prompt": "Why note the time a stroke patient was last known well?",
+      "options": [
+        "For the log only",
+        "Hospital treatment depends on it",
+        "It is not important",
+        "To work out the tide"
+      ],
+      "answer": 1,
+      "explanation": "Some stroke treatments depend on how long ago symptoms started."
+    },
+    {
+      "id": "q53",
+      "module": "medical",
+      "prompt": "Several crew wake at anchor with headaches and nausea while the heater has been on. What do you suspect?",
+      "options": [
+        "Seasickness",
+        "Carbon monoxide",
+        "Food poisoning only",
+        "Dehydration"
+      ],
+      "answer": 1,
+      "explanation": "Several people with headache and nausea near a fuel-burning appliance: get everyone into fresh air and stop the source."
+    },
+    {
+      "id": "q54",
+      "module": "medical",
+      "prompt": "Which is a heart attack symptom that may be missed?",
+      "options": [
+        "Indigestion-like discomfort or breathlessness alone",
+        "A sprained ankle",
+        "Itchy skin",
+        "A runny nose"
+      ],
+      "answer": 0,
+      "explanation": "Women, older people and people with diabetes may not have classic chest pain."
+    },
+    {
+      "id": "q55",
+      "module": "environment",
+      "prompt": "How long should you keep cooling someone with heatstroke if you cannot measure their temperature?",
+      "options": [
+        "1 minute",
+        "At least 15 minutes or until confusion clears, then reassess",
+        "Until they shiver",
+        "Do not cool them"
+      ],
+      "answer": 1,
+      "explanation": "Cool for at least 15 minutes or until neurological symptoms resolve, whichever comes first, reassess and cool again if needed. Not in the sea."
+    },
+    {
+      "id": "q56",
+      "module": "environment",
+      "prompt": "What should you rinse a jellyfish sting with?",
+      "options": [
+        "Fresh water",
+        "Seawater",
+        "Urine",
+        "Alcohol"
+      ],
+      "answer": 1,
+      "explanation": "Seawater, then soak in very warm water for at least 30 minutes."
+    },
+    {
+      "id": "q57",
+      "module": "help",
+      "prompt": "You have sent a DSC distress alert. What next?",
+      "options": [
+        "Nothing, the alert is enough",
+        "Follow with a voice Mayday on Channel 16",
+        "Switch off the radio",
+        "Wait an hour"
+      ],
+      "answer": 1,
+      "explanation": "Follow up with a voice Mayday including your position; DSC alone does not guarantee rescue."
+    },
+    {
+      "id": "q58",
+      "module": "help",
+      "prompt": "Who should be able to use the radio and stop the boat if the skipper is injured?",
+      "options": [
+        "Nobody else",
+        "A named deputy and ideally all crew",
+        "Only the owner",
+        "Only professionals"
+      ],
+      "answer": 1,
+      "explanation": "Brief a deputy and the crew before sailing."
+    },
+    {
+      "id": "q59",
+      "module": "kit",
+      "prompt": "Under MSN 1905, Category C medical stores apply to commercial vessels:",
+      "options": [
+        "On ocean passages",
+        "Close to shore, within 60 miles of a safe haven",
+        "Only on inland waters",
+        "Only to fishing boats"
+      ],
+      "answer": 1,
+      "explanation": "Category C covers harbour vessels and craft staying close to shore; check your flag state and code for your vessel."
+    },
+    {
+      "id": "q60",
+      "module": "children",
+      "prompt": "How do you start CPR on a child who is not breathing normally?",
+      "options": [
+        "30 compressions straight away",
+        "5 rescue breaths, then CPR",
+        "Recovery position",
+        "Back blows"
+      ],
+      "answer": 1,
+      "explanation": "Give 5 rescue breaths first, then 30 : 2 (or 15 : 2 if trained)."
+    },
+    {
+      "id": "q61",
+      "module": "children",
+      "prompt": "A baby under 1 is choking and cannot cry or cough. After back blows, you give:",
+      "options": [
+        "Abdominal thrusts",
+        "Chest thrusts",
+        "A blind finger sweep",
+        "Water"
+      ],
+      "answer": 1,
+      "explanation": "Up to 5 chest thrusts. Never abdominal thrusts on a baby."
+    },
+    {
+      "id": "q62",
+      "module": "children",
+      "prompt": "Which is a red flag in an unwell child?",
+      "options": [
+        "A runny nose",
+        "A rash that does not fade when pressed",
+        "Being hungry",
+        "Wanting to play"
+      ],
+      "answer": 1,
+      "explanation": "A non-fading rash, being hard to wake, very fast or grunting breathing, or blue or blotchy skin need urgent help."
+    },
+    {
+      "id": "q63",
+      "module": "scenarios",
+      "prompt": "A crew member falls overboard. When should the Mayday go out?",
+      "options": [
+        "After they are recovered",
+        "As soon as they go in",
+        "Only if they are unresponsive",
+        "Never"
+      ],
+      "answer": 1,
+      "explanation": "Call early while you manoeuvre; others may reach them first."
+    },
+    {
+      "id": "q64",
+      "module": "assessment",
+      "prompt": "A conscious casualty is responding. What structure should you use next?",
+      "options": [
+        "Head-to-toe straight away",
+        "ABCDE: Airway, Breathing, Circulation, Disability, Exposure",
+        "Wait and watch",
+        "Recovery position"
+      ],
+      "answer": 1,
+      "explanation": "Work through ABCDE, treating problems as you find them, and reassess from the start."
+    },
+    {
+      "id": "q65",
+      "module": "assessment",
+      "prompt": "After a fall down the companionway, a casualty is unresponsive but breathing normally. What should you do?",
+      "options": [
+        "Roll them into the recovery position straight away",
+        "Leave them on their back, protect the airway and roll only if they vomit or the airway is at risk",
+        "Sit them up",
+        "Walk them on deck"
+      ],
+      "answer": 1,
+      "explanation": "Do not routinely roll trauma casualties; protect the airway and roll as a unit only if needed."
+    },
+    {
+      "id": "q66",
+      "module": "medical",
+      "prompt": "A crew member has swallowed some tablets but feels fine. What should you do?",
+      "options": [
+        "Nothing, they have no symptoms",
+        "Get prompt medical advice and do not make them sick",
+        "Make them vomit",
+        "Give them food"
+      ],
+      "answer": 1,
+      "explanation": "Seek advice promptly for any suspected harmful swallowing, even without symptoms. No vomiting, food or drink unless advised."
+    },
+    {
+      "id": "q67",
+      "module": "medical",
+      "prompt": "A very drunk crew member is drowsy. What first?",
+      "options": [
+        "Recovery position at once",
+        "Check response and breathing; consider head injury and low blood sugar",
+        "Cold shower",
+        "Let them sleep below alone"
+      ],
+      "answer": 1,
+      "explanation": "Assess first and start CPR if breathing is not normal. Do not assume it is only alcohol, and never leave them alone."
+    },
+    {
+      "id": "q68",
+      "module": "medical",
+      "prompt": "A crew member has a fever, is confused and has mottled skin. What call?",
+      "options": [
+        "Routine radio advice tomorrow",
+        "Mayday: sepsis red flags need immediate emergency help",
+        "Wait and see",
+        "Securité"
+      ],
+      "answer": 1,
+      "explanation": "Sepsis red flags need immediate emergency assistance."
+    },
+    {
+      "id": "q69",
+      "module": "medical",
+      "prompt": "A crew member who could be pregnant has severe abdominal pain and feels faint. What call?",
+      "options": [
+        "None",
+        "Pan-Pan tomorrow",
+        "Mayday: possible ectopic pregnancy",
+        "Give painkillers and wait"
+      ],
+      "answer": 2,
+      "explanation": "Severe abdominal pain with faintness, collapse or bleeding in possible pregnancy needs emergency assistance."
+    },
+    {
+      "id": "q70",
+      "module": "children",
+      "prompt": "Which compression technique is preferred for a baby?",
+      "options": [
+        "Heel of one hand",
+        "Two thumbs with hands encircling the chest, if you can",
+        "Both hands, arms straight",
+        "One finger"
+      ],
+      "answer": 1,
+      "explanation": "Two-thumb encircling where feasible; two fingers if you cannot encircle."
+    },
+    {
+      "id": "q71",
+      "module": "children",
+      "prompt": "A dehydrated toddler has a fever. Which medicine should you avoid?",
+      "options": [
+        "Oral rehydration",
+        "Ibuprofen",
+        "Fluids",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "Avoid ibuprofen when a child is dehydrated, and check age, weight and strength on the pack every time."
+    },
+    {
+      "id": "q72",
+      "module": "children",
+      "prompt": "Is a buoyancy aid the same as a lifejacket for a child?",
+      "options": [
+        "Yes",
+        "No: children need a correctly fitted lifejacket of the right type, plus supervision",
+        "Only in calm water",
+        "Only for teenagers"
+      ],
+      "answer": 1,
+      "explanation": "A buoyancy aid does not turn a person face-up. Use a correctly sized lifejacket with a crotch strap if designed for one."
     }
   ],
   "quickReference": [
@@ -1155,41 +3286,65 @@
       "title": "Unresponsive casualty",
       "symbol": "person.fill.questionmark",
       "points": [
-        "Danger, Response, Shout for help, Airway, Breathing.",
-        "Breathing normally: recovery position and keep checking.",
-        "Not breathing normally: call for help and start CPR."
+        "Danger. Catastrophic bleeding: press hard now.",
+        "No response: crew send DSC alert and Mayday. Alone: hands-free, no long delay.",
+        "Open airway; check breathing up to 10 seconds.",
+        "Not normal or unsure: CPR and AED. Normal: protect airway, keep checking."
       ]
     },
     {
       "id": "qr.cpr",
-      "title": "CPR",
+      "title": "Adult CPR and AED",
       "symbol": "heart.text.square",
       "points": [
-        "30 compressions : 2 breaths, {cm:5-6} deep, 100–120 per minute.",
+        "30 compressions : 2 breaths, {cm:5-6} deep, 100–120 a minute.",
         "Drowning: 5 rescue breaths first, then 30 : 2.",
-        "AED: out of standing water, dry chest, pads on, stand clear.",
-        "Child under about 8: child pads or setting if you have them."
+        "No breaths possible: continuous compressions.",
+        "AED: out of standing water, dry chest, pads on, stand clear."
       ]
     },
     {
-      "id": "qr.cold",
-      "title": "Cold water",
-      "symbol": "thermometer.snowflake",
+      "id": "qr.child-cpr",
+      "title": "Child and baby CPR",
+      "symbol": "figure.and.child.holdinghands",
       "points": [
-        "In the water: float first and let breathing settle.",
-        "Recover horizontally and handle gently.",
-        "Shelter, insulate, cover the head. No rubbing, no direct heat."
+        "5 rescue breaths first (baby: mouth over mouth and nose).",
+        "One third of chest depth: baby two thumbs encircling (or two fingers), child one or two hands.",
+        "30 : 2, or 15 : 2 if trained. Alone: raise the alarm hands-free without long delay.",
+        "AED under 25 kg: child pads or mode; none available: adult pads and mode, not touching."
+      ]
+    },
+    {
+      "id": "qr.choking",
+      "title": "Choking",
+      "symbol": "lungs",
+      "points": [
+        "Effective cough: encourage coughing and stay with them.",
+        "Adult or child: 5 back blows, then 5 abdominal thrusts.",
+        "Baby under 1: 5 back blows, then 5 chest thrusts. Never abdominal.",
+        "Unresponsive: Mayday, CPR. No blind finger sweeps. Doctor check after thrusts."
       ]
     },
     {
       "id": "qr.bleeding",
-      "title": "Serious bleeding",
+      "title": "Serious bleeding and shock",
       "symbol": "drop",
       "points": [
-        "Catastrophic bleeding: press hard immediately.",
-        "Add pads on top; do not remove the first one.",
-        "Limb bleed not stopping: trained crew apply a tourniquet; note the time.",
-        "Shock: lie flat if comfortable, keep warm, Mayday."
+        "Press hard on the bleeding point; press harder if it soaks through.",
+        "Deep limb or junction wound: pack it and press.",
+        "Limb bleed not stopping: tourniquet {cm:5-7} above, not over a joint, tighten until it stops, time it, never loosen.",
+        "Shock: lie flat if comfortable, keep warm, nothing by mouth, Mayday."
+      ]
+    },
+    {
+      "id": "qr.cold",
+      "title": "Cold water and hypothermia",
+      "symbol": "thermometer.snowflake",
+      "points": [
+        "In the water: float first until breathing settles.",
+        "Recover quickly, horizontally if possible; expect collapse.",
+        "Shelter, dry, insulate, cover head. No rubbing or direct heat.",
+        "Suspected severe hypothermia only: check breathing up to 1 minute. Otherwise 10 seconds."
       ]
     },
     {
@@ -1197,20 +3352,21 @@
       "title": "Burns",
       "symbol": "flame",
       "points": [
-        "Cool with running water for 20 minutes.",
-        "Remove jewellery. Cover loosely with cling film.",
-        "No ice, creams or bursting blisters."
+        "Cool with running water for 20 minutes; keep the rest warm.",
+        "Chemicals: brush off powder, flush 20 minutes; eyes too.",
+        "Electrical: isolate the power before touching.",
+        "Cling film loosely, never on the face. Serious burns: call."
       ]
     },
     {
-      "id": "qr.radio",
-      "title": "Calling for help",
-      "symbol": "antenna.radiowaves.left.and.right",
+      "id": "qr.head",
+      "title": "Head injury",
+      "symbol": "brain.head.profile",
       "points": [
-        "Mayday: grave and imminent danger to life.",
-        "Pan-Pan: urgent but not immediately life-threatening.",
-        "DSC sends position only with valid GPS or entered position.",
-        "Give name, position, problem, help needed and people on board."
+        "Airway first; keep head and neck still if spinal injury possible.",
+        "Red flags: drowsy, vomiting, confusion, unequal pupils, fit, fluid from ears.",
+        "On blood thinners: urgent assessment even if well.",
+        "Concussion: off duties, not alone for 24 hours, no alcohol."
       ]
     },
     {
@@ -1218,10 +3374,10 @@
       "title": "Anaphylaxis",
       "symbol": "allergens",
       "points": [
-        "Recognise: airway, breathing or circulation problems, often with rash.",
-        "Act: adrenaline auto-injector into outer thigh now.",
-        "Call: Mayday. Keep them lying or sitting; never stand or walk.",
-        "Monitor: no better after 5 min, second dose in other thigh."
+        "Airway, breathing or circulation problems; rash may be absent.",
+        "Adrenaline auto-injector into outer thigh now.",
+        "Mayday. Lie flat, or sit with legs out if breathless. Never stand.",
+        "No better after 5 minutes: second dose, other thigh."
       ]
     },
     {
@@ -1229,10 +3385,43 @@
       "title": "Heart attack and stroke",
       "symbol": "heart",
       "points": [
-        "Heart attack: crushing chest pain; half-sitting, keep still.",
-        "Aspirin 300 mg to chew only if adult, alert, can swallow, not allergic.",
-        "Stroke FAST: Face, Arms, Speech, Time. Note the time; no aspirin.",
-        "Call for help and monitor; be ready to start CPR."
+        "Chest pain, or atypical: breathless, indigestion-like, jaw or back pain.",
+        "Half-sitting. Aspirin 300 mg to chew only if 16+, alert, can swallow, not allergic.",
+        "Stroke FAST. Note time last known well. No aspirin, nothing by mouth.",
+        "Pan-Pan for urgent help; Mayday if collapse or worsening. AED ready."
+      ]
+    },
+    {
+      "id": "qr.hypo",
+      "title": "Low blood sugar",
+      "symbol": "drop.circle",
+      "points": [
+        "Sweaty, shaky, confused or odd behaviour, often diabetic.",
+        "Awake and can swallow: 15–20 g fast sugar.",
+        "Recheck at 15 minutes; repeat if needed, then a starchy snack.",
+        "Drowsy or unresponsive: nothing by mouth, recovery position, Mayday."
+      ]
+    },
+    {
+      "id": "qr.seizure",
+      "title": "Seizure",
+      "symbol": "waveform",
+      "points": [
+        "Time it. Clear space, cushion the head, nothing in the mouth.",
+        "In the water: keep the head up, recover after it stops.",
+        "After: check breathing; recovery position or CPR.",
+        "Call if over 5 minutes, repeated, first ever, injured or in water."
+      ]
+    },
+    {
+      "id": "qr.co",
+      "title": "Carbon monoxide",
+      "symbol": "smoke",
+      "points": [
+        "Headache, dizziness, nausea in several crew: think CO.",
+        "Everyone on deck in fresh air; stop the source; open hatches.",
+        "Nobody goes below until ventilated.",
+        "Collapsed, confused, pregnant or child: urgent medical care."
       ]
     },
     {
@@ -1240,10 +3429,32 @@
       "title": "Heatstroke",
       "symbol": "sun.max",
       "points": [
-        "Recognise: very hot and confused, odd behaviour, seizure or collapse.",
-        "Act: cool first, then transfer. Shade, strip, douse and fan.",
-        "Call for help. No thermometer needed to start cooling.",
-        "Monitor breathing; recovery position if unresponsive."
+        "Hot and confused, odd behaviour, fit or collapse: heatstroke.",
+        "Cool first: shade, strip, soak continuously and fan, cold packs. Not in the sea.",
+        "Cool at least 15 minutes or until confusion clears, reassess, repeat.",
+        "Unresponsive: check breathing; CPR if not normal. Nothing by mouth."
+      ]
+    },
+    {
+      "id": "qr.child-ill",
+      "title": "Seriously ill child",
+      "symbol": "thermometer.medium",
+      "points": [
+        "Hard to wake, floppy, grunting or very fast breathing.",
+        "Blue, grey, pale or blotchy; rash that does not fade; fit; stiff neck.",
+        "Fever {temp:38}+ under 3 months or {temp:39}+ at 3–6 months: urgent assessment.",
+        "Not breathing normally, unrousable or fitting: Mayday."
+      ]
+    },
+    {
+      "id": "qr.radio",
+      "title": "Calling for help",
+      "symbol": "antenna.radiowaves.left.and.right",
+      "points": [
+        "Mayday: grave and imminent danger. Pan-Pan: urgent, not yet life-threatening.",
+        "DSC alert, then voice Mayday on Channel 16; no DSC: voice Mayday.",
+        "DSC sends position only with GPS; always say it in the voice call.",
+        "No answer: repeat, EPIRB or PLB, phone 112 or 999, flares."
       ]
     }
   ]

@@ -35,6 +35,8 @@ struct QuickRefView: View {
                                 IconTile(systemImage: card.symbol)
                                 Text(units.render(card.title)).font(.headline)
                             }
+                            .accessibilityElement(children: .combine)
+                            .accessibilityIdentifier("quickRef.card.\(card.id)")
                             ForEach(card.points, id: \.self) { point in
                                 HStack(alignment: .top, spacing: 8) {
                                     Circle().fill(Theme.orange).frame(width: 6, height: 6).padding(.top, 7)
@@ -59,15 +61,28 @@ struct QuickRefView: View {
     }
 }
 
-/// Practice metronome: 110 beats a minute, 30 compressions then a pause for 2 breaths.
-/// A revision aid only; the copy says so.
+/// Timing for the CPR rhythm trainer: 110 beats a minute, 30 compressions, then a pause
+/// long enough for two rescue breaths of about 1 second each (6 beats, about 3.3 seconds).
+enum RhythmPlan {
+    static let beatsPerMinute = 110.0
+    static let compressions = 30
+    static let breathBeats = 6
+    static var cycleBeats: Int { compressions + breathBeats }
+    static var beatInterval: TimeInterval { 60.0 / beatsPerMinute }
+    static var breathPause: TimeInterval { Double(breathBeats) * beatInterval }
+    /// Beat that follows `beat` (1-based; wraps after the breath pause).
+    static func next(after beat: Int) -> Int { beat >= cycleBeats ? 1 : beat + 1 }
+    static func isBreathPause(_ beat: Int) -> Bool { beat > compressions }
+}
+
+/// Practice metronome built on `RhythmPlan`. A revision aid only; the copy says so.
 struct RhythmTrainer: View {
     @State private var running = false
     @State private var beat = 0
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    private let timer = Timer.publish(every: 60.0 / 110.0, on: .main, in: .common).autoconnect()
+    private let timer = Timer.publish(every: RhythmPlan.beatInterval, on: .main, in: .common).autoconnect()
 
-    private var breaths: Bool { running && beat > 30 }
+    private var breaths: Bool { running && RhythmPlan.isBreathPause(beat) }
     private var pulse: Bool { running && !breaths && beat % 2 == 1 }
 
     var body: some View {
@@ -79,7 +94,7 @@ struct RhythmTrainer: View {
         .glassCard(cornerRadius: 28)
         .onReceive(timer) { _ in
             guard running else { return }
-            beat = beat >= 36 ? 1 : beat + 1
+            beat = RhythmPlan.next(after: beat)
         }
     }
 
@@ -106,6 +121,8 @@ struct RhythmTrainer: View {
         VStack(alignment: .leading, spacing: 10) {
             Text("trainer.title").font(.title3.weight(.heavy))
             Text("trainer.body").font(.subheadline).foregroundStyle(.white.opacity(0.86))
+            Text("trainer.note").font(.footnote.weight(.semibold)).foregroundStyle(Theme.orangeLight)
+                .accessibilityIdentifier("trainer.note")
             Button {
                 running.toggle()
                 beat = running ? 1 : 0

@@ -95,3 +95,7 @@ trainer.breaths = ventilazioni
 settings.about = Info, avvertenze e privacy
 settings.sourceCode = Codice sorgente
 settings.mitLicence = Licenza MIT
+# 1.2: NEEDS NATIVE REVIEW (machine-assisted translation of the English below)
+trainer.note = Ritmo per adulti. Dopo un annegamento, inizia con 5 ventilazioni di soccorso. Per bambini e lattanti, vedi il modulo sui bambini.
+lesson.illustration = illustrazione
+lesson.illustrationHint = Si apre a schermo intero. Pizzica per ingrandire.

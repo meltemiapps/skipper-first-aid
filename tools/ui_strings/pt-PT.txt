@@ -95,3 +95,7 @@ trainer.breaths = insuflações
 settings.about = Sobre, exoneração e privacidade
 settings.sourceCode = Código-fonte
 settings.mitLicence = Licença MIT
+# 1.2: NEEDS NATIVE REVIEW (machine-assisted translation of the English below)
+trainer.note = Ritmo para adultos. Após afogamento, comece com 5 insuflações. Para crianças e bebés, consulte o módulo sobre crianças.
+lesson.illustration = ilustração
+lesson.illustrationHint = Abre em ecrã inteiro. Afaste dois dedos para ampliar.

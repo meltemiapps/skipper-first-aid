@@ -95,3 +95,7 @@ trainer.breaths = rescue breaths
 settings.about = About, disclaimer and privacy
 settings.sourceCode = Source code
 settings.mitLicence = MIT licence
+# 1.2: CPR trainer note and lesson illustrations
+trainer.note = Adult rhythm. After drowning, start with 5 rescue breaths. For children and babies, see the Children module.
+lesson.illustration = illustration
+lesson.illustrationHint = Opens full screen. Pinch to zoom.

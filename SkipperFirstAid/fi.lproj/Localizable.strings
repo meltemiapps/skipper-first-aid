@@ -97,3 +97,6 @@
 "settings.about" = "Tietoja, vastuuvapaus ja tietosuoja";
 "settings.sourceCode" = "Lähdekoodi";
 "settings.mitLicence" = "MIT-lisenssi";
+"trainer.note" = "Aikuisen rytmi. Hukkumisen jälkeen aloita 5 puhalluksella. Lapsista ja vauvoista kerrotaan lapsia käsittelevässä moduulissa.";
+"lesson.illustration" = "kuva";
+"lesson.illustrationHint" = "Avautuu koko näytölle. Zoomaa nipistämällä.";

@@ -32,11 +32,12 @@ Revise marine first aid on your phone or iPad: CPR, cold water, injuries and cal
 
 Skipper First Aid Study Guide is an unofficial revision aid for boat users who want to keep their first aid knowledge fresh.
 
-Work through short lessons on assessing a casualty, CPR and the recovery position, cold water shock and hypothermia, bleeding, burns, injuries, medical emergencies and calling for help at sea. Then test yourself with practice questions.
+Work through short lessons on taking charge and assessing a casualty, CPR, choking and the recovery position, cold water shock and hypothermia, bleeding, burns, injuries, medical emergencies, children and infants, seasickness and heat, medical stores and calling for help at sea, plus skipper scenarios. Then test yourself with practice questions.
 
-• 10 modules and 21 lessons written in plain British English
-• 31 practice questions with instant feedback
-• 9 quick-reference cards for use on board, plus a CPR rhythm trainer (30:2)
+• 12 modules and 68 lessons written in plain British English
+• 11 illustrations, tappable to view full screen
+• 72 practice questions with instant feedback
+• 16 quick-reference cards for use on board, plus a CPR rhythm trainer (30:2)
 • Interface in 16 languages
 • °C or °F, metric or imperial
 • Works fully offline. No account, ads or tracking
@@ -48,10 +49,16 @@ This app is independent and unofficial. It is not affiliated with, endorsed by o
 
 Open source: https://github.com/meltemiapps/skipper-first-aid
 
+## What's New in 1.2
+
+Expanded and corrected after further independent clinical review: 12 modules and 68 lessons, including children and infants, choking, chemical and electrical burns, carbon monoxide, head and spinal injuries, sepsis, marine stings, evacuation decisions, skipper incapacitation, commercial Category C medical stores and skipper scenarios. 11 new illustrations, 72 practice questions, 16 quick-reference cards and a note on the CPR rhythm trainer.
+
 ## What's New in 1.1
 
 Safety corrections after an independent clinical review: drowning resuscitation, anaphylaxis, heatstroke, bleeding control, shock positioning, AED use on boats, aspirin, DSC and helicopter transfer. Three new quick-reference cards.
 
 ## What to Test (TestFlight)
+
+1.2 (4): content version 4 after independent clinical review, with illustrations. Please check the primary survey, recovery position, drowning, AED, choking, children and infants (CPR, seriously ill child, safety afloat), sepsis and abdominal pain, poisoning, seasickness, Category C stores, the 11 illustrations (tap to view full screen and pinch to zoom), the CPR trainer note, the 72-question quiz and the 16 cards, on iPhone and iPad, with Wi-Fi and mobile data off.
 
 1.1: safety corrections after independent clinical review. Please check Primary survey, Drowning, AED, Bleeding, Shock, Anaphylaxis, Heatstroke, the 10 revised quiz questions and the 3 new Quick reference cards.

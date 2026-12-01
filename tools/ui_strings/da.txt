@@ -95,3 +95,7 @@ trainer.breaths = indblæsninger
 settings.about = Om, ansvarsfraskrivelse og privatliv
 settings.sourceCode = Kildekode
 settings.mitLicence = MIT-licens
+# 1.2: NEEDS NATIVE REVIEW (machine-assisted translation of the English below)
+trainer.note = Rytme for voksne. Efter drukning: start med 5 indblæsninger. For børn og babyer, se modulet om børn.
+lesson.illustration = illustration
+lesson.illustrationHint = Åbner i fuld skærm. Knib for at zoome.
