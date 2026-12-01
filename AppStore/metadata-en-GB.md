@@ -59,6 +59,8 @@ Safety corrections after an independent clinical review: drowning resuscitation,
 
 ## What to Test (TestFlight)
 
+1.2 (6): content version 6 after the fourth round of independent clinical review. Please check CPR is never delayed for a radio call (adult CPR, choking, poisoning, quiz questions 4, 32 and 36), Choking in adults and in children and babies, the redrawn choking illustration and the six-point Choking card, Casualty care in confined spaces (collapse in a compartment, Commercial vessels note, new question 73), Chemical burns, the secondary survey temperature step, and low blood sugar, stroke and carbon monoxide (breathing check before the recovery position).
+
 1.2 (5): content version 5. Category C medical stores (Kit module, lesson and quiz question 59) now cite MSN 1905 (M+F) and the MCA's 60 nautical mile interpretation, verified against the notice on GOV.UK. Everything else is as in 1.2 (4).
 
 1.2 (4): content version 4 after independent clinical review, with illustrations. Please check the primary survey, recovery position, drowning, AED, choking, children and infants (CPR, seriously ill child, safety afloat), sepsis and abdominal pain, poisoning, seasickness, Category C stores, the 11 illustrations (tap to view full screen and pinch to zoom), the CPR trainer note, the 72-question quiz and the 16 cards, on iPhone and iPad, with Wi-Fi and mobile data off.

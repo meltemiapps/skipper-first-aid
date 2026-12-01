@@ -1,4 +1,4 @@
-# Review changes: version 1.2 (4) and (5)
+# Review changes: version 1.2 (4) to (6)
 
 This lists how version 1.2 (build 4, content version 4, and build 5, content version 5, which completes FA-054) responds to the independent clinical review of build 3 (29 November 2026). The review had 21 items: findings FA-041 to FA-060, FA-036 (illustrations) and a recommendation for the CPR rhythm trainer.
 
@@ -6,7 +6,25 @@ Every content change below is in `SkipperFirstAid/Resources/content_en.json`. Le
 
 Lesson content is in English only. The other 15 languages show the English lessons with a notice, so the content corrections need no translation in this version.
 
-## Summary
+## Build 6 (content version 6): independent clinical review, round 4
+
+The review of build 5 found that some earlier findings were still open in places the report had not listed. In build 6 every finding is fixed by pattern across all content (lessons, steps, callouts, key facts, quiz prompts, options and explanations, cards, scenarios and illustrations), not only at the listed locations. FA-001 to FA-060 were re-verified the same way. `tools/check.py` and a unit test now fail on wording that makes CPR wait for a call, on "larger than a coin", and on "two fingers" in the choking lesson or card.
+
+| Item | Severity | Status | Where |
+|---|---|---|---|
+| FA-041 CPR never waits for a call | Critical | Applied by pattern | q4, q32, q36, cpr.adult, cpr.choking-adult, medical.poisoning, qr.choking |
+| FA-046 Breathing check before the recovery position | Critical | Same pattern fixed in four more places | medical.diabetes, qr.hypo, medical.stroke, scenarios.co |
+| FA-061 Collapse in an enclosed compartment: do not go in | Critical | Applied | assessment.confined (step and "Commercial vessels" callout), medical.co, scenarios.co, qr.co, new question q73 |
+| FA-062 Chemical burns: irrigation and escalation | Major | Applied | burns.chemical, qr.burns, q43 |
+| FA-063 Choking card: adult and paediatric sequences separate | Major | Applied | qr.choking (six points) |
+| FA-064 Infant choking: two-thumb encircling chest thrusts | Major | Applied | children.choking, q61, choking illustration redrawn |
+| FA-065 Persistent obstruction: emergency help at once | Major | Applied | cpr.choking-adult, children.choking, scenarios.child-choking |
+| FA-066 Keep warm, unless overheated | Major | Applied | assessment.secondary, bleeding.shock, qr.bleeding, medical.sepsis-abdomen, scenarios.wave-impact |
+| FA-067 Illustration detail and positioning | Minor | Awaiting itemised list | Only the choking baby panel changed in this build (FA-064) |
+
+The full register (FA-001 to FA-067, with the before and after text of every change) and the open questions for the reviewer are in the build 6 review pack. Wording that had to be composed from approved sentences, rather than given, is marked there for confirmation.
+
+## Build 4 and 5 summary
 
 | Item | Severity | Status |
 |---|---|---|
@@ -130,4 +148,4 @@ Lesson content is in English only. The other 15 languages show the English lesso
 - The hidden `sources` field on each lesson no longer names training organisations. It is metadata for the review and is not shown in the app.
 - Tests cover the new content counts (12 modules, 68 lessons, 72 questions, 16 cards, content version 4), the illustrations, the trainer timing, and a UI journey in English, Greek, German and Arabic. The journey opens the primary survey illustration, Children › CPR and the Choking card on iPhone and iPad.
 
-This version still needs the reviewer to confirm build 5 before it is submitted for App Review.
+This version still needs the reviewer to confirm build 6 before it is submitted for App Review.

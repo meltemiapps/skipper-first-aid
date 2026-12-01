@@ -191,9 +191,32 @@ final class ContentTests: XCTestCase {
         let english = ContentStore(bundle: bundle)
         XCTAssertEqual(english.modules.count, 12)
         XCTAssertEqual(english.totalLessons, 68)
-        XCTAssertEqual(english.content.questions.count, 72)
+        XCTAssertEqual(english.content.questions.count, 73)
         XCTAssertEqual(english.content.quickReference.count, 16)
-        XCTAssertEqual(english.content.version, 5)
+        XCTAssertEqual(english.content.version, 6)
+    }
+
+    /// Build 6: CPR never waits for a call, no "larger than a coin" threshold, and no two-finger chest
+    /// thrusts for a choking baby. Mirrors the forbidden-phrases check in tools/check.py.
+    func testNoForbiddenPhrases() {
+        let content = ContentStore(bundle: Bundle(for: ProgressStore.self)).content
+        func texts(_ lesson: Lesson) -> [String] {
+            [lesson.title, lesson.intro ?? "", lesson.callout?.title ?? "", lesson.callout?.body ?? ""]
+                + lesson.steps.flatMap { [$0.title, $0.body] } + (lesson.keyFacts ?? []).flatMap { [$0.value, $0.label] }
+        }
+        var items: [(String, [String])] = content.modules.flatMap(\.lessons).map { ($0.id, texts($0)) }
+        items += content.questions.map { ($0.id, [$0.prompt, $0.explanation] + $0.options) }
+        items += content.quickReference.map { ($0.id, [$0.title] + $0.points) }
+        XCTAssertEqual(items.count, 68 + 73 + 16)
+        for (id, strings) in items {
+            let text = strings.joined(separator: " ").lowercased()
+            for phrase in ["mayday has gone", "make sure the mayday", "larger than a coin"] {
+                XCTAssertFalse(text.contains(phrase), "\(id) contains '\(phrase)'")
+            }
+            if ["children.choking", "qr.choking"].contains(id) {
+                XCTAssertFalse(text.contains("two fingers"), "\(id) mentions two fingers for choking")
+            }
+        }
     }
 
     /// Every illustration named by a lesson is in the asset catalogue, and all 11 are used.

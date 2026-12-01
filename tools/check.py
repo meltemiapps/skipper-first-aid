@@ -47,6 +47,9 @@ def walk_strings(obj, where):
             walk_strings(v, f"{where}.{k}")
 
 
+FORBIDDEN = ("mayday has gone", "make sure the mayday", "larger than a coin")
+NO_TWO_FINGERS = {"children.choking", "qr.choking"}
+
 # Image sets anywhere in the asset catalogue (folders such as Illustrations/ are allowed).
 image_sets = {os.path.basename(p)[:-len(".imageset")]
               for p in glob.glob(os.path.join(APP, "Resources", "Assets.xcassets", "**", "*.imageset"), recursive=True)}
@@ -87,6 +90,16 @@ for path in sorted(glob.glob(os.path.join(APP, "Resources", "content_*.json"))):
     for c in data["quickReference"]:
         need(c, {"id": str, "title": str, "symbol": str, "points": list}, f"{name}:{c.get('id')}")
     walk_strings(data, name)
+    # Forbidden phrases (independent clinical review, build 6): wording that makes CPR wait for a call, the old
+    # chemical burn threshold, and two-finger chest thrusts for choking babies (two-thumb encircling instead).
+    for iid, item in ([(l["id"], l) for m in data["modules"] for l in m["lessons"]]
+                      + [(q["id"], q) for q in data["questions"]] + [(c["id"], c) for c in data["quickReference"]]):
+        text = json.dumps(item, ensure_ascii=False).lower()
+        for phrase in FORBIDDEN:
+            if phrase in text:
+                errors.append(f"{name}:{iid} forbidden phrase '{phrase}'")
+        if iid in NO_TWO_FINGERS and "two fingers" in text:
+            errors.append(f"{name}:{iid} forbidden phrase 'two fingers' (use two-thumb encircling for choking)")
     print(f"{name}: {len(data['modules'])} modules, {len(ids)} lessons, {len(qids)} questions, {len(data['quickReference'])} quick-ref cards")
 
 # Localisation keys used in Swift

@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "modules": [
     {
       "id": "assessment",
@@ -115,12 +115,12 @@
               "body": "A casualty who is getting worse (more drowsy, faster breathing, paler, more pain) needs a higher priority call. Update the Coastguard."
             },
             {
-              "title": "Keep them warm",
-              "body": "Insulate them from the deck and wind, even on a warm day. Shock and blood loss make people cold quickly."
+              "title": "Keep them at the right temperature",
+              "body": "Insulate them from the deck and wind, even on a warm day: shock and blood loss make people cold quickly. Exception: if they are overheated (heat exhaustion or heatstroke), cool them instead (see Heat exhaustion and heatstroke)."
             }
           ],
           "sources": "RCUK Guidelines 2025: First Aid; Published marine first aid course outcomes",
-          "reviewed": "2026-11"
+          "reviewed": "2026-12"
         },
         {
           "id": "assessment.recovery",
@@ -179,16 +179,20 @@
               "body": "CPR needs a firm surface: the cabin sole, not a bunk. If you cannot do effective compressions where they are, move them to the nearest flat area quickly."
             },
             {
-              "title": "Fore-cabin, heads and engine space",
-              "body": "If someone collapses in a small compartment, check for fumes (carbon monoxide, fuel, battery gas) before you go in. Ventilate, and get them out to fresh air if it is safe to do so."
+              "title": "Collapse in a compartment: do not go in",
+              "body": "If someone has collapsed in an enclosed compartment for no obvious reason (engine space, chain or anchor locker, lazarette, fuel, water or holding tank space, or a closed cabin with a heater, generator or engine running), assume the air is toxic or has too little oxygen. Do not go in: one breath can make you collapse too, and rescuers often become the second and third casualties. Raise the alarm and send a Mayday. Stop engines, heaters and generators, open every hatch and ventilate from outside. Try to reach them or pull them out without entering, using a line or harness. Only trained people with breathing apparatus should enter."
             },
             {
               "title": "Getting them on deck",
               "body": "Moving an unresponsive person up a companionway needs a plan: a halyard, sail or strop and enough crew. Take your time, protect the head and keep the airway clear."
             }
           ],
-          "sources": "RCUK Guidelines 2025: First Aid; Published marine first aid course outcomes; Independent clinical review, Nov 2026",
-          "reviewed": "2026-11"
+          "sources": "RCUK Guidelines 2025: First Aid; Published marine first aid course outcomes; Independent clinical review, Nov 2026; MCA MGN 659 (M+F): Enclosed space entry; Code of Safe Working Practices for Merchant Seafarers",
+          "reviewed": "2026-12",
+          "callout": {
+            "title": "Commercial vessels",
+            "body": "Enclosed-space entry is regulated (MGN 659 (M+F) and the Code of Safe Working Practices): no entry without the vessel's procedure, atmosphere testing and a rescue plan, even in an emergency."
+          }
         },
         {
           "id": "assessment.records",
@@ -247,7 +251,7 @@
           "steps": [
             {
               "title": "Call for help",
-              "body": "Ask a crew member to send the DSC distress alert and voice Mayday on VHF Channel 16. If you are alone, press the DSC button or call on a handheld or speakerphone, then start CPR straight away. In mobile range, 112 or 999 reaches the Coastguard."
+              "body": "Ask a crew member to send the DSC distress alert and voice Mayday on VHF Channel 16 at the same time as you start CPR. If you are alone, raise the alarm hands-free without delaying CPR, for example the DSC button, a handheld or a speakerphone. In mobile range, 112 or 999 reaches the Coastguard."
             },
             {
               "title": "Position",
@@ -275,7 +279,7 @@
             "body": "Give continuous chest compressions. They are far better than nothing. After drowning, give breaths if you possibly can."
           },
           "sources": "RCUK Guidelines 2025: Adult Basic Life Support; RCUK AED guidance",
-          "reviewed": "2026-11",
+          "reviewed": "2026-12",
           "images": [
             "cpr-adult"
           ]
@@ -387,11 +391,11 @@
             },
             {
               "title": "Call and repeat",
-              "body": "If still choking, call for help (Mayday if they are deteriorating) and keep alternating 5 back blows and 5 abdominal thrusts."
+              "body": "Call for help early: as soon as the cough is ineffective, have a crew member send the DSC alert and Mayday while you treat. If you are alone, raise the alarm hands-free between cycles. Do not wait for them to get worse. Keep alternating 5 back blows and 5 abdominal thrusts. If it clears, update the Coastguard: they still need a medical check."
             },
             {
               "title": "If they become unresponsive",
-              "body": "Lower them carefully to the deck, make sure the Mayday has gone, and start CPR. Never do blind finger sweeps; only remove an object you can clearly see."
+              "body": "Lower them carefully to the deck and start CPR straight away, beginning with chest compressions. A crew member sends the DSC alert and Mayday at the same time; if you are alone, raise the alarm hands-free without stopping CPR for long. Before each set of rescue breaths, look in the mouth and remove only an object you can clearly see. Never blind finger sweeps."
             },
             {
               "title": "Afterwards",
@@ -399,7 +403,7 @@
             }
           ],
           "sources": "RCUK Guidelines 2025: First Aid",
-          "reviewed": "2026-11",
+          "reviewed": "2026-12",
           "images": [
             "choking"
           ]
@@ -666,7 +670,7 @@
             },
             {
               "title": "Warm and calm",
-              "body": "Insulate from the deck and wind, loosen tight clothing and reassure them. Nothing to eat or drink; moisten the lips if very thirsty."
+              "body": "Insulate from the deck and wind unless overheated, loosen tight clothing and reassure them. Nothing to eat or drink; moisten the lips if very thirsty."
             },
             {
               "title": "Call: Mayday",
@@ -678,7 +682,7 @@
             }
           ],
           "sources": "RCUK Guidelines 2025: First Aid; HM Coastguard and MCA distress procedures; DSC equipment manuals; Independent clinical review, Nov 2026",
-          "reviewed": "2026-11"
+          "reviewed": "2026-12"
         },
         {
           "id": "bleeding.minor",
@@ -832,7 +836,7 @@
             },
             {
               "title": "Brush, then flush",
-              "body": "Brush off dry powder first. Then flush the skin with plenty of running water for at least 20 minutes, letting the water run away from unaffected skin."
+              "body": "Brush off dry powder first. Then flush with plenty of cool running water for at least 20 minutes, and keep going while pain or burning continues or if the chemical is strong (battery acid, oven or drain cleaner, cement). Let the water run off away from unaffected skin."
             },
             {
               "title": "Remove contaminated clothing",
@@ -840,7 +844,7 @@
             },
             {
               "title": "Eye",
-              "body": "Hold the eye open and rinse with clean water for at least 20 minutes, tilting the head so the water runs away from the other eye. Remove contact lenses if easy."
+              "body": "Start rinsing at once and keep rinsing continuously, holding the eyelids open, for at least 20 minutes, longer for alkalis or if pain continues. Keep rinsing while medical advice is obtained. Tilt the head so water runs away from the other eye. Remove contact lenses if easy."
             },
             {
               "title": "Identify it",
@@ -848,11 +852,11 @@
             },
             {
               "title": "Get advice",
-              "body": "All chemical eye injuries and any chemical burn larger than a coin need urgent medical advice."
+              "body": "Every chemical burn needs medical advice, and any chemical in the eye needs urgent help. Use Pan-Pan for medical advice; send a Mayday if a large area is burned, vision is affected, breathing is difficult or they are getting worse. Hydrofluoric acid (in some teak, hull and metal cleaners) is dangerous even in small splashes: always get urgent help."
             }
           ],
           "sources": "NHS conditions pages; Published first aid advice",
-          "reviewed": "2026-11"
+          "reviewed": "2026-12"
         },
         {
           "id": "burns.electrical",
@@ -1157,11 +1161,11 @@
             },
             {
               "title": "If drowsy",
-              "body": "Protect the airway; recovery position if their response drops, and monitor breathing."
+              "body": "Protect the airway. If their response drops, check breathing: start CPR if breathing is not normal; if breathing normally, recovery position, and keep monitoring breathing."
             }
           ],
           "sources": "RCUK Guidelines 2025: First Aid; NHS conditions pages; Independent clinical review, Nov 2026",
-          "reviewed": "2026-11"
+          "reviewed": "2026-12"
         },
         {
           "id": "medical.breathing",
@@ -1258,7 +1262,7 @@
             },
             {
               "title": "If drowsy or unresponsive",
-              "body": "Do not put anything in their mouth. Recovery position, Mayday, and be ready to start CPR."
+              "body": "Do not put anything in their mouth. Check response and breathing first; start CPR if breathing is not normal. If breathing normally, recovery position. The crew sends the DSC alert and Mayday at the same time."
             },
             {
               "title": "Escalate",
@@ -1266,7 +1270,7 @@
             }
           ],
           "sources": "RCUK Guidelines 2025: First Aid; Independent clinical review, Nov 2026",
-          "reviewed": "2026-11"
+          "reviewed": "2026-12"
         },
         {
           "id": "medical.seizures",
@@ -1310,7 +1314,7 @@
             },
             {
               "title": "Act",
-              "body": "Get everyone into fresh air on deck, switch off the source if it is safe and open hatches. Do not go back below until the boat is ventilated."
+              "body": "Get everyone into fresh air on deck, switch off the source if it is safe and open hatches. Do not go back below until the boat is ventilated. Never go below to reach someone who has collapsed until the space is ventilated."
             },
             {
               "title": "Get help",
@@ -1322,7 +1326,7 @@
             }
           ],
           "sources": "Boat Safety Scheme: carbon monoxide on boats; NHS conditions pages; Published first aid advice; Independent clinical review, Nov 2026",
-          "reviewed": "2026-11"
+          "reviewed": "2026-12"
         },
         {
           "id": "medical.sepsis-abdomen",
@@ -1350,11 +1354,11 @@
             },
             {
               "title": "Care",
-              "body": "Keep them comfortable and warm, nothing to eat, sips of water only if the doctor agrees, and record their observations."
+              "body": "Keep them comfortable, not over-wrapped, nothing to eat, sips of water only if the doctor agrees, and record their observations."
             }
           ],
           "sources": "UK Sepsis Trust and NHS sepsis guidance; NHS conditions pages",
-          "reviewed": "2026-11"
+          "reviewed": "2026-12"
         },
         {
           "id": "medical.poisoning",
@@ -1374,11 +1378,11 @@
             },
             {
               "title": "Opioid overdose",
-              "body": "Slow or absent breathing, extreme drowsiness and pinpoint pupils. Mayday, CPR if not breathing normally, and naloxone if available and you are trained."
+              "body": "Slow or absent breathing, extreme drowsiness and pinpoint pupils. If not breathing normally, start CPR straight away; the crew sends the DSC alert and Mayday at the same time. Naloxone if available and you are trained."
             }
           ],
           "sources": "RCUK Guidelines 2025: First Aid; NHS conditions pages",
-          "reviewed": "2026-11"
+          "reviewed": "2026-12"
         }
       ]
     },
@@ -1846,11 +1850,11 @@
             },
             {
               "title": "Baby under 1: back blows",
-              "body": "Lay the baby face down along your forearm or thigh, head low and supported, and give up to 5 sharp back blows between the shoulder blades."
+              "body": "Lay the baby face down along your forearm, with your forearm resting on your thigh, head lower than the body. Support the head with your hand around the jaw, not the throat. Give up to 5 sharp back blows between the shoulder blades with the heel of your hand."
             },
             {
               "title": "Baby under 1: chest thrusts",
-              "body": "Turn the baby face up, head low, and give up to 5 chest thrusts with two fingers on the lower breastbone. Never give abdominal thrusts to a baby."
+              "body": "Turn the baby onto their back, head low, supported along your forearm or across your knees. Give up to 5 chest thrusts on the lower half of the breastbone using the two-thumb encircling technique: sharper and slower than CPR compressions. Never abdominal thrusts on a baby."
             },
             {
               "title": "Child over 1",
@@ -1858,7 +1862,7 @@
             },
             {
               "title": "Call and repeat",
-              "body": "If still choking, call for help (Mayday) and keep alternating until it clears or the child becomes unresponsive."
+              "body": "Call for help early: as soon as the cough is ineffective, have a crew member send the DSC alert and Mayday while you treat. If you are alone, raise the alarm hands-free between cycles. Do not wait for them to get worse. Keep alternating back blows and thrusts (chest thrusts for a baby, abdominal thrusts for a child over 1). If it clears, update the Coastguard: they still need a medical check."
             },
             {
               "title": "Unresponsive",
@@ -1869,8 +1873,8 @@
               "body": "Any child who needed chest or abdominal thrusts must be checked by a doctor."
             }
           ],
-          "sources": "RCUK Guidelines 2025: Paediatric Life Support; NHS conditions pages",
-          "reviewed": "2026-11",
+          "sources": "RCUK Guidelines 2025: Paediatric Life Support; NHS conditions pages; RCUK Guidelines 2025: Paediatric Life Support (choking algorithm)",
+          "reviewed": "2026-12",
           "images": [
             "choking"
           ]
@@ -2123,7 +2127,7 @@
             },
             {
               "title": "The crew",
-              "body": "Everyone on deck in fresh air; nobody goes back below until ventilated."
+              "body": "Everyone on deck in fresh air; nobody goes back below until ventilated. Never go below to reach someone who has collapsed until the space is ventilated."
             },
             {
               "title": "Communications",
@@ -2131,7 +2135,7 @@
             },
             {
               "title": "Casualty care",
-              "body": "Monitor everyone; recovery position if drowsy; CPR if needed."
+              "body": "Monitor everyone. Anyone drowsy: check response and breathing; CPR if not breathing normally, recovery position if breathing normally."
             },
             {
               "title": "Decision",
@@ -2139,7 +2143,7 @@
             }
           ],
           "sources": "Boat Safety Scheme: carbon monoxide on boats; NHS conditions pages",
-          "reviewed": "2026-11"
+          "reviewed": "2026-12"
         },
         {
           "id": "scenarios.child-choking",
@@ -2160,11 +2164,11 @@
             },
             {
               "title": "Communications",
-              "body": "Mayday if it does not clear quickly."
+              "body": "Crew sends the DSC alert and Mayday as soon as the cough is ineffective; update when it clears."
             },
             {
               "title": "Casualty care",
-              "body": "Back blows then abdominal thrusts, alternating; CPR with 5 rescue breaths if unresponsive."
+              "body": "Back blows then abdominal thrusts, alternating (a 3-year-old is a child, not a baby); if unresponsive, open the airway, 5 rescue breaths, then CPR."
             },
             {
               "title": "Decision",
@@ -2172,7 +2176,7 @@
             }
           ],
           "sources": "RCUK Guidelines 2025: Paediatric Life Support",
-          "reviewed": "2026-11"
+          "reviewed": "2026-12"
         },
         {
           "id": "scenarios.heatstroke",
@@ -2329,7 +2333,7 @@
             },
             {
               "title": "Casualty care",
-              "body": "Spinal precautions: keep still, protect airway, insulate, monitor."
+              "body": "Spinal precautions: keep still, protect airway, insulate unless overheated, monitor."
             },
             {
               "title": "Decision",
@@ -2337,7 +2341,7 @@
             }
           ],
           "sources": "RCUK Guidelines 2025: First Aid",
-          "reviewed": "2026-11"
+          "reviewed": "2026-12"
         }
       ]
     }
@@ -2393,7 +2397,7 @@
         "Nothing to worry about"
       ],
       "answer": 1,
-      "explanation": "Gasps are not normal breathing. Make sure the Mayday has gone and start CPR straight away."
+      "explanation": "Gasps are not normal breathing. Start CPR straight away. The crew sends the DSC alert and Mayday at the same time; if you are alone, raise the alarm hands-free without delaying CPR."
     },
     {
       "id": "q5",
@@ -2757,7 +2761,7 @@
         "When the AED arrives"
       ],
       "answer": 1,
-      "explanation": "Have the crew send the DSC alert and Mayday at once. If alone, raise the alarm hands-free without a long delay, then start care."
+      "explanation": "Have the crew send the DSC alert and Mayday at once. If you are alone, raise the alarm hands-free without delaying CPR."
     },
     {
       "id": "q33",
@@ -2804,12 +2808,12 @@
       "prompt": "A choking adult becomes unresponsive. What next?",
       "options": [
         "Keep giving abdominal thrusts",
-        "Lower them down, Mayday and start CPR",
+        "Lower them down and start CPR; the crew sends the Mayday",
         "Recovery position",
         "Wait for help"
       ],
       "answer": 1,
-      "explanation": "Lower them carefully, make sure help is called and start CPR."
+      "explanation": "Lower them carefully and start CPR straight away. The crew sends the DSC alert and Mayday at the same time."
     },
     {
       "id": "q37",
@@ -2900,7 +2904,7 @@
         "Rub it"
       ],
       "answer": 1,
-      "explanation": "Rinse for at least 20 minutes, letting water run away from the other eye, and get urgent advice."
+      "explanation": "Rinse continuously for at least 20 minutes, longer for alkalis, letting water run away from the other eye, and get urgent medical help."
     },
     {
       "id": "q44",
@@ -3134,7 +3138,7 @@
         "Water"
       ],
       "answer": 1,
-      "explanation": "Up to 5 chest thrusts. Never abdominal thrusts on a baby."
+      "explanation": "Up to 5 chest thrusts using two thumbs encircling the chest. Never abdominal thrusts on a baby."
     },
     {
       "id": "q62",
@@ -3278,6 +3282,19 @@
       ],
       "answer": 1,
       "explanation": "A buoyancy aid does not turn a person face-up. Use a correctly sized lifejacket with a crotch strap if designed for one."
+    },
+    {
+      "id": "q73",
+      "module": "assessment",
+      "prompt": "A crew member is found collapsed in the chain locker. What do you do?",
+      "options": [
+        "Go in at once and pull them out",
+        "Do not go in: raise the alarm, Mayday, ventilate and try to reach them from outside",
+        "Hold your breath and go in quickly",
+        "Wait for them to wake up"
+      ],
+      "answer": 1,
+      "explanation": "The air may have no oxygen or be toxic; would-be rescuers often collapse too. Only trained people with breathing apparatus should enter."
     }
   ],
   "quickReference": [
@@ -3320,9 +3337,11 @@
       "symbol": "lungs",
       "points": [
         "Effective cough: encourage coughing and stay with them.",
-        "Adult or child: 5 back blows, then 5 abdominal thrusts.",
-        "Baby under 1: 5 back blows, then 5 chest thrusts. Never abdominal.",
-        "Unresponsive: Mayday, CPR. No blind finger sweeps. Doctor check after thrusts."
+        "Ineffective cough: crew sends DSC alert and Mayday now while you treat.",
+        "Adult and child over 1: up to 5 back blows, then up to 5 abdominal thrusts; repeat.",
+        "Baby under 1: up to 5 back blows face down, head low, then up to 5 chest thrusts with two thumbs encircling. Never abdominal thrusts.",
+        "Unresponsive adult: start CPR with compressions. Unresponsive child or baby: open airway, 5 rescue breaths, then CPR.",
+        "No blind finger sweeps. Medical check after any thrusts."
       ]
     },
     {
@@ -3333,7 +3352,7 @@
         "Press hard on the bleeding point; press harder if it soaks through.",
         "Deep limb or junction wound: pack it and press.",
         "Limb bleed not stopping: tourniquet {cm:5-7} above, not over a joint, tighten until it stops, time it, never loosen.",
-        "Shock: lie flat if comfortable, keep warm, nothing by mouth, Mayday."
+        "Shock: lie flat if comfortable, keep warm unless overheated, nothing by mouth, Mayday."
       ]
     },
     {
@@ -3353,7 +3372,7 @@
       "symbol": "flame",
       "points": [
         "Cool with running water for 20 minutes; keep the rest warm.",
-        "Chemicals: brush off powder, flush 20 minutes; eyes too.",
+        "Chemicals: brush off powder, flush at least 20 minutes and keep going if still painful; eyes continuously. Always get medical advice.",
         "Electrical: isolate the power before touching.",
         "Cling film loosely, never on the face. Serious burns: call."
       ]
@@ -3399,7 +3418,7 @@
         "Sweaty, shaky, confused or odd behaviour, often diabetic.",
         "Awake and can swallow: 15–20 g fast sugar.",
         "Recheck at 15 minutes; repeat if needed, then a starchy snack.",
-        "Drowsy or unresponsive: nothing by mouth, recovery position, Mayday."
+        "Drowsy or unresponsive: nothing by mouth. Check breathing: CPR if not normal, recovery position if normal. Mayday."
       ]
     },
     {
@@ -3420,7 +3439,7 @@
       "points": [
         "Headache, dizziness, nausea in several crew: think CO.",
         "Everyone on deck in fresh air; stop the source; open hatches.",
-        "Nobody goes below until ventilated.",
+        "Never go below to reach someone who has collapsed until the space is ventilated.",
         "Collapsed, confused, pregnant or child: urgent medical care."
       ]
     },

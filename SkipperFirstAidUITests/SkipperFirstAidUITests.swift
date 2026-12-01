@@ -113,7 +113,32 @@ final class SkipperFirstAidUITests: XCTestCase {
         XCTAssertTrue(element(cards, "trainer.note").waitForExistence(timeout: 5), "trainer note missing")
         scrollTo(cards, element(cards, "quickRef.card.qr.choking"))
         attach(cards, "\(language.code)-quickref-choking")
+        // Build 6 (FA-063): the choking card has six points, adult and paediatric sequences separate.
+        scrollTo(cards, text(cards, "Baby under 1: up to 5 back blows face down"))
+        scrollTo(cards, text(cards, "No blind finger sweeps. Medical check after any thrusts."))
+        attach(cards, "\(language.code)-quickref-choking-end")
         cards.terminate()
+
+        // Build 6 (FA-061): collapse in an enclosed compartment, and the commercial vessels callout.
+        let confined = launch(language.code, reset: false, extra: ready + ["-startTab", "learn", "-startLesson", "assessment.confined"])
+        XCTAssertTrue(confined.staticTexts["Casualty care in confined spaces"].firstMatch.waitForExistence(timeout: 5),
+                      "Confined spaces lesson did not open")
+        scrollTo(confined, text(confined, "Collapse in a compartment: do not go in"))
+        attach(confined, "\(language.code)-confined-do-not-go-in")
+        scrollTo(confined, text(confined, "Enclosed-space entry is regulated"))
+        attach(confined, "\(language.code)-confined-callout")
+        confined.terminate()
+
+        // Build 6 (FA-064): the redrawn choking illustration in Children › Choking.
+        let choking = launch(language.code, reset: false, extra: ready + ["-startTab", "learn", "-startLesson", "children.choking"])
+        scrollTo(choking, element(choking, "lesson.illustration.choking"))
+        attach(choking, "\(language.code)-children-choking")
+        choking.terminate()
+    }
+
+    /// First static text whose label contains `fragment` (lesson content is English in every language).
+    private func text(_ app: XCUIApplication, _ fragment: String) -> XCUIElement {
+        app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", fragment)).firstMatch
     }
 
     // MARK: - Helpers
