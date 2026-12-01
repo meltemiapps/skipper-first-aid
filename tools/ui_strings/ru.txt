@@ -47,7 +47,8 @@ quiz.result %lld %lld = Ваш результат: %1$lld из %2$lld
 quiz.again = Попробовать снова
 quiz.close = Закрыть
 quickRef.title = Краткая справка
-quickRef.emergency = При чрезвычайной ситуации в море передайте Mayday на 16-м канале УКВ или нажмите кнопку бедствия DSC. Если есть мобильная связь, звоните 112 (или 999 в Великобритании) и вызовите береговую охрану.
+# 1.2 (8): quickRef.emergency and home.emergencySubtitle NEEDS NATIVE REVIEW (machine-assisted; UK qualification for 999/112, A1)
+quickRef.emergency = При чрезвычайной ситуации в море передайте Mayday на 16-м канале УКВ или нажмите кнопку бедствия DSC. В Великобритании звоните 999 или 112 и вызовите береговую охрану (Coastguard). За пределами Великобритании обращайтесь в местные службы морского спасения.
 about.title = О приложении и конфиденциальность
 about.independent = НЕЗАВИСИМОЕ И НЕОФИЦИАЛЬНОЕ
 about.independentBody = Skipper First Aid Study Guide — независимое неофициальное учебное пособие. Это приложение неофициальное, не связано с RYA или какой-либо другой организацией и не одобрено ими. Разработчик не является сертифицированным инструктором по первой помощи.
@@ -82,8 +83,7 @@ common.done = Готово
 welcome.languageHint = Открывается на языке устройства · 16 языков
 home.progressDetail %lld %lld = Пройдено уроков: %1$lld из %2$lld
 home.emergencyTitle = Экстренная краткая справка
-# 1.2 (7): home.emergencySubtitle NEEDS NATIVE REVIEW (machine-assisted; Coastguard phrase reused from quickRef.emergency)
-home.emergencySubtitle = Mayday на 16-м канале УКВ · звоните 112 или 999 и вызовите береговую охрану
+home.emergencySubtitle = Mayday на 16-м канале УКВ · Великобритания: 999 или 112, вызовите береговую охрану (Coastguard)
 learn.selectLesson = Выберите урок
 lesson.testYourselfShort = Проверьте себя
 trainer.title = Тренажёр ритма СЛР

@@ -49,7 +49,7 @@
 "quiz.again" = "Yritä uudelleen";
 "quiz.close" = "Sulje";
 "quickRef.title" = "Pikaopas";
-"quickRef.emergency" = "Hätätilanteessa merellä lähetä Mayday VHF-kanavalla 16 tai paina DSC-hätäpainiketta. Matkapuhelinverkon kuuluvuusalueella soita 112 (Isossa-Britanniassa myös 999) ja pyydä meripelastusta.";
+"quickRef.emergency" = "Hätätilanteessa merellä lähetä Mayday VHF-kanavalla 16 tai paina DSC-hätäpainiketta. Isossa-Britanniassa soita 999 tai 112 ja pyydä meripelastusta (Coastguard). Ison-Britannian ulkopuolella käytä paikallisia meripelastusjärjestelyjä.";
 "about.title" = "Tietoja ja tietosuoja";
 "about.independent" = "RIIPPUMATON JA EPÄVIRALLINEN";
 "about.independentBody" = "Skipper First Aid Study Guide on riippumaton, epävirallinen opiskelun apuväline. Sovellus on epävirallinen, eikä se ole sidoksissa RYA:han tai mihinkään muuhun organisaatioon tai niiden hyväksymä. Kehittäjä ei ole sertifioitu ensiapukouluttaja.";
@@ -84,7 +84,7 @@
 "welcome.languageHint" = "Avautuu laitteesi kielellä · 16 kieltä";
 "home.progressDetail %lld %lld" = "Oppitunteja suoritettu: %1$lld/%2$lld";
 "home.emergencyTitle" = "Hätätilanteen pikaopas";
-"home.emergencySubtitle" = "Mayday VHF-kanavalla 16 · soita 112 tai 999 ja pyydä meripelastusta";
+"home.emergencySubtitle" = "Mayday VHF-kanavalla 16 · Iso-Britannia: 999 tai 112, pyydä meripelastusta (Coastguard)";
 "learn.selectLesson" = "Valitse oppitunti";
 "lesson.testYourselfShort" = "Testaa itsesi";
 "trainer.title" = "Elvytyksen rytmiharjoitus";

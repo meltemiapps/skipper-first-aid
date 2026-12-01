@@ -59,6 +59,8 @@ Safety corrections after an independent clinical review: drowning resuscitation,
 
 ## What to Test (TestFlight)
 
+1.2 (8): content version 8 after the independent technical review of build 7. Please check Carbon monoxide (re-entry only when a competent person has confirmed the atmosphere is safe), the CO card and scenario, Chemical burns (protect yourself), the emergency numbers wording on the home screen, Quick reference banner, Adult CPR and Calling for help (UK and elsewhere), and the illustrations: adult CPR (kneeling), the new child CPR image and the new wound-packing image.
+
 1.2 (7): content version 7 after the independent technical review of build 6. Please check Casualty care in confined spaces and Carbon monoxide (never enter to rescue; ventilation is not proof of safety), the CO card and scenario, Chemical burns (about an hour on skin, at least 20 minutes for eyes), calling 999 or 112 (ask for the Coastguard, including the home screen), low blood sugar, stroke and alcohol (drowsy but responding versus unresponsive), the adult CPR illustration, and quiz questions 33, 43, 50 and 73.
 
 1.2 (6): content version 6 after the fourth round of independent clinical review. Please check CPR is never delayed for a radio call (adult CPR, choking, poisoning, quiz questions 4, 32 and 36), Choking in adults and in children and babies, the redrawn choking illustration and the six-point Choking card, Casualty care in confined spaces (collapse in a compartment, Commercial vessels note, new question 73), Chemical burns, the secondary survey temperature step, and low blood sugar, stroke and carbon monoxide (breathing check before the recovery position).

@@ -47,7 +47,8 @@ quiz.result %lld %lld = Acertou %1$lld de %2$lld
 quiz.again = Tentar novamente
 quiz.close = Fechar
 quickRef.title = Guia rápido
-quickRef.emergency = Numa emergência no mar, emita um Mayday no canal 16 VHF ou prima o botão de socorro DSC. Com rede móvel, ligue 112 (ou 999 no Reino Unido) e peça a guarda costeira.
+# 1.2 (8): quickRef.emergency and home.emergencySubtitle NEEDS NATIVE REVIEW (machine-assisted; UK qualification for 999/112, A1)
+quickRef.emergency = Numa emergência no mar, emita um Mayday no canal 16 VHF ou prima o botão de socorro DSC. No Reino Unido, ligue 999 ou 112 e peça a guarda costeira (Coastguard). Fora do Reino Unido, recorra aos meios locais de salvamento marítimo.
 about.title = Sobre e privacidade
 about.independent = INDEPENDENTE E NÃO OFICIAL
 about.independentBody = A Skipper First Aid Study Guide é um auxiliar de estudo independente e não oficial. Esta app não é oficial e não está afiliada, aprovada nem associada à RYA ou a qualquer outra organização. O programador não é formador certificado em primeiros socorros.
@@ -82,8 +83,7 @@ common.done = OK
 welcome.languageHint = Abre no idioma do seu dispositivo · 16 idiomas
 home.progressDetail %lld %lld = %1$lld de %2$lld lições concluídas
 home.emergencyTitle = Guia rápido de emergência
-# 1.2 (7): home.emergencySubtitle NEEDS NATIVE REVIEW (machine-assisted; Coastguard phrase reused from quickRef.emergency)
-home.emergencySubtitle = Mayday no canal 16 VHF · ligue 112 ou 999 e peça a guarda costeira
+home.emergencySubtitle = Mayday no canal 16 VHF · Reino Unido: 999 ou 112, peça a guarda costeira (Coastguard)
 learn.selectLesson = Selecione uma lição
 lesson.testYourselfShort = Teste-se
 trainer.title = Treino do ritmo de RCP

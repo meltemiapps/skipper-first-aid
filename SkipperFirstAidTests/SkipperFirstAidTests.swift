@@ -193,7 +193,7 @@ final class ContentTests: XCTestCase {
         XCTAssertEqual(english.totalLessons, 68)
         XCTAssertEqual(english.content.questions.count, 73)
         XCTAssertEqual(english.content.quickReference.count, 16)
-        XCTAssertEqual(english.content.version, 7)
+        XCTAssertEqual(english.content.version, 8)
     }
 
     /// Builds 6 and 7: CPR never waits for a call, no "larger than a coin" threshold, no two-finger chest
@@ -219,9 +219,10 @@ final class ContentTests: XCTestCase {
             if id == "assessment.confined" {
                 XCTAssertFalse(text.contains("take your time"), "assessment.confined says 'take your time'")
             }
-            // Build 7 (A1): 112 or 999 always comes with "ask for the Coastguard" in the same text.
+            // Builds 7 and 8 (A1): 112 or 999 always comes with the Coastguard and the UK qualification in the same text.
             for string in strings where string.range(of: #"\b(112|999)\b"#, options: .regularExpression) != nil {
                 XCTAssertTrue(string.lowercased().contains("coastguard"), "\(id): 112 or 999 without the Coastguard")
+                XCTAssertNotNil(string.range(of: #"\bUK\b"#, options: .regularExpression), "\(id): 112 or 999 without 'UK'")
             }
             if ["children.choking", "qr.choking"].contains(id) {
                 XCTAssertFalse(text.contains("two fingers"), "\(id) mentions two fingers for choking")
@@ -229,13 +230,18 @@ final class ContentTests: XCTestCase {
         }
     }
 
-    /// Every illustration named by a lesson is in the asset catalogue, and all 11 are used.
+    /// Every illustration named by a lesson is in the asset catalogue, and all 13 are used (build 8 added
+    /// child CPR after the baby CPR image and wound packing after the bleeding image).
     func testLessonImagesResolve() {
         let bundle = Bundle(for: ProgressStore.self)
         let english = ContentStore(bundle: bundle)
         let names = Set(english.modules.flatMap(\.lessons).flatMap { $0.images ?? [] })
         XCTAssertEqual(names, ["primary-survey", "airway", "recovery-position", "cpr-adult", "cpr-infant", "aed-pads",
-                               "choking", "bleeding", "tourniquet", "auto-injector", "insulation"])
+                               "choking", "bleeding", "tourniquet", "auto-injector", "insulation", "child-cpr", "wound-packing"])
+        XCTAssertEqual(names.count, 13)
+        let lessons = Dictionary(uniqueKeysWithValues: english.modules.flatMap(\.lessons).map { ($0.id, $0) })
+        XCTAssertEqual(lessons["children.cpr"]?.images, ["cpr-infant", "child-cpr", "aed-pads"])
+        XCTAssertEqual(lessons["bleeding.control"]?.images, ["bleeding", "wound-packing", "tourniquet"])
         for name in names {
             XCTAssertNotNil(UIImage(named: name, in: bundle, compatibleWith: nil), "Missing image: \(name)")
         }

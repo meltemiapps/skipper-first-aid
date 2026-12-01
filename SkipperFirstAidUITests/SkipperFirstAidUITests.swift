@@ -107,6 +107,11 @@ final class SkipperFirstAidUITests: XCTestCase {
         XCTAssertTrue(children.staticTexts["CPR for children and babies"].firstMatch.waitForExistence(timeout: 5), "Children › CPR did not open")
         scrollTo(children, element(children, "lesson.illustration.cpr-infant"))
         attach(children, "\(language.code)-children-cpr")
+        // Build 8 (FA-067): the child CPR illustration follows the baby CPR image and is visible.
+        let childCPR = element(children, "lesson.illustration.child-cpr")
+        scrollTo(children, childCPR)
+        XCTAssertTrue(childCPR.exists && childCPR.isHittable, "child CPR illustration not visible")
+        attach(children, "\(language.code)-children-cpr-child")
         children.terminate()
 
         let cards = launch(language.code, reset: false, extra: ready + ["-startTab", "quickRef"])

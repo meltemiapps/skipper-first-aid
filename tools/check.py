@@ -68,9 +68,16 @@ def strings_of(obj):
 
 
 def check_emergency_numbers(text, where):
-    """Build 7 (A1): every mention of 112 or 999 asks for the Coastguard in the same text."""
-    if EMERGENCY_NUMBER.search(text) and "coastguard" not in text.lower():
-        errors.append(f"{where}: mentions 112 or 999 without 'Coastguard'")
+    """Builds 7 and 8 (A1): every mention of 112 or 999 asks for the Coastguard and is qualified as the UK
+    arrangement, in the same text."""
+    if EMERGENCY_NUMBER.search(text):
+        if "coastguard" not in text.lower():
+            errors.append(f"{where}: mentions 112 or 999 without 'Coastguard'")
+        if not re.search(r"\bUK\b", text):
+            errors.append(f"{where}: mentions 112 or 999 without 'UK'")
+
+
+ILLUSTRATIONS = 13   # build 8: child CPR and wound packing added
 
 # Image sets anywhere in the asset catalogue (folders such as Illustrations/ are allowed).
 image_sets = {os.path.basename(p)[:-len(".imageset")]
@@ -135,6 +142,16 @@ with open(os.path.join(ROOT, "tools", "ui_strings", "en.txt"), encoding="utf-8")
 keys = {line.split(" = ", 1)[0] for line in en_lines}
 for line in en_lines:
     check_emergency_numbers(line.split(" = ", 1)[1], "ui_strings/en.txt:" + line.split(" = ", 1)[0])
+
+# Illustrations: exactly ILLUSTRATIONS image sets in Illustrations/, and every one used by a lesson.
+illus = {os.path.basename(p)[:-len(".imageset")]
+         for p in glob.glob(os.path.join(APP, "Resources", "Assets.xcassets", "Illustrations", "*.imageset"))}
+if len(illus) != ILLUSTRATIONS:
+    errors.append(f"Illustrations: {len(illus)} image sets, expected {ILLUSTRATIONS}")
+with open(os.path.join(APP, "Resources", "content_en.json"), encoding="utf-8") as f:
+    used = {img for m in json.load(f)["modules"] for l in m["lessons"] for img in (l.get("images") or [])}
+for name in sorted(illus - used):
+    errors.append(f"Illustrations: '{name}' is not used by any lesson")
 key_re = re.compile(r'"((?:tab|badge|welcome|home|module|status|learn|lesson|content|quiz|quickRef|about|settings|common|trainer)\.[A-Za-z0-9.]+)((?: \\\([^)]*\)\)?)*)"')
 for swift in glob.glob(os.path.join(APP, "**", "*.swift"), recursive=True):
     with open(swift, encoding="utf-8") as f:
@@ -152,6 +169,12 @@ r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "gen_strings.py"
 print(r.stdout.strip())
 if r.returncode:
     errors.append(r.stderr.strip() or r.stdout.strip())
+# The generated English strings carry the same emergency-number rule (A1).
+en_strings = os.path.join(APP, "en.lproj", "Localizable.strings")
+if os.path.exists(en_strings):
+    with open(en_strings, encoding="utf-8") as f:
+        for m in re.finditer(r'^"([^"]+)" = "(.*)";$', f.read(), re.M):
+            check_emergency_numbers(m.group(2), "en.lproj:" + m.group(1))
 
 if errors:
     print("\nFAILED:\n" + "\n".join(errors))

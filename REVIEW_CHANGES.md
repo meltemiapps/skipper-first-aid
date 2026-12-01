@@ -1,10 +1,23 @@
-# Review changes: version 1.2 (4) to (7)
+# Review changes: version 1.2 (4) to (8)
 
 This lists how version 1.2 (build 4, content version 4, and build 5, content version 5, which completes FA-054) responds to the independent clinical review of build 3 (29 November 2026). The review had 21 items: findings FA-041 to FA-060, FA-036 (illustrations) and a recommendation for the CPR rhythm trainer.
 
 Every content change below is in `SkipperFirstAid/Resources/content_en.json`. Lessons are referred to by id; `qr.*` are quick-reference cards and `q*` are quiz questions. Each correction was checked against the actual lesson, card and question text, not only against the change register.
 
 Lesson content is in English only. The other 15 languages show the English lessons with a notice, so the content corrections need no translation in this version.
+
+## Build 8 (content version 8): technical review of build 7
+
+The independent clinical review of build 7 gave a conditional pass. Build 8 makes the corrections below by pattern. Every changed item awaits the reviewer's acceptance, and the reviewer's independent audit of all illustrations, quiz answers and findings is still outstanding.
+
+| Item | Severity | Build 8 | Where |
+|---|---|---|---|
+| FA-061 Re-entry after carbon monoxide | Critical | Do not re-enter until the source has been isolated safely and the atmosphere confirmed safe by a competent person using appropriate equipment; ventilation alone does not establish safety. Hatches opened and sources stopped only from a safe position or without entering | medical.co, scenarios.co, qr.co, q53 |
+| FA-062 Rescuer protection | Major | Protect yourself from chemical exposure; ventilate from a safe position; do not enter a potentially hazardous atmosphere without training and protective equipment. Irrigation unchanged (accepted) | burns.chemical, medical.co, scenarios.co, qr.co |
+| A1 Emergency numbers | Major | In the UK, 999 or 112 and ask for the Coastguard; elsewhere, local maritime rescue; VHF 16 first where available | cpr.adult, help.calls, qr.radio, emergency banner and home screen (16 languages) |
+| FA-064, FA-067 Illustrations | | Adult CPR redrawn with the rescuer kneeling; new child CPR and wound-packing illustrations (13 in total) | cpr.adult, children.cpr, bleeding.control |
+
+`tools/check.py` now requires every 999 or 112 to mention both the Coastguard and the UK, and exactly 13 illustrations, all used.
 
 ## Build 7 (content version 7): technical review of build 6
 
@@ -164,4 +177,4 @@ The full register (FA-001 to FA-067, with the before and after text of every cha
 - The hidden `sources` field on each lesson no longer names training organisations. It is metadata for the review and is not shown in the app.
 - Tests cover the new content counts (12 modules, 68 lessons, 72 questions, 16 cards, content version 4), the illustrations, the trainer timing, and a UI journey in English, Greek, German and Arabic. The journey opens the primary survey illustration, Children › CPR and the Choking card on iPhone and iPad.
 
-This version still needs the reviewer to accept build 7 before it is submitted for App Review.
+This version still needs the reviewer to accept build 8 before it is submitted for App Review.

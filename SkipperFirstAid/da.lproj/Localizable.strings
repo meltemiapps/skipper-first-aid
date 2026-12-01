@@ -49,7 +49,7 @@
 "quiz.again" = "Prøv igen";
 "quiz.close" = "Luk";
 "quickRef.title" = "Hurtigguide";
-"quickRef.emergency" = "Ved en nødsituation til søs: Send Mayday på VHF-kanal 16, eller tryk på DSC-nødknappen. Har du mobildækning, så ring 112 (eller 999 i Storbritannien) og bed om søredningstjenesten.";
+"quickRef.emergency" = "Ved en nødsituation til søs: Send Mayday på VHF-kanal 16, eller tryk på DSC-nødknappen. I Storbritannien skal du ringe 999 eller 112 og bede om søredningstjenesten (Coastguard). Uden for Storbritannien skal du bruge den lokale søredning.";
 "about.title" = "Om og privatliv";
 "about.independent" = "UAFHÆNGIG OG UOFFICIEL";
 "about.independentBody" = "Skipper First Aid Study Guide er et uafhængigt, uofficielt studieværktøj. Denne app er uofficiel og er ikke tilknyttet, godkendt af eller forbundet med RYA eller nogen anden organisation. Udvikleren er ikke certificeret førstehjælpsinstruktør.";
@@ -84,7 +84,7 @@
 "welcome.languageHint" = "Åbner på din enheds sprog · 16 sprog";
 "home.progressDetail %lld %lld" = "%1$lld af %2$lld lektioner gennemført";
 "home.emergencyTitle" = "Hurtigguide til nødsituationer";
-"home.emergencySubtitle" = "Mayday på VHF-kanal 16 · ring 112 eller 999 og bed om søredningstjenesten";
+"home.emergencySubtitle" = "Mayday på VHF-kanal 16 · Storbritannien: 999 eller 112, bed om søredningstjenesten (Coastguard)";
 "learn.selectLesson" = "Vælg en lektion";
 "lesson.testYourselfShort" = "Test dig selv";
 "trainer.title" = "Rytmetræner til hjerte-lunge-redning";

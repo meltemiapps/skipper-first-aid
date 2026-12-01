@@ -49,7 +49,7 @@
 "quiz.again" = "Spróbuj ponownie";
 "quiz.close" = "Zamknij";
 "quickRef.title" = "Ściąga";
-"quickRef.emergency" = "W sytuacji awaryjnej na morzu nadaj Mayday na kanale 16 VHF lub naciśnij przycisk alarmowy DSC. W zasięgu sieci komórkowej zadzwoń pod 112 (lub 999 w Wielkiej Brytanii) i poproś o służby ratownictwa morskiego.";
+"quickRef.emergency" = "W sytuacji awaryjnej na morzu nadaj Mayday na kanale 16 VHF lub naciśnij przycisk alarmowy DSC. W Wielkiej Brytanii zadzwoń pod 999 lub 112 i poproś o służby ratownictwa morskiego (Coastguard). Poza Wielką Brytanią korzystaj z miejscowych służb ratownictwa morskiego.";
 "about.title" = "Informacje i prywatność";
 "about.independent" = "NIEZALEŻNA I NIEOFICJALNA";
 "about.independentBody" = "Skipper First Aid Study Guide to niezależna, nieoficjalna pomoc do nauki. Ta aplikacja jest nieoficjalna i nie jest powiązana, zatwierdzona ani stowarzyszona z RYA ani żadną inną organizacją. Twórca nie jest certyfikowanym instruktorem pierwszej pomocy.";
@@ -84,7 +84,7 @@
 "welcome.languageHint" = "Otwiera się w języku urządzenia · 16 języków";
 "home.progressDetail %lld %lld" = "Ukończone lekcje: %1$lld z %2$lld";
 "home.emergencyTitle" = "Szybka ściąga na wypadek zagrożenia";
-"home.emergencySubtitle" = "Mayday na kanale 16 VHF · dzwoń pod 112 lub 999 i poproś o służby ratownictwa morskiego";
+"home.emergencySubtitle" = "Mayday na kanale 16 VHF · Wielka Brytania: 999 lub 112, poproś o ratownictwo morskie (Coastguard)";
 "learn.selectLesson" = "Wybierz lekcję";
 "lesson.testYourselfShort" = "Sprawdź się";
 "trainer.title" = "Trener rytmu RKO";

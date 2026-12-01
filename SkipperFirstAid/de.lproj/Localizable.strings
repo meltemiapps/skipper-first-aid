@@ -49,7 +49,7 @@
 "quiz.again" = "Noch einmal";
 "quiz.close" = "Schließen";
 "quickRef.title" = "Kurzinfo";
-"quickRef.emergency" = "Bei einem Notfall auf See setze einen Mayday-Ruf auf UKW-Kanal 16 ab oder drücke die DSC-Notruftaste. Mit Mobilfunkempfang wähle die 112 (im Vereinigten Königreich auch 999) und verlange die Seenotrettung.";
+"quickRef.emergency" = "Bei einem Notfall auf See setze einen Mayday-Ruf auf UKW-Kanal 16 ab oder drücke die DSC-Notruftaste. Im Vereinigten Königreich wähle die 999 oder 112 und verlange die Seenotrettung (Coastguard). Außerhalb des Vereinigten Königreichs nutze die örtliche Seenotrettung.";
 "about.title" = "Info und Datenschutz";
 "about.independent" = "UNABHÄNGIG UND INOFFIZIELL";
 "about.independentBody" = "Skipper First Aid Study Guide ist eine unabhängige, inoffizielle Lernhilfe. Diese App ist inoffiziell und ist weder mit der RYA noch mit einer anderen Organisation verbunden, von ihr unterstützt oder ihr zugehörig. Der Entwickler ist kein zertifizierter Erste-Hilfe-Ausbilder.";
@@ -84,7 +84,7 @@
 "welcome.languageHint" = "Öffnet sich in der Sprache deines Geräts · 16 Sprachen";
 "home.progressDetail %lld %lld" = "%1$lld von %2$lld Lektionen abgeschlossen";
 "home.emergencyTitle" = "Notfall-Kurzinfo";
-"home.emergencySubtitle" = "Mayday auf UKW-Kanal 16 · 112 oder 999 wählen und die Seenotrettung verlangen";
+"home.emergencySubtitle" = "Mayday auf UKW-Kanal 16 · Vereinigtes Königreich: 999 oder 112, Seenotrettung (Coastguard) verlangen";
 "learn.selectLesson" = "Wähle eine Lektion";
 "lesson.testYourselfShort" = "Wissen testen";
 "trainer.title" = "Rhythmustrainer für die Wiederbelebung";

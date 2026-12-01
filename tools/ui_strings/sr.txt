@@ -47,7 +47,8 @@ quiz.result %lld %lld = Ваш резултат: %1$lld од %2$lld
 quiz.again = Покушај поново
 quiz.close = Затвори
 quickRef.title = Подсетник
-quickRef.emergency = У хитном случају на мору пошаљите Mayday на VHF каналу 16 или притисните DSC дугме за опасност. Ако имате мобилну мрежу, позовите 112 (или 999 у Уједињеном Краљевству) и тражите обалску стражу.
+# 1.2 (8): quickRef.emergency and home.emergencySubtitle NEEDS NATIVE REVIEW (machine-assisted; UK qualification for 999/112, A1)
+quickRef.emergency = У хитном случају на мору пошаљите Mayday на VHF каналу 16 или притисните DSC дугме за опасност. У Уједињеном Краљевству позовите 999 или 112 и тражите обалску стражу (Coastguard). Ван Уједињеног Краљевства користите локалне службе поморског спасавања.
 about.title = Инфо и приватност
 about.independent = НЕЗАВИСНО И НЕЗВАНИЧНО
 about.independentBody = Skipper First Aid Study Guide је независна, незванична помоћ за учење. Ова апликација је незванична и није повезана са RYA нити са било којом другом организацијом, нити је оне одобравају. Програмер није сертификовани инструктор прве помоћи.
@@ -82,8 +83,7 @@ common.done = Готово
 welcome.languageHint = Отвара се на језику уређаја · 16 језика
 home.progressDetail %lld %lld = Завршене лекције: %1$lld од %2$lld
 home.emergencyTitle = Подсетник за хитне случајеве
-# 1.2 (7): home.emergencySubtitle NEEDS NATIVE REVIEW (machine-assisted; Coastguard phrase reused from quickRef.emergency)
-home.emergencySubtitle = Mayday на VHF каналу 16 · позовите 112 или 999 и тражите обалску стражу
+home.emergencySubtitle = Mayday на VHF каналу 16 · Уједињено Краљевство: 999 или 112, тражите обалску стражу (Coastguard)
 learn.selectLesson = Изаберите лекцију
 lesson.testYourselfShort = Проверите знање
 trainer.title = Тренер ритма КПР

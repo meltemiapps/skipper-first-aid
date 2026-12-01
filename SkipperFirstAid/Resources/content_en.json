@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "modules": [
     {
       "id": "assessment",
@@ -251,7 +251,7 @@
           "steps": [
             {
               "title": "Call for help",
-              "body": "Ask a crew member to send the DSC distress alert and voice Mayday on VHF Channel 16 at the same time as you start CPR. If you are alone, raise the alarm hands-free without delaying CPR, for example the DSC button, a handheld or a speakerphone. In mobile range, call 999 or 112 and ask for the Coastguard."
+              "body": "Ask a crew member to send the DSC distress alert and voice Mayday on VHF Channel 16 at the same time as you start CPR. If you are alone, raise the alarm hands-free without delaying CPR, for example the DSC button, a handheld or a speakerphone. In the UK, call 999 or 112 and ask for the Coastguard. Outside the UK, use the local maritime rescue arrangements. VHF Channel 16 remains the primary distress route where available."
             },
             {
               "title": "Position",
@@ -593,7 +593,7 @@
             },
             {
               "title": "Pack deep wounds",
-              "body": "For a deep wound in a limb, junction (groin, armpit) or neck, pack gauze or a haemostatic dressing firmly into the wound and press for several minutes. Do not pack chest or abdominal wounds."
+              "body": "For a deep wound in a limb, junction (groin, armpit) or neck, pack gauze or a haemostatic dressing firmly into the wound and press for several minutes. Do not pack chest or abdominal wounds. Wound packing should be learned with hands-on training."
             },
             {
               "title": "Tourniquet",
@@ -617,9 +617,10 @@
             "body": "Do not remove them. Press around the object and pad either side before bandaging."
           },
           "sources": "RCUK Guidelines 2025: First Aid; Independent clinical review, Nov 2026",
-          "reviewed": "2026-11",
+          "reviewed": "2026-12",
           "images": [
             "bleeding",
+            "wound-packing",
             "tourniquet"
           ]
         },
@@ -832,7 +833,7 @@
           "steps": [
             {
               "title": "Protect yourself",
-              "body": "Gloves and eye protection if you have them. Ventilate the space; battery acid, cleaners and antifouling all give off fumes."
+              "body": "Gloves and eye protection if you have them. Protect yourself from chemical exposure. Ventilate from a safe position where possible. Do not enter a potentially hazardous atmosphere without appropriate training and protective equipment."
             },
             {
               "title": "Brush, then flush",
@@ -1314,7 +1315,7 @@
             },
             {
               "title": "Act",
-              "body": "Get everyone into fresh air on deck, switch off the source if it is safe and open hatches. Never enter a compartment suspected of containing a toxic or oxygen-deficient atmosphere to rescue a casualty. Ventilation alone does not establish that the compartment is safe. Attempt rescue from outside where possible without exposing yourself to danger. Entry requires appropriately trained and equipped rescuers. Nobody goes back below until the source is off and the boat has been thoroughly aired, and do not treat airing alone as proof it is safe."
+              "body": "Get everyone into fresh air on deck, switch off the source if it is safe and open hatches from a safe position. Never enter a compartment suspected of containing a toxic or oxygen-deficient atmosphere to rescue a casualty. Ventilation alone does not establish that the compartment is safe. Attempt rescue from outside where possible without exposing yourself to danger. Entry requires appropriately trained and equipped rescuers. Do not re-enter until the source has been isolated safely and the atmosphere has been confirmed safe by a competent person using appropriate equipment. Ventilation alone does not establish safety."
             },
             {
               "title": "Get help",
@@ -1542,7 +1543,7 @@
             },
             {
               "title": "No answer?",
-              "body": "An alert does not guarantee rescue. Repeat the call, use other means: EPIRB or PLB, mobile phone (call 999 or 112 and ask for the Coastguard), flares and other vessels."
+              "body": "An alert does not guarantee rescue. Repeat the call, use other means: EPIRB or PLB, mobile phone (in the UK, 999 or 112 and ask for the Coastguard; elsewhere, the local maritime rescue number), flares and other vessels."
             }
           ],
           "sources": "HM Coastguard and MCA distress procedures; DSC equipment manuals; Independent clinical review, Nov 2026",
@@ -1834,9 +1835,10 @@
             }
           ],
           "sources": "RCUK Guidelines 2025: Paediatric Life Support; RCUK AED guidance",
-          "reviewed": "2026-11",
+          "reviewed": "2026-12",
           "images": [
             "cpr-infant",
+            "child-cpr",
             "aed-pads"
           ]
         },
@@ -2123,7 +2125,7 @@
             },
             {
               "title": "The vessel",
-              "body": "Stop the heater and engine, open all hatches."
+              "body": "Stop the heater and engine if you can do so without entering, and open all hatches from a safe position."
             },
             {
               "title": "The crew",
@@ -3034,7 +3036,7 @@
         "Dehydration"
       ],
       "answer": 1,
-      "explanation": "Several people with headache and nausea near a fuel-burning appliance: get everyone into fresh air and stop the source."
+      "explanation": "Several people with headache and nausea near a fuel-burning appliance: get everyone into fresh air and stop the source if it is safe to do so."
     },
     {
       "id": "q54",
@@ -3438,7 +3440,7 @@
       "symbol": "smoke",
       "points": [
         "Headache, dizziness, nausea in several crew: think CO.",
-        "Everyone on deck in fresh air; stop the source; open hatches.",
+        "Everyone on deck in fresh air; stop the source if safe; open hatches from a safe position.",
         "Never enter to rescue: ventilation alone does not make it safe. Rescue from outside; entry only by trained, equipped rescuers.",
         "Collapsed, confused, pregnant or child: urgent medical care."
       ]
@@ -3473,7 +3475,7 @@
         "Mayday: grave and imminent danger. Pan-Pan: urgent, not yet life-threatening.",
         "DSC alert, then voice Mayday on Channel 16; no DSC: voice Mayday.",
         "DSC sends position only with GPS; always say it in the voice call.",
-        "No answer: repeat, EPIRB or PLB, call 999 or 112 and ask for the Coastguard, flares."
+        "No answer: repeat, EPIRB or PLB, flares. Phone: UK 999 or 112, ask for the Coastguard; elsewhere local maritime rescue."
       ]
     }
   ]

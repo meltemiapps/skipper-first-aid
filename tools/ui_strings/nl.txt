@@ -47,7 +47,8 @@ quiz.result %lld %lld = Je had %1$lld van de %2$lld goed
 quiz.again = Opnieuw proberen
 quiz.close = Sluiten
 quickRef.title = Snelgids
-quickRef.emergency = Bij een noodgeval op zee: zend een Mayday uit op marifoonkanaal 16 of druk op de DSC-noodknop. Met mobiel bereik bel je 112 (of 999 in het Verenigd Koninkrijk) en vraag je naar de kustwacht.
+# 1.2 (8): quickRef.emergency and home.emergencySubtitle NEEDS NATIVE REVIEW (machine-assisted; UK qualification for 999/112, A1)
+quickRef.emergency = Bij een noodgeval op zee: zend een Mayday uit op marifoonkanaal 16 of druk op de DSC-noodknop. In het Verenigd Koninkrijk bel je 999 of 112 en vraag je naar de kustwacht (Coastguard). Buiten het Verenigd Koninkrijk gebruik je de plaatselijke reddingsdiensten op zee.
 about.title = Info en privacy
 about.independent = ONAFHANKELIJK EN ONOFFICIEEL
 about.independentBody = Skipper First Aid Study Guide is een onafhankelijk, onofficieel studiehulpmiddel. Deze app is onofficieel en is niet verbonden aan, goedgekeurd door of geassocieerd met de RYA of enige andere organisatie. De ontwikkelaar is geen gecertificeerde EHBO-instructeur.
@@ -82,8 +83,7 @@ common.done = Gereed
 welcome.languageHint = Opent in de taal van je apparaat · 16 talen
 home.progressDetail %lld %lld = %1$lld van %2$lld lessen afgerond
 home.emergencyTitle = Snelgids voor noodgevallen
-# 1.2 (7): home.emergencySubtitle NEEDS NATIVE REVIEW (machine-assisted; Coastguard phrase reused from quickRef.emergency)
-home.emergencySubtitle = Mayday op marifoonkanaal 16 · bel 112 of 999 en vraag naar de kustwacht
+home.emergencySubtitle = Mayday op marifoonkanaal 16 · VK: 999 of 112, vraag naar de kustwacht (Coastguard)
 learn.selectLesson = Kies een les
 lesson.testYourselfShort = Test jezelf
 trainer.title = Ritmetrainer voor reanimatie

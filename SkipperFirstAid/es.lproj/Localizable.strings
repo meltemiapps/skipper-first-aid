@@ -49,7 +49,7 @@
 "quiz.again" = "Intentar de nuevo";
 "quiz.close" = "Cerrar";
 "quickRef.title" = "Guía rápida";
-"quickRef.emergency" = "En una emergencia en el mar, emite un Mayday por el canal 16 de VHF o pulsa el botón de socorro DSC. Con cobertura móvil, llama al 112 (o al 999 en el Reino Unido) y pide salvamento marítimo.";
+"quickRef.emergency" = "En una emergencia en el mar, emite un Mayday por el canal 16 de VHF o pulsa el botón de socorro DSC. En el Reino Unido, llama al 999 o al 112 y pide salvamento marítimo (Coastguard). Fuera del Reino Unido, utiliza los servicios locales de salvamento marítimo.";
 "about.title" = "Información y privacidad";
 "about.independent" = "INDEPENDIENTE Y NO OFICIAL";
 "about.independentBody" = "Skipper First Aid Study Guide es una ayuda de estudio independiente y no oficial. Esta app no es oficial y no está afiliada, respaldada ni asociada con la RYA ni con ninguna otra organización. El desarrollador no es formador certificado en primeros auxilios.";
@@ -84,7 +84,7 @@
 "welcome.languageHint" = "Se abre en el idioma de tu dispositivo · 16 idiomas";
 "home.progressDetail %lld %lld" = "%1$lld de %2$lld lecciones completadas";
 "home.emergencyTitle" = "Guía rápida de emergencia";
-"home.emergencySubtitle" = "Mayday por el canal 16 de VHF · llama al 112 o al 999 y pide salvamento marítimo";
+"home.emergencySubtitle" = "Mayday por el canal 16 de VHF · Reino Unido: 999 o 112, pide salvamento marítimo (Coastguard)";
 "learn.selectLesson" = "Selecciona una lección";
 "lesson.testYourselfShort" = "Ponte a prueba";
 "trainer.title" = "Entrenador de ritmo de RCP";

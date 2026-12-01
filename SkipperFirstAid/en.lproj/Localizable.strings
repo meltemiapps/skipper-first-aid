@@ -49,7 +49,7 @@
 "quiz.again" = "Try again";
 "quiz.close" = "Close";
 "quickRef.title" = "Quick reference";
-"quickRef.emergency" = "In an emergency at sea, send a Mayday on VHF Channel 16 or press the DSC distress button. In mobile range, call 112 (or 999 in the UK) and ask for the Coastguard.";
+"quickRef.emergency" = "In an emergency at sea, send a Mayday on VHF Channel 16 or press the DSC distress button. In the UK, call 999 or 112 and ask for the Coastguard. Outside the UK, use the local maritime rescue arrangements.";
 "about.title" = "About and privacy";
 "about.independent" = "INDEPENDENT AND UNOFFICIAL";
 "about.independentBody" = "Skipper First Aid Study Guide is an independent, unofficial study aid. This app is unofficial and is not affiliated with, endorsed by or associated with the RYA or any other organisation. The developer is not a certified first aid trainer.";
@@ -84,7 +84,7 @@
 "welcome.languageHint" = "Opens in your device language · 16 languages";
 "home.progressDetail %lld %lld" = "%1$lld of %2$lld lessons complete";
 "home.emergencyTitle" = "Emergency quick reference";
-"home.emergencySubtitle" = "Mayday on VHF 16 · call 112 or 999, ask for the Coastguard";
+"home.emergencySubtitle" = "Mayday on VHF 16 · UK: 999 or 112, ask for the Coastguard";
 "learn.selectLesson" = "Select a lesson";
 "lesson.testYourselfShort" = "Test yourself";
 "trainer.title" = "CPR rhythm trainer";
