@@ -193,7 +193,7 @@ final class ContentTests: XCTestCase {
         XCTAssertEqual(english.totalLessons, 68)
         XCTAssertEqual(english.content.questions.count, 72)
         XCTAssertEqual(english.content.quickReference.count, 16)
-        XCTAssertEqual(english.content.version, 4)
+        XCTAssertEqual(english.content.version, 5)
     }
 
     /// Every illustration named by a lesson is in the asset catalogue, and all 11 are used.

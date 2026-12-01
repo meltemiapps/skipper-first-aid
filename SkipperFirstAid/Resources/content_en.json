@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "modules": [
     {
       "id": "assessment",
@@ -1569,7 +1569,7 @@
               "body": "Agree when you will call back and call sooner if they get worse."
             }
           ],
-          "sources": "HM Coastguard and MCA distress procedures; DSC equipment manuals; MCA MSN 1905 (M+F) Amendment 5: Ships' medical stores",
+          "sources": "HM Coastguard and MCA distress procedures; DSC equipment manuals; MCA MSN 1905 (M+F): Ships' medical stores",
           "reviewed": "2026-11"
         },
         {
@@ -1714,7 +1714,7 @@
               "body": "Check contents, expiry dates and the AED. Restock anything used. Make sure everyone knows where the kit is."
             }
           ],
-          "sources": "Published marine first aid course outcomes; MCA MSN 1905 (M+F) Amendment 5: Ships' medical stores; Independent clinical review, Nov 2026",
+          "sources": "Published marine first aid course outcomes; MCA MSN 1905 (M+F): Ships' medical stores; Independent clinical review, Nov 2026",
           "reviewed": "2026-11"
         },
         {
@@ -1724,7 +1724,7 @@
           "steps": [
             {
               "title": "When it applies",
-              "body": "In the UK, the MCA notice on ships' medical stores (MSN 1905 at the time of writing) sets categories for vessels it applies to. Category C covers harbour vessels and craft staying close to shore, within 60 miles of a safe haven. Survival craft also carry Category C kits. It is not a universal requirement: small commercial vessels working under a code of practice may have their own medical requirements."
+              "body": "In the UK, the MCA notice on ships' medical stores, MSN 1905 (M+F), sets categories for vessels it applies to. Category C covers harbour vessels and craft staying very close to shore, which the MCA interprets as within 60 nautical miles of a safe haven. For voyages under 60 miles, the owner or skipper assesses whether the vessel counts as very close to shore. Survival craft also carry Category C kits. It is not a universal requirement: non-commercial pleasure vessels not manned by professional crews are excluded, and small commercial vessels working under a code of practice may have their own medical requirements."
             },
             {
               "title": "Other categories",
@@ -1747,7 +1747,7 @@
               "body": "Requirements depend on the flag state, code of practice and area of operation, and a risk assessment may require more. Always check the current regulations for your vessel."
             }
           ],
-          "sources": "MCA MSN 1905 (M+F) Amendment 5: Ships' medical stores; Published marine first aid course outcomes; Independent clinical review, Nov 2026",
+          "sources": "MCA MSN 1905 (M+F): Ships' medical stores; Published marine first aid course outcomes; Independent clinical review, Nov 2026",
           "reviewed": "2026-11"
         },
         {
@@ -3100,15 +3100,15 @@
     {
       "id": "q59",
       "module": "kit",
-      "prompt": "Under MSN 1905, Category C medical stores apply to commercial vessels:",
+      "prompt": "Under MSN 1905 (M+F), Category C medical stores apply to commercial vessels:",
       "options": [
         "On ocean passages",
-        "Close to shore, within 60 miles of a safe haven",
+        "Very close to shore, within 60 nautical miles of a safe haven",
         "Only on inland waters",
         "Only to fishing boats"
       ],
       "answer": 1,
-      "explanation": "Category C covers harbour vessels and craft staying close to shore; check your flag state and code for your vessel."
+      "explanation": "The MCA interprets very close to shore as within 60 nautical miles of a safe haven. Pleasure vessels not manned by professional crews are excluded; check your flag state and code for your vessel."
     },
     {
       "id": "q60",

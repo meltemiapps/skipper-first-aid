@@ -1,6 +1,6 @@
-# Review changes: version 1.2 (4)
+# Review changes: version 1.2 (4) and (5)
 
-This lists how version 1.2 (build 4, content version 4) responds to the independent clinical review of build 3 (29 November 2026). The review had 21 items: findings FA-041 to FA-060, FA-036 (illustrations) and a recommendation for the CPR rhythm trainer.
+This lists how version 1.2 (build 4, content version 4, and build 5, content version 5, which completes FA-054) responds to the independent clinical review of build 3 (29 November 2026). The review had 21 items: findings FA-041 to FA-060, FA-036 (illustrations) and a recommendation for the CPR rhythm trainer.
 
 Every content change below is in `SkipperFirstAid/Resources/content_en.json`. Lessons are referred to by id; `qr.*` are quick-reference cards and `q*` are quiz questions. Each correction was checked against the actual lesson, card and question text, not only against the change register.
 
@@ -24,7 +24,7 @@ Lesson content is in English only. The other 15 languages show the English lesso
 | FA-051 Seasickness and skipper incapacitation | Major | Applied |
 | FA-052 Serious bleeding equipment | Major | Applied |
 | FA-053 AED carriage | Improvement | Applied |
-| FA-054 Category C medical stores | Verification | Partly applied: needs checking against the current notice |
+| FA-054 Category C medical stores | Verification | Applied (verified against MSN 1905 on GOV.UK, 1 Dec 2026) |
 | FA-055 Seriously ill child | Major | Applied |
 | FA-056 Ibuprofen and dehydrated children | Major | Applied |
 | FA-057 Lifejackets for children | Major | Applied |
@@ -94,8 +94,7 @@ Lesson content is in English only. The other 15 languages show the English lesso
 
 ### FA-054 Category C medical stores
 **Asked:** check the exact current MCA notice, category boundaries, exceptions and how it applies to coded vessels. Do not present Category C as a universal statutory requirement.
-**Applied:** kit.category-c now says leisure boats are not required to carry these stores, that Category C is not a universal requirement, and that vessels under a code of practice may have their own requirements. The specific distances for Categories B and A were removed in favour of "check the current notice". q59 says to check your flag state and code.
-**Not applied:** the notice number (MSN 1905), the "within 60 miles of a safe haven" boundary in kit.category-c and q59, and how the notice applies to coded vessels have not been checked against the current published notice. Someone with access to the current notice needs to confirm them. Until then this item is open.
+**Applied:** verified against MSN 1905 on GOV.UK, 1 Dec 2026. kit.category-c and q59 cite the notice as MSN 1905 (M+F), with no amendment number, also in the lesson sources. Category C is "very close to shore", which the MCA interprets as within 60 nautical miles of a safe haven, and the owner or skipper assesses voyages under 60 miles. The lesson keeps "not a universal requirement": non-commercial pleasure vessels not manned by professional crews are excluded, leisure boats are not required to carry these stores, and vessels under a code of practice may have their own requirements. The content gives no Category B distance; it says only "a set distance of a port with adequate medical facilities" and points to the current notice. Shipped in 1.2 (5), content version 5.
 
 ### FA-055 Seriously ill child
 **Asked:** separate emergency red flags from urgent advice. Add a fever of 39 °C or more at 3 to 6 months as an urgent assessment trigger. Keep the non-blanching rash and breathing red flags.
@@ -131,4 +130,4 @@ Lesson content is in English only. The other 15 languages show the English lesso
 - The hidden `sources` field on each lesson no longer names training organisations. It is metadata for the review and is not shown in the app.
 - Tests cover the new content counts (12 modules, 68 lessons, 72 questions, 16 cards, content version 4), the illustrations, the trainer timing, and a UI journey in English, Greek, German and Arabic. The journey opens the primary survey illustration, Children › CPR and the Choking card on iPhone and iPad.
 
-This version still needs the reviewer to confirm build 4 before it is submitted for App Review.
+This version still needs the reviewer to confirm build 5 before it is submitted for App Review.

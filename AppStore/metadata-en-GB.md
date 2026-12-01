@@ -59,6 +59,8 @@ Safety corrections after an independent clinical review: drowning resuscitation,
 
 ## What to Test (TestFlight)
 
+1.2 (5): content version 5. Category C medical stores (Kit module, lesson and quiz question 59) now cite MSN 1905 (M+F) and the MCA's 60 nautical mile interpretation, verified against the notice on GOV.UK. Everything else is as in 1.2 (4).
+
 1.2 (4): content version 4 after independent clinical review, with illustrations. Please check the primary survey, recovery position, drowning, AED, choking, children and infants (CPR, seriously ill child, safety afloat), sepsis and abdominal pain, poisoning, seasickness, Category C stores, the 11 illustrations (tap to view full screen and pinch to zoom), the CPR trainer note, the 72-question quiz and the 16 cards, on iPhone and iPad, with Wi-Fi and mobile data off.
 
 1.1: safety corrections after independent clinical review. Please check Primary survey, Drowning, AED, Bleeding, Shock, Anaphylaxis, Heatstroke, the 10 revised quiz questions and the 3 new Quick reference cards.
