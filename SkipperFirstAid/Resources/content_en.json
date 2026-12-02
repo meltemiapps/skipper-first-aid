@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "modules": [
     {
       "id": "assessment",
@@ -1447,7 +1447,7 @@
             },
             {
               "title": "How long",
-              "body": "Keep cooling for at least 15 minutes or until their confusion clears, whichever comes first, then reassess. Cool again if they are still hot or confused, and keep cooling during transfer."
+              "body": "If you cannot measure core temperature, cool actively for up to 15 minutes, or until the neurological symptoms resolve if that happens sooner. Then reassess and continue cooling as needed during transfer."
             },
             {
               "title": "Nothing by mouth",
@@ -1463,7 +1463,7 @@
             "body": "Rapid cooling on board saves lives; do not stop cooling to move them."
           },
           "sources": "RCUK Guidelines 2025: First Aid; NHS conditions pages; Independent clinical review, Nov 2026",
-          "reviewed": "2026-11"
+          "reviewed": "2026-12"
         },
         {
           "id": "environment.sun",
@@ -1737,7 +1737,7 @@
           "steps": [
             {
               "title": "When it applies",
-              "body": "In the UK, the MCA notice on ships' medical stores, MSN 1905 (M+F) Amendment 5, sets categories for vessels it applies to. Category C covers harbour vessels and craft staying very close to shore, for which the MCA sets 60 nautical miles from a safe haven as the outer limit. Distance alone does not qualify a vessel: within that limit, the owner or skipper still assesses whether it counts as very close to shore. Survival craft also carry Category C kits. It is not a universal requirement: non-commercial pleasure vessels not manned by professional crews are excluded, and small commercial vessels working under a code of practice may have their own medical requirements."
+              "body": "In the UK, the MCA notice on ships' medical stores, MSN 1905 (M+F) Amendment 5, sets categories for vessels it applies to. Category C covers harbour vessels, boats and craft staying very close to shore or with no cabin accommodation other than a wheelhouse. For very close to shore, the MCA sets 60 nautical miles from a safe haven as the outer limit. Distance alone does not qualify a vessel: within that limit, the owner or skipper still assesses whether it counts as very close to shore. Survival craft also carry Category C kits. It is not a universal requirement: non-commercial pleasure vessels not manned by professional crews are excluded, and small commercial vessels working under a code of practice may have their own medical requirements."
             },
             {
               "title": "Other categories",
@@ -2227,7 +2227,7 @@
             },
             {
               "title": "Casualty care",
-              "body": "Strip, soak continuously and fan, cold packs, nothing by mouth while confused; cool for at least 15 minutes and reassess."
+              "body": "Strip, soak continuously and fan, cold packs, nothing by mouth while confused; cool for up to 15 minutes, or until confusion clears if sooner, then reassess and keep cooling as needed during transfer."
             },
             {
               "title": "Decision",
@@ -2235,7 +2235,7 @@
             }
           ],
           "sources": "RCUK Guidelines 2025: First Aid",
-          "reviewed": "2026-11"
+          "reviewed": "2026-12"
         },
         {
           "id": "scenarios.hypo",
@@ -2735,7 +2735,7 @@
         "Mild headache"
       ],
       "answer": 2,
-      "explanation": "Confusion, a fit or collapse in a hot person means heatstroke, even if sweating. Cool first: at least 15 minutes or until confusion clears, then reassess."
+      "explanation": "Confusion, a fit or collapse in a hot person means heatstroke, even if sweating. Cool first: up to 15 minutes, or until confusion clears if sooner, then reassess."
     },
     {
       "id": "q29",
@@ -3081,12 +3081,12 @@
       "prompt": "How long should you keep cooling someone with heatstroke if you cannot measure their temperature?",
       "options": [
         "1 minute",
-        "At least 15 minutes or until confusion clears, then reassess",
+        "Up to 15 minutes, or until confusion clears if sooner, then reassess",
         "Until they shiver",
         "Do not cool them"
       ],
       "answer": 1,
-      "explanation": "Cool for at least 15 minutes or until neurological symptoms resolve, whichever comes first, reassess and cool again if needed. Not in the sea."
+      "explanation": "If you cannot measure core temperature, cool actively for up to 15 minutes, or until the neurological symptoms resolve if that happens sooner. Then reassess and continue cooling as needed during transfer. Not in the sea."
     },
     {
       "id": "q56",
@@ -3130,12 +3130,12 @@
     {
       "id": "q59",
       "module": "kit",
-      "prompt": "Under MSN 1905 (M+F) Amendment 5, Category C medical stores can apply to commercial vessels:",
+      "prompt": "How does the MCA interpret very close to shore for Category C medical stores?",
       "options": [
-        "On ocean passages",
-        "Very close to shore, with 60 nautical miles from a safe haven as the outer limit",
-        "Only on inland waters",
-        "Only to fishing boats"
+        "Within sight of land",
+        "With 60 nautical miles from a safe haven as the outer limit; the owner or skipper still assesses",
+        "Any voyage shorter than 24 hours",
+        "Inland waters only"
       ],
       "answer": 1,
       "explanation": "The MCA treats 60 nautical miles from a safe haven as the outer limit of very close to shore. Distance alone does not qualify a vessel; the owner or skipper still assesses it. Pleasure vessels not manned by professional crews are excluded; check your flag state and code for your vessel."
@@ -3478,7 +3478,7 @@
       "points": [
         "Hot and confused, odd behaviour, fit or collapse: heatstroke.",
         "Cool first: shade, strip, soak continuously and fan, cold packs. Not in the sea.",
-        "Cool at least 15 minutes or until confusion clears, reassess, repeat.",
+        "Cool up to 15 minutes, or until confusion clears if sooner. Reassess; keep cooling as needed during transfer.",
         "Unresponsive: check breathing; CPR if not normal. Nothing by mouth."
       ]
     },

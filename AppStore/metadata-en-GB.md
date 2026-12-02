@@ -59,6 +59,8 @@ Safety corrections after an independent clinical review: drowning resuscitation,
 
 ## What to Test (TestFlight)
 
+1.2 (12): content version 12 after the independent review of build 11. Please check Heat exhaustion and heatstroke (How long), the Mediterranean heatstroke scenario, the Heatstroke card, quiz questions 28, 55 and 59, and Category C medical stores (When it applies).
+
 1.2 (11): content version 11 after the independent review of build 10. Please check Category C medical stores (When it applies, Other medicines), quiz question 59, and Carbon monoxide (lesson Get help, the Headaches below deck scenario and the CO card).
 
 1.2 (10): content version 10 after the independent review of build 9. Please check Crush injuries, Heart attack and angina (Call now), Stroke (Care), Evacuate, divert or carry on?, the skipper chest-pain scenario, the Heart attack and stroke card, quiz question 24, Mayday, Pan-Pan and DSC (Radio first), Category C medical stores (GTN spray, other medicines, records and checks) and Carbon monoxide (lesson, scenario and card).

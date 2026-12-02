@@ -1,10 +1,33 @@
-# Review changes: version 1.2 (4) to (11)
+# Review changes: version 1.2 (4) to (12)
 
 This lists how version 1.2 (build 4, content version 4, and build 5, content version 5, which completes FA-054) responds to the independent clinical review of build 3 (29 November 2026). The review had 21 items: findings FA-041 to FA-060, FA-036 (illustrations) and a recommendation for the CPR rhythm trainer.
 
 Every content change below is in `SkipperFirstAid/Resources/content_en.json`. Lessons are referred to by id; `qr.*` are quick-reference cards and `q*` are quiz questions. Each correction was checked against the actual lesson, card and question text, not only against the change register.
 
 Lesson content is in English only. The other 15 languages show the English lessons with a notice, so the content corrections need no translation in this version.
+
+## Build 12 (content version 12): independent review of build 11
+
+The independent clinical review of build 11 resolved both build 10 findings and accepted:
+- the Category C medicines wording;
+- the carbon monoxide emergency-call wording;
+- A-1 to A-3 (the q59 wording, the "When it applies" sentence and the new carbon monoxide card point).
+
+It raised one new major consistency finding, the heatstroke cooling time, and suggested two precision edits: the Q59 stem and the Category C definition. Build 12 makes them. **Every item in this section is awaiting reviewer acceptance; none is closed.**
+
+| Item | Location | New text | Status |
+|---|---|---|---|
+| Heatstroke (major) | environment.heat, step "How long" | If you cannot measure core temperature, cool actively for up to 15 minutes, or until the neurological symptoms resolve if that happens sooner. Then reassess and continue cooling as needed during transfer. | Awaiting reviewer acceptance |
+| Heatstroke, same rule | q55 explanation | If you cannot measure core temperature, cool actively for up to 15 minutes, or until the neurological symptoms resolve if that happens sooner. Then reassess and continue cooling as needed during transfer. Not in the sea. | Awaiting reviewer acceptance |
+| Heatstroke, same rule | q55 option 2 (keyed answer) | Up to 15 minutes, or until confusion clears if sooner, then reassess | Awaiting reviewer acceptance |
+| Heatstroke, same rule | q28 explanation | Confusion, a fit or collapse in a hot person means heatstroke, even if sweating. Cool first: up to 15 minutes, or until confusion clears if sooner, then reassess. | Awaiting reviewer acceptance |
+| Heatstroke, same rule | scenarios.heatstroke, step "Casualty care" | Strip, soak continuously and fan, cold packs, nothing by mouth while confused; cool for up to 15 minutes, or until confusion clears if sooner, then reassess and keep cooling as needed during transfer. | Awaiting reviewer acceptance |
+| Heatstroke, same rule | qr.heat, point 3 | Cool up to 15 minutes, or until confusion clears if sooner. Reassess; keep cooling as needed during transfer. | Awaiting reviewer acceptance |
+| Q59 | q59 prompt | How does the MCA interpret very close to shore for Category C medical stores? | Awaiting reviewer acceptance |
+| Q59 | q59 options (answer index unchanged) | (a) Within sight of land / (b) With 60 nautical miles from a safe haven as the outer limit; the owner or skipper still assesses / (c) Any voyage shorter than 24 hours / (d) Inland waters only | Awaiting reviewer acceptance |
+| Category C definition | kit.category-c, step "When it applies" | In the UK, the MCA notice on ships' medical stores, MSN 1905 (M+F) Amendment 5, sets categories for vessels it applies to. Category C covers harbour vessels, boats and craft staying very close to shore or with no cabin accommodation other than a wheelhouse. For very close to shore, the MCA sets 60 nautical miles from a safe haven as the outer limit. Distance alone does not qualify a vessel: within that limit, the owner or skipper still assesses whether it counts as very close to shore. Survival craft also carry Category C kits. It is not a universal requirement: non-commercial pleasure vessels not manned by professional crews are excluded, and small commercial vessels working under a code of practice may have their own medical requirements. | Awaiting reviewer acceptance |
+
+`tools/check.py` now also fails on "at least 15 minutes" or "cool at least 15" anywhere, and requires "up to 15 minutes" in every heatstroke item and the wheelhouse alternative in the Category C lesson.
 
 ## Build 11 (content version 11): independent review of build 10
 
@@ -259,4 +282,4 @@ The full register (FA-001 to FA-067, with the before and after text of every cha
 - The hidden `sources` field on each lesson no longer names training organisations. It is metadata for the review and is not shown in the app.
 - Tests cover the new content counts (12 modules, 68 lessons, 72 questions, 16 cards, content version 4), the illustrations, the trainer timing, and a UI journey in English, Greek, German and Arabic. The journey opens the primary survey illustration, Children › CPR and the Choking card on iPhone and iPad.
 
-This version still needs the reviewer to accept build 11 before it is submitted for App Review.
+This version still needs the reviewer to accept build 12 before it is submitted for App Review.

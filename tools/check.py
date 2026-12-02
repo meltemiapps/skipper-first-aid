@@ -57,7 +57,9 @@ FORBIDDEN = ("mayday has gone", "make sure the mayday", "larger than a coin",
              "trapped for less than 15 minutes", "trapped for 15 minutes", "otherwise contact the coastguard",
              "cpr if they collapse",
              # build 11: 60 nm is an outer limit, not a qualifying distance
-             "interprets very close to shore as within 60", "interprets as within 60 nautical miles")
+             "interprets very close to shore as within 60", "interprets as within 60 nautical miles",
+             # build 12: heatstroke cooling ends at 15 minutes or earlier symptom resolution (RCUK 2025)
+             "at least 15 minutes", "cool at least 15")
 NO_TWO_FINGERS = {"children.choking", "qr.choking"}
 FORBIDDEN_IN = {"assessment.confined": ("take your time",),
                 # build 9 (B8-02): suspected heart attack and stroke never default to Pan-Pan
@@ -73,6 +75,7 @@ REQUIRED_IN = {"medical.breathing": ("hyperventilation", "paper bag"),
                "kit.category-c": ("gtn", "pocket mask", "over-the-head", "at least annually",
                                   "controlled-drugs register", "risk assessment", "amendment 5", "annex 7",
                                   "aspirin 300 mg is marked ra", "outer limit",
+                                  "no cabin accommodation other than a wheelhouse",
                                   "use gtn from ship's stores only on medical advice"),
                "bleeding.trauma": ("whatever the time trapped",),
                "medical.co": ("ventilation alone does not establish safety", "competent person",
@@ -80,6 +83,8 @@ REQUIRED_IN = {"medical.breathing": ("hyperventilation", "paper bag"),
                "scenarios.co": ("competent person", "send a mayday now"),
                "qr.co": ("competent person", "get emergency help immediately for sudden confusion"),
                "q59": ("outer limit",),
+               "environment.heat": ("up to 15 minutes",), "scenarios.heatstroke": ("up to 15 minutes",),
+               "qr.heat": ("up to 15 minutes",), "q55": ("up to 15 minutes",), "q28": ("up to 15 minutes",),
                "q24": ("anticoagulant use alone need not delay aspirin",)}
 NOTICE_RE = re.compile(r"(MSN 1905 \(M\+F\)(?! Amendment 5)|MGN 659 \(M\+F\)(?! Amendment 3))")
 EMERGENCY_NUMBER = re.compile(r"\b(112|999)\b")
