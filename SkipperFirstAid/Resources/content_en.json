@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "modules": [
     {
       "id": "assessment",
@@ -187,11 +187,11 @@
               "body": "Moving an unresponsive person up a companionway needs competent handling, suitable load-rated lifting equipment and enough crew. Do not delay airway management or resuscitation to move them: treat them where they are if you can. Protect the head and keep the airway clear."
             }
           ],
-          "sources": "RCUK Guidelines 2025: First Aid; Published marine first aid course outcomes; Independent clinical review, Nov 2026; MCA MGN 659 (M+F): Enclosed space entry; Code of Safe Working Practices for Merchant Seafarers",
+          "sources": "RCUK Guidelines 2025: First Aid; Published marine first aid course outcomes; Independent clinical review, Nov 2026; MCA MGN 659 (M+F) Amendment 3: Entry into Enclosed Spaces; Code of Safe Working Practices for Merchant Seafarers",
           "reviewed": "2026-12",
           "callout": {
             "title": "Commercial vessels",
-            "body": "Enclosed-space entry is regulated (MGN 659 (M+F) and the Code of Safe Working Practices): no entry without the vessel's procedure, atmosphere testing and a rescue plan, even in an emergency."
+            "body": "Enclosed-space entry is regulated (MGN 659 (M+F) Amendment 3 and the Code of Safe Working Practices): no entry without the vessel's procedure, atmosphere testing and a rescue plan, even in an emergency."
           }
         },
         {
@@ -642,7 +642,7 @@
             },
             {
               "title": "Crush injuries",
-              "body": "Release a trapped limb as quickly as possible. Expect shock and severe pain; watch for collapse after release."
+              "body": "Crush injury: do not put yourself at risk or move machinery you cannot control safely. If the casualty has been trapped for less than 15 minutes and safe release is straightforward, free them as quickly as possible. If they have been trapped for 15 minutes or more, or release is not immediately safe, leave them in position, send a Mayday and obtain rescue and medical advice before release. Control any accessible bleeding, treat for shock and monitor continuously. Expect sudden deterioration after release."
             },
             {
               "title": "Mayday",
@@ -650,7 +650,7 @@
             }
           ],
           "sources": "RCUK Guidelines 2025: First Aid; Published first aid advice",
-          "reviewed": "2026-11"
+          "reviewed": "2026-12"
         },
         {
           "id": "bleeding.shock",
@@ -682,7 +682,7 @@
               "body": "Record response, breathing and pulse every 5 minutes. Be ready to start CPR."
             }
           ],
-          "sources": "RCUK Guidelines 2025: First Aid; HM Coastguard and MCA distress procedures; DSC equipment manuals; Independent clinical review, Nov 2026",
+          "sources": "RCUK Guidelines 2025: First Aid; HM Coastguard / MCA current distress procedures; DSC equipment manuals; Independent clinical review, Nov 2026",
           "reviewed": "2026-12"
         },
         {
@@ -1117,8 +1117,8 @@
               "body": "Women, older people and people with diabetes may have only breathlessness, indigestion-like discomfort, sudden tiredness, nausea or pain in the jaw or back. Take it seriously."
             },
             {
-              "title": "Call early",
-              "body": "Call straight away; do not wait to see if it settles. Pan-Pan for urgent medical advice and evacuation; Mayday if they collapse, become very breathless or are getting worse."
+              "title": "Call now",
+              "body": "Suspected heart attack is time-critical. Send a Mayday if the symptoms represent grave and imminent danger or immediate assistance is needed; otherwise contact the Coastguard immediately for medical advice and an urgent evacuation plan. Do not wait for collapse."
             },
             {
               "title": "Position and rest",
@@ -1126,7 +1126,7 @@
             },
             {
               "title": "Aspirin",
-              "body": "Help them chew one 300 mg aspirin only if they are 16 or over, fully alert, able to swallow and not allergic. If they are on blood thinners or unsure, ask the doctor on the radio."
+              "body": "Help an adult with cardiac-sounding chest pain chew 300 mg aspirin as soon as possible while help is being arranged, provided they are alert, able to swallow and have no known aspirin allergy. Do not delay solely because they take an anticoagulant; tell the medical adviser what medicines they take."
             },
             {
               "title": "Their own medicines",
@@ -1138,7 +1138,7 @@
             }
           ],
           "sources": "RCUK Guidelines 2025: First Aid; NHS conditions pages; Independent clinical review, Nov 2026",
-          "reviewed": "2026-11"
+          "reviewed": "2026-12"
         },
         {
           "id": "medical.stroke",
@@ -1158,7 +1158,7 @@
             },
             {
               "title": "Care",
-              "body": "Stroke is time-critical: Pan-Pan for urgent evacuation, or Mayday if their response drops, breathing is affected or they are getting worse. Keep them comfortable and supported. Nothing to eat or drink, including aspirin."
+              "body": "Stroke is time-critical: call now. Send a Mayday if the symptoms represent grave and imminent danger or immediate assistance is needed; otherwise contact the Coastguard immediately for medical advice and an urgent evacuation plan. Do not wait for collapse. Keep them comfortable and supported. Nothing to eat or drink, including aspirin."
             },
             {
               "title": "If drowsy",
@@ -1187,10 +1187,14 @@
             {
               "title": "Other causes",
               "body": "Sudden breathlessness can also be anaphylaxis, a heart attack, carbon monoxide, a collapsed lung or panic. If unsure, treat it as serious."
+            },
+            {
+              "title": "Hyperventilation",
+              "body": "First check for serious causes of breathlessness. Reassure the casualty and encourage slow, regular breathing. Do not use a paper bag. Seek medical advice if this is a first episode, symptoms persist, or the cause is uncertain."
             }
           ],
           "sources": "RCUK Guidelines 2025: First Aid; NHS conditions pages; Independent clinical review, Nov 2026",
-          "reviewed": "2026-11"
+          "reviewed": "2026-12"
         },
         {
           "id": "medical.anaphylaxis",
@@ -1542,11 +1546,15 @@
               "body": "Mayday x3, this is (vessel name x3, call sign, MMSI). Mayday (vessel), position, nature of distress, help needed, persons on board, other information. Over."
             },
             {
+              "title": "Radio first",
+              "body": "Use marine VHF / DSC as the primary distress route afloat where available. In the UK, a Short Range Certificate is required to operate marine VHF without supervision, except that anyone may use it in an emergency. A mobile phone is a backup and does not replace marine distress alerting."
+            },
+            {
               "title": "No answer?",
               "body": "An alert does not guarantee rescue. Repeat the call, use other means: EPIRB or PLB, mobile phone (in the UK, 999 or 112 and ask for the Coastguard; elsewhere, the local maritime rescue number), flares and other vessels."
             }
           ],
-          "sources": "HM Coastguard and MCA distress procedures; DSC equipment manuals; Independent clinical review, Nov 2026",
+          "sources": "HM Coastguard / MCA current distress procedures; DSC equipment manuals; Independent clinical review, Nov 2026",
           "reviewed": "2026-12"
         },
         {
@@ -1574,8 +1582,8 @@
               "body": "Agree when you will call back and call sooner if they get worse."
             }
           ],
-          "sources": "HM Coastguard and MCA distress procedures; DSC equipment manuals; MCA MSN 1905 (M+F): Ships' medical stores",
-          "reviewed": "2026-11"
+          "sources": "HM Coastguard / MCA current distress procedures; DSC equipment manuals; MCA MSN 1905 (M+F) Amendment 5: Ships' Medical Stores",
+          "reviewed": "2026-12"
         },
         {
           "id": "help.decisions",
@@ -1584,7 +1592,7 @@
           "steps": [
             {
               "title": "Life-threatening now",
-              "body": "Not breathing, severe bleeding, anaphylaxis, severe chest pain, stroke, severe head injury, heatstroke, sepsis: Mayday and evacuation."
+              "body": "Not breathing, severe bleeding, anaphylaxis, severe head injury, heatstroke, sepsis: Mayday and evacuation. Suspected heart attack or stroke: call immediately. Send a Mayday if the symptoms represent grave and imminent danger or immediate assistance is needed; otherwise contact the Coastguard immediately for medical advice and an urgent evacuation plan. Do not wait for collapse."
             },
             {
               "title": "Could get worse",
@@ -1603,8 +1611,8 @@
               "body": "Reassess the casualty and the plan every 30 minutes and whenever anything changes."
             }
           ],
-          "sources": "Independent clinical review, Nov 2026; HM Coastguard and MCA distress procedures; DSC equipment manuals",
-          "reviewed": "2026-11"
+          "sources": "Independent clinical review, Nov 2026; HM Coastguard / MCA current distress procedures; DSC equipment manuals",
+          "reviewed": "2026-12"
         },
         {
           "id": "help.helicopter",
@@ -1631,7 +1639,7 @@
               "body": "Prepare the casualty, their medicines and your notes. Follow the coxswain's instructions for coming alongside."
             }
           ],
-          "sources": "MCA MGN 161: Helicopter hi-line technique; HM Coastguard and MCA distress procedures; DSC equipment manuals; Independent clinical review, Nov 2026",
+          "sources": "MCA MGN 161: Helicopter hi-line technique; HM Coastguard / MCA current distress procedures; DSC equipment manuals; Independent clinical review, Nov 2026",
           "reviewed": "2026-11"
         },
         {
@@ -1679,7 +1687,7 @@
               "body": "Keep a laminated card by the radio with the Mayday script and your boat's details."
             }
           ],
-          "sources": "Independent clinical review, Nov 2026; HM Coastguard and MCA distress procedures; DSC equipment manuals",
+          "sources": "Independent clinical review, Nov 2026; HM Coastguard / MCA current distress procedures; DSC equipment manuals",
           "reviewed": "2026-11"
         }
       ]
@@ -1719,8 +1727,8 @@
               "body": "Check contents, expiry dates and the AED. Restock anything used. Make sure everyone knows where the kit is."
             }
           ],
-          "sources": "Published marine first aid course outcomes; MCA MSN 1905 (M+F): Ships' medical stores; Independent clinical review, Nov 2026",
-          "reviewed": "2026-11"
+          "sources": "Published marine first aid course outcomes; MCA MSN 1905 (M+F) Amendment 5: Ships' Medical Stores; Independent clinical review, Nov 2026",
+          "reviewed": "2026-12"
         },
         {
           "id": "kit.category-c",
@@ -1729,7 +1737,7 @@
           "steps": [
             {
               "title": "When it applies",
-              "body": "In the UK, the MCA notice on ships' medical stores, MSN 1905 (M+F), sets categories for vessels it applies to. Category C covers harbour vessels and craft staying very close to shore, which the MCA interprets as within 60 nautical miles of a safe haven. For voyages under 60 miles, the owner or skipper assesses whether the vessel counts as very close to shore. Survival craft also carry Category C kits. It is not a universal requirement: non-commercial pleasure vessels not manned by professional crews are excluded, and small commercial vessels working under a code of practice may have their own medical requirements."
+              "body": "In the UK, the MCA notice on ships' medical stores, MSN 1905 (M+F) Amendment 5, sets categories for vessels it applies to. Category C covers harbour vessels and craft staying very close to shore, which the MCA interprets as within 60 nautical miles of a safe haven. For voyages under 60 miles, the owner or skipper assesses whether the vessel counts as very close to shore. Survival craft also carry Category C kits. It is not a universal requirement: non-commercial pleasure vessels not manned by professional crews are excluded, and small commercial vessels working under a code of practice may have their own medical requirements."
             },
             {
               "title": "Other categories",
@@ -1740,20 +1748,32 @@
               "body": "The checklist in the current MSN annex sets the mandatory treatments and minimum items, including pain relief and resuscitation equipment such as a pocket mask. Keep a copy of the checklist with the kit."
             },
             {
+              "title": "GTN spray",
+              "body": "The current Category C kit includes a GTN (glyceryl trinitrate) spray for cardiac chest pain. Use it only if the casualty already uses GTN for angina, or when the radio doctor advises. Sit them down first. Common side effects are headache, flushing, dizziness and fainting from low blood pressure. Do not give it if they feel faint, or if they have recently taken a medicine for erectile dysfunction such as sildenafil or tadalafil; tell the doctor."
+            },
+            {
+              "title": "Pocket mask",
+              "body": "The pocket mask has a one-way valve for rescue breaths. It can be used from beside the casualty or from above their head (over-the-head CPR), which can help in a cockpit or narrow cabin. Practise it on a manikin on a practical course: an app cannot teach the skill."
+            },
+            {
               "title": "Training",
               "body": "The person responsible for first aid on board must hold a recognised first aid qualification that covers the use of Category C stores, such as a marine first aid course or STCW Elementary First Aid."
             },
             {
               "title": "Records and checks",
-              "body": "Keep the checklist with the kit, record use and restocking, and replace items by expiry date. Survival-craft kits are usually replaced as a sealed unit."
+              "body": "Store the kit dry, secure and protected from heat. Keep the checklist with the kit and have a competent person review it at least once a year. Record medicines given and restocking, and replace items by expiry date. Where controlled drugs are carried, keep the controlled drugs register. Survival-craft kits are usually replaced as a sealed unit."
+            },
+            {
+              "title": "Additional items",
+              "body": "Items marked RA in the notice, such as a trauma tourniquet and some stronger painkillers, are carried only where a risk assessment justifies them. Keep a copy of that risk assessment on board."
             },
             {
               "title": "Check your rules",
               "body": "Requirements depend on the flag state, code of practice and area of operation, and a risk assessment may require more. Always check the current regulations for your vessel."
             }
           ],
-          "sources": "MCA MSN 1905 (M+F): Ships' medical stores; Published marine first aid course outcomes; Independent clinical review, Nov 2026",
-          "reviewed": "2026-11"
+          "sources": "MCA MSN 1905 (M+F) Amendment 5: Ships' Medical Stores; Published marine first aid course outcomes; Independent clinical review, Nov 2026",
+          "reviewed": "2026-12"
         },
         {
           "id": "kit.passage-planning",
@@ -2034,7 +2054,7 @@
             },
             {
               "title": "Communications",
-              "body": "Pan-Pan with position for urgent medical advice; upgrade to Mayday if he collapses or worsens."
+              "body": "Call now with position. Mayday if immediate assistance is needed; otherwise the Coastguard immediately for medical advice and an urgent evacuation plan. Do not wait for collapse."
             },
             {
               "title": "Casualty care",
@@ -2046,7 +2066,7 @@
             }
           ],
           "sources": "RCUK Guidelines 2025: First Aid; Independent clinical review, Nov 2026",
-          "reviewed": "2026-11"
+          "reviewed": "2026-12"
         },
         {
           "id": "scenarios.anaphylaxis",
@@ -2659,7 +2679,7 @@
         "Never at sea"
       ],
       "answer": 1,
-      "explanation": "Aspirin to chew only if 16 or over, fully alert, able to swallow and not allergic. If on blood thinners or unsure, ask the doctor on the radio."
+      "explanation": "Aspirin to chew only if 16 or over, fully alert, able to swallow and not allergic. Tell the medical adviser about anticoagulants, but do not delay aspirin solely for that reason."
     },
     {
       "id": "q25",
@@ -3407,9 +3427,9 @@
       "symbol": "heart",
       "points": [
         "Chest pain, or atypical: breathless, indigestion-like, jaw or back pain.",
-        "Half-sitting. Aspirin 300 mg to chew only if 16+, alert, can swallow, not allergic.",
+        "Half-sitting. Adult: chew 300 mg aspirin as soon as possible if alert, can swallow, no known aspirin allergy. On anticoagulants: tell the doctor, do not delay.",
         "Stroke FAST. Note time last known well. No aspirin, nothing by mouth.",
-        "Pan-Pan for urgent help; Mayday if collapse or worsening. AED ready."
+        "Call now, do not wait for collapse: Mayday if immediate help is needed, otherwise the Coastguard at once. AED ready."
       ]
     },
     {

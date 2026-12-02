@@ -50,9 +50,21 @@ def walk_strings(obj, where):
 FORBIDDEN = ("mayday has gone", "make sure the mayday", "larger than a coin",
              # build 7: ventilation is not proof of safety; pain is not the irrigation endpoint; drowsy is not unresponsive
              "until the space is ventilated", "until the boat is ventilated", "while pain", "if still painful",
-             "recovery position if drowsy", "drowsy: recovery")
+             "recovery position if drowsy", "drowsy: recovery",
+             # build 9: unconditional crush release; aspirin delayed for blood thinners
+             "release a trapped limb as quickly as possible", "on blood thinners or unsure")
 NO_TWO_FINGERS = {"children.choking", "qr.choking"}
-FORBIDDEN_IN = {"assessment.confined": ("take your time",)}
+FORBIDDEN_IN = {"assessment.confined": ("take your time",),
+                # build 9 (B8-02): suspected heart attack and stroke never default to Pan-Pan
+                "medical.heart": ("pan-pan",), "medical.stroke": ("pan-pan",),
+                "scenarios.skipper-heart": ("pan-pan",), "qr.heart-stroke": ("pan-pan",)}
+# build 9 (B8-03, B8-04): expanded syllabus content that must stay present, and current notice amendments
+REQUIRED_IN = {"medical.breathing": ("hyperventilation", "paper bag"),
+               "help.calls": ("short range certificate", "mobile phone is a backup"),
+               "kit.category-c": ("gtn", "pocket mask", "over-the-head", "at least once a year",
+                                  "controlled drugs", "risk assessment", "amendment 5"),
+               "bleeding.trauma": ("15 minutes", "leave them in position")}
+NOTICE_RE = re.compile(r"(MSN 1905 \(M\+F\)(?! Amendment 5)|MGN 659 \(M\+F\)(?! Amendment 3))")
 EMERGENCY_NUMBER = re.compile(r"\b(112|999)\b")
 
 
@@ -132,6 +144,11 @@ for path in sorted(glob.glob(os.path.join(APP, "Resources", "content_*.json"))):
         for phrase in FORBIDDEN_IN.get(iid, ()):
             if phrase in text:
                 errors.append(f"{name}:{iid} forbidden phrase '{phrase}'")
+        for phrase in REQUIRED_IN.get(iid, ()):
+            if phrase not in text:
+                errors.append(f"{name}:{iid} missing required phrase '{phrase}'")
+        if "sources" in item and NOTICE_RE.search(item["sources"]):
+            errors.append(f"{name}:{iid} source cites an MCA notice without its current amendment")
         for st in strings_of({k: v for k, v in item.items() if k not in ("sources", "reviewed")}):
             check_emergency_numbers(st, f"{name}:{iid}")
     print(f"{name}: {len(data['modules'])} modules, {len(ids)} lessons, {len(qids)} questions, {len(data['quickReference'])} quick-ref cards")

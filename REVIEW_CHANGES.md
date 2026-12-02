@@ -1,10 +1,38 @@
-# Review changes: version 1.2 (4) to (8)
+# Review changes: version 1.2 (4) to (9)
 
 This lists how version 1.2 (build 4, content version 4, and build 5, content version 5, which completes FA-054) responds to the independent clinical review of build 3 (29 November 2026). The review had 21 items: findings FA-041 to FA-060, FA-036 (illustrations) and a recommendation for the CPR rhythm trainer.
 
 Every content change below is in `SkipperFirstAid/Resources/content_en.json`. Lessons are referred to by id; `qr.*` are quick-reference cards and `q*` are quiz questions. Each correction was checked against the actual lesson, card and question text, not only against the change register.
 
 Lesson content is in English only. The other 15 languages show the English lessons with a notice, so the content corrections need no translation in this version.
+
+## Build 9 (content version 9): independent review of build 8
+
+The independent clinical review of build 8 gave a conditional pass. It accepted 65 of the 75 register items (FA-001 to FA-067 and A1 to A8), 15 of the 16 quick-reference cards, 72 of the 73 quiz questions and all 13 illustrations. Three major findings (B8-01 to B8-03) and one minor finding (B8-04) remain before final sign-off. Build 9 applies the corrections below. **Every item in this section is awaiting reviewer acceptance; none is closed.**
+
+FA-014 (heart attack and stroke) is reopened and linked to B8-02. FA-029 (syllabus coverage) is reopened and linked to B8-03.
+
+| Finding | Severity | Location | New text | Status |
+|---|---|---|---|---|
+| B8-01 Crush injury | Major | bleeding.trauma, step "Crush injuries" | Crush injury: do not put yourself at risk or move machinery you cannot control safely. If the casualty has been trapped for less than 15 minutes and safe release is straightforward, free them as quickly as possible. If they have been trapped for 15 minutes or more, or release is not immediately safe, leave them in position, send a Mayday and obtain rescue and medical advice before release. Control any accessible bleeding, treat for shock and monitor continuously. Expect sudden deterioration after release. | Awaiting reviewer acceptance |
+| B8-02 Cardiac escalation and aspirin (reopens FA-014) | Major | medical.heart, step "Call now" | Suspected heart attack is time-critical. Send a Mayday if the symptoms represent grave and imminent danger or immediate assistance is needed; otherwise contact the Coastguard immediately for medical advice and an urgent evacuation plan. Do not wait for collapse. | Awaiting reviewer acceptance |
+| B8-02 | Major | medical.heart, step "Aspirin" | Help an adult with cardiac-sounding chest pain chew 300 mg aspirin as soon as possible while help is being arranged, provided they are alert, able to swallow and have no known aspirin allergy. Do not delay solely because they take an anticoagulant; tell the medical adviser what medicines they take. | Awaiting reviewer acceptance |
+| B8-02 | Major | medical.stroke, step "Care" | Stroke is time-critical: call now. Send a Mayday if the symptoms represent grave and imminent danger or immediate assistance is needed; otherwise contact the Coastguard immediately for medical advice and an urgent evacuation plan. Do not wait for collapse. Keep them comfortable and supported. Nothing to eat or drink, including aspirin. | Awaiting reviewer acceptance |
+| B8-02 | Major | help.decisions, step "Life-threatening now" | Not breathing, severe bleeding, anaphylaxis, severe head injury, heatstroke, sepsis: Mayday and evacuation. Suspected heart attack or stroke: call immediately. Send a Mayday if the symptoms represent grave and imminent danger or immediate assistance is needed; otherwise contact the Coastguard immediately for medical advice and an urgent evacuation plan. Do not wait for collapse. | Awaiting reviewer acceptance |
+| B8-02 | Major | scenarios.skipper-heart, step "Communications" | Call now with position. Mayday if immediate assistance is needed; otherwise the Coastguard immediately for medical advice and an urgent evacuation plan. Do not wait for collapse. | Awaiting reviewer acceptance |
+| B8-02 | Major | qr.heart-stroke, point 2 | Half-sitting. Adult: chew 300 mg aspirin as soon as possible if alert, can swallow, no known aspirin allergy. On anticoagulants: tell the doctor, do not delay. | Awaiting reviewer acceptance |
+| B8-02 | Major | qr.heart-stroke, point 4 | Call now, do not wait for collapse: Mayday if immediate help is needed, otherwise the Coastguard at once. AED ready. | Awaiting reviewer acceptance |
+| B8-02 | Major | q24 explanation (answer key unchanged) | Aspirin to chew only if 16 or over, fully alert, able to swallow and not allergic. Tell the medical adviser about anticoagulants, but do not delay aspirin solely for that reason. | Awaiting reviewer acceptance |
+| B8-03 Syllabus coverage (reopens FA-029) | Major | medical.breathing, new step "Hyperventilation" | First check for serious causes of breathlessness. Reassure the casualty and encourage slow, regular breathing. Do not use a paper bag. Seek medical advice if this is a first episode, symptoms persist, or the cause is uncertain. | Awaiting reviewer acceptance |
+| B8-03 | Major | help.calls, new step "Radio first" | Use marine VHF / DSC as the primary distress route afloat where available. In the UK, a Short Range Certificate is required to operate marine VHF without supervision, except that anyone may use it in an emergency. A mobile phone is a backup and does not replace marine distress alerting. | Awaiting reviewer acceptance |
+| B8-03 | Major | kit.category-c, step "When it applies" | Now cites "MSN 1905 (M+F) Amendment 5". | Awaiting reviewer acceptance |
+| B8-03 | Major | kit.category-c, new step "GTN spray" | The current Category C kit includes a GTN (glyceryl trinitrate) spray for cardiac chest pain. Use it only if the casualty already uses GTN for angina, or when the radio doctor advises. Sit them down first. Common side effects are headache, flushing, dizziness and fainting from low blood pressure. Do not give it if they feel faint, or if they have recently taken a medicine for erectile dysfunction such as sildenafil or tadalafil; tell the doctor. | Awaiting reviewer acceptance |
+| B8-03 | Major | kit.category-c, new step "Pocket mask" | The pocket mask has a one-way valve for rescue breaths. It can be used from beside the casualty or from above their head (over-the-head CPR), which can help in a cockpit or narrow cabin. Practise it on a manikin on a practical course: an app cannot teach the skill. | Awaiting reviewer acceptance |
+| B8-03 | Major | kit.category-c, step "Records and checks" | Store the kit dry, secure and protected from heat. Keep the checklist with the kit and have a competent person review it at least once a year. Record medicines given and restocking, and replace items by expiry date. Where controlled drugs are carried, keep the controlled drugs register. Survival-craft kits are usually replaced as a sealed unit. | Awaiting reviewer acceptance |
+| B8-03 | Major | kit.category-c, new step "Additional items" | Items marked RA in the notice, such as a trauma tourniquet and some stronger painkillers, are carried only where a risk assessment justifies them. Keep a copy of that risk assessment on board. | Awaiting reviewer acceptance |
+| B8-04 Current notice amendments | Minor | Every source line, and the assessment.confined "Commercial vessels" callout | MGN 659 (M+F) Amendment 3; MSN 1905 (M+F) Amendment 5; "HM Coastguard / MCA current distress procedures". | Awaiting reviewer acceptance |
+
+`tools/check.py` now also fails on unconditional crush release, on delaying aspirin "on blood thinners or unsure", on "Pan-Pan" in medical.heart, medical.stroke, scenarios.skipper-heart or qr.heart-stroke, on any missing build 9 syllabus phrase, and on any source that cites MSN 1905 or MGN 659 without its current amendment.
 
 ## Build 8 (content version 8): technical review of build 7
 
@@ -39,7 +67,7 @@ The independent clinical review of build 6 gave a conditional pass with targeted
 
 The review of build 5 found that some earlier findings were still open in places the report had not listed. In build 6 every finding is fixed by pattern across all content (lessons, steps, callouts, key facts, quiz prompts, options and explanations, cards, scenarios and illustrations), not only at the listed locations. FA-001 to FA-060 were re-verified the same way. `tools/check.py` and a unit test now fail on wording that makes CPR wait for a call, on "larger than a coin", and on "two fingers" in the choking lesson or card.
 
-| Item | Severity | Status | Where |
+| Item | Severity | What build 6 did | Where |
 |---|---|---|---|
 | FA-041 CPR never waits for a call | Critical | Applied by pattern | q4, q32, q36, cpr.adult, cpr.choking-adult, medical.poisoning, qr.choking |
 | FA-046 Breathing check before the recovery position | Critical | Same pattern fixed in four more places | medical.diabetes, qr.hypo, medical.stroke, scenarios.co |
@@ -55,7 +83,7 @@ The full register (FA-001 to FA-067, with the before and after text of every cha
 
 ## Build 4 and 5 summary
 
-| Item | Severity | Status |
+| Item | Severity | What builds 4 and 5 did |
 |---|---|---|
 | FA-036 Illustrations | Recommendation | Applied |
 | FA-041 Lone responder and the call for help | Critical | Applied |
@@ -177,4 +205,4 @@ The full register (FA-001 to FA-067, with the before and after text of every cha
 - The hidden `sources` field on each lesson no longer names training organisations. It is metadata for the review and is not shown in the app.
 - Tests cover the new content counts (12 modules, 68 lessons, 72 questions, 16 cards, content version 4), the illustrations, the trainer timing, and a UI journey in English, Greek, German and Arabic. The journey opens the primary survey illustration, Children › CPR and the Choking card on iPhone and iPad.
 
-This version still needs the reviewer to accept build 8 before it is submitted for App Review.
+This version still needs the reviewer to accept build 9 before it is submitted for App Review.
