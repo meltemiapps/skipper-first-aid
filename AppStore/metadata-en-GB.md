@@ -59,6 +59,8 @@ Safety corrections after an independent clinical review: drowning resuscitation,
 
 ## What to Test (TestFlight)
 
+1.2 (10): content version 10 after the independent review of build 9. Please check Crush injuries, Heart attack and angina (Call now), Stroke (Care), Evacuate, divert or carry on?, the skipper chest-pain scenario, the Heart attack and stroke card, quiz question 24, Mayday, Pan-Pan and DSC (Radio first), Category C medical stores (GTN spray, other medicines, records and checks) and Carbon monoxide (lesson, scenario and card).
+
 1.2 (9): content version 9 after the independent review of build 8. Please check Crush injuries (Amputation, crush and propeller injuries), Heart attack (call now, aspirin) and Stroke, Evacuate, divert or carry on?, the skipper chest-pain scenario, the Heart attack and stroke card, Asthma and breathing difficulty (new hyperventilation step), Mayday, Pan-Pan and DSC (new Radio first step) and Category C medical stores (GTN, pocket mask, records, additional items).
 
 1.2 (8): content version 8 after the independent technical review of build 7. Please check Carbon monoxide (re-entry only when a competent person has confirmed the atmosphere is safe), the CO card and scenario, Chemical burns (protect yourself), the emergency numbers wording on the home screen, Quick reference banner, Adult CPR and Calling for help (UK and elsewhere), and the illustrations: adult CPR (kneeling), the new child CPR image and the new wound-packing image.

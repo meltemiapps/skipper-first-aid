@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "modules": [
     {
       "id": "assessment",
@@ -642,7 +642,7 @@
             },
             {
               "title": "Crush injuries",
-              "body": "Crush injury: do not put yourself at risk or move machinery you cannot control safely. If the casualty has been trapped for less than 15 minutes and safe release is straightforward, free them as quickly as possible. If they have been trapped for 15 minutes or more, or release is not immediately safe, leave them in position, send a Mayday and obtain rescue and medical advice before release. Control any accessible bleeding, treat for shock and monitor continuously. Expect sudden deterioration after release."
+              "body": "Make the scene safe and stop or isolate machinery if safe. Send a Mayday for serious entrapment needing immediate assistance. Release the crushing force as soon as it is safe to do so, whatever the time trapped. If release would endanger anyone, wait for specialist rescue and follow Coastguard instructions. Control accessible severe bleeding, monitor response and breathing, and arrange urgent evacuation for suspected serious crush injury. Be ready for deterioration after release."
             },
             {
               "title": "Mayday",
@@ -1118,7 +1118,7 @@
             },
             {
               "title": "Call now",
-              "body": "Suspected heart attack is time-critical. Send a Mayday if the symptoms represent grave and imminent danger or immediate assistance is needed; otherwise contact the Coastguard immediately for medical advice and an urgent evacuation plan. Do not wait for collapse."
+              "body": "Suspected heart attack needs emergency help now. At sea, send a Mayday when immediate assistance is needed; ongoing crushing chest pain offshore needs immediate assistance. Give your position, symptoms and time of onset, and follow the Coastguard's instructions."
             },
             {
               "title": "Position and rest",
@@ -1158,7 +1158,7 @@
             },
             {
               "title": "Care",
-              "body": "Stroke is time-critical: call now. Send a Mayday if the symptoms represent grave and imminent danger or immediate assistance is needed; otherwise contact the Coastguard immediately for medical advice and an urgent evacuation plan. Do not wait for collapse. Keep them comfortable and supported. Nothing to eat or drink, including aspirin."
+              "body": "Suspected stroke is an emergency, even if symptoms improve. Contact the Coastguard immediately. At sea, send a Mayday for suspected acute stroke needing immediate assistance; ongoing FAST signs offshore need immediate assistance. Give your position and the time last known well. Support the casualty, monitor breathing and give nothing by mouth, including aspirin."
             },
             {
               "title": "If drowsy",
@@ -1319,7 +1319,7 @@
             },
             {
               "title": "Act",
-              "body": "Get everyone into fresh air on deck, switch off the source if it is safe and open hatches from a safe position. Never enter a compartment suspected of containing a toxic or oxygen-deficient atmosphere to rescue a casualty. Ventilation alone does not establish that the compartment is safe. Attempt rescue from outside where possible without exposing yourself to danger. Entry requires appropriately trained and equipped rescuers. Do not re-enter until the source has been isolated safely and the atmosphere has been confirmed safe by a competent person using appropriate equipment. Ventilation alone does not establish safety."
+              "body": "Get everyone into fresh air on deck, switch off the source if it is safe and open hatches from a safe position. Never enter a compartment suspected of containing a toxic or oxygen-deficient atmosphere to rescue a casualty. Attempt rescue from outside where possible without exposing yourself to danger. Entry requires appropriately trained and equipped rescuers. Do not re-enter until the source has been isolated safely and the atmosphere has been confirmed safe by a competent person using appropriate equipment. Ventilation alone does not establish safety."
             },
             {
               "title": "Get help",
@@ -1547,7 +1547,7 @@
             },
             {
               "title": "Radio first",
-              "body": "Use marine VHF / DSC as the primary distress route afloat where available. In the UK, a Short Range Certificate is required to operate marine VHF without supervision, except that anyone may use it in an emergency. A mobile phone is a backup and does not replace marine distress alerting."
+              "body": "Use marine VHF/DSC for distress where available and in range. For routine UK marine VHF use, hold an appropriate operator certificate, such as the Short Range Certificate, or operate under the direct supervision of a qualified operator. Anyone may use the radio to summon help when life is at risk. A mobile phone is a backup."
             },
             {
               "title": "No answer?",
@@ -1592,7 +1592,7 @@
           "steps": [
             {
               "title": "Life-threatening now",
-              "body": "Not breathing, severe bleeding, anaphylaxis, severe head injury, heatstroke, sepsis: Mayday and evacuation. Suspected heart attack or stroke: call immediately. Send a Mayday if the symptoms represent grave and imminent danger or immediate assistance is needed; otherwise contact the Coastguard immediately for medical advice and an urgent evacuation plan. Do not wait for collapse."
+              "body": "Not breathing, severe bleeding, anaphylaxis, severe head injury, heatstroke, sepsis: Mayday and evacuation. Suspected heart attack or acute stroke needs emergency help now. At sea, send a Mayday when immediate assistance is needed. Give your position, symptoms and time of onset or last known well, and follow the Coastguard's instructions. Ongoing crushing chest pain or ongoing FAST signs offshore need immediate assistance."
             },
             {
               "title": "Could get worse",
@@ -1749,7 +1749,11 @@
             },
             {
               "title": "GTN spray",
-              "body": "The current Category C kit includes a GTN (glyceryl trinitrate) spray for cardiac chest pain. Use it only if the casualty already uses GTN for angina, or when the radio doctor advises. Sit them down first. Common side effects are headache, flushing, dizziness and fainting from low blood pressure. Do not give it if they feel faint, or if they have recently taken a medicine for erectile dysfunction such as sildenafil or tadalafil; tell the doctor."
+              "body": "Category C stores include GTN spray. Help a person with known angina use their own prescribed GTN as directed, seated if possible. Use GTN from ship's stores only on medical advice. Suspected heart attack needs immediate emergency contact. GTN can cause headache, flushing, dizziness and low blood pressure, sometimes with fainting. If the casualty feels faint or has taken sildenafil, tadalafil or a similar medicine, withhold GTN pending medical advice and report the drug and when it was taken."
+            },
+            {
+              "title": "Other medicines",
+              "body": "Other basic-pack medicines listed in Annex 1, column C include pain relief (paracetamol, and ibuprofen or naproxen), loperamide for diarrhoea and a seasickness tablet; aspirin is covered in Heart attack and angina. Annex 7 of the notice gives each medicine's dose, use and common side effects. Check allergies and the casualty's own medicines first, follow Annex 7 and the label, and get radio medical advice if unsure. Paracetamol is dangerous in overdose. Ibuprofen and naproxen can upset the stomach and may worsen asthma."
             },
             {
               "title": "Pocket mask",
@@ -1761,7 +1765,7 @@
             },
             {
               "title": "Records and checks",
-              "body": "Store the kit dry, secure and protected from heat. Keep the checklist with the kit and have a competent person review it at least once a year. Record medicines given and restocking, and replace items by expiry date. Where controlled drugs are carried, keep the controlled drugs register. Survival-craft kits are usually replaced as a sealed unit."
+              "body": "Store medicines securely, dry and at the temperatures specified on their labels. Keep the checklist on board and have a competent person review the stores at least annually. Record the medicine, dose and time in the vessel's medical record or logbook as applicable. Maintain the controlled-drugs register where required. Record restocking and replace expired items. Replace sealed liferaft kits as a unit at expiry if unused."
             },
             {
               "title": "Additional items",
@@ -2054,11 +2058,11 @@
             },
             {
               "title": "Communications",
-              "body": "Call now with position. Mayday if immediate assistance is needed; otherwise the Coastguard immediately for medical advice and an urgent evacuation plan. Do not wait for collapse."
+              "body": "Send a Mayday now. Give your position, the skipper's ongoing crushing chest pain and sweating, and request immediate assistance. Follow Coastguard instructions."
             },
             {
               "title": "Casualty care",
-              "body": "Half-sitting, aspirin if criteria met, their own spray, AED ready, CPR if they collapse."
+              "body": "Half-sitting, aspirin if criteria met, their own spray, AED ready. Start CPR if unresponsive and not breathing normally."
             },
             {
               "title": "Decision",
@@ -2149,7 +2153,7 @@
             },
             {
               "title": "The crew",
-              "body": "Everyone on deck in fresh air. Never enter a compartment suspected of containing a toxic or oxygen-deficient atmosphere to rescue a casualty. Ventilation alone does not establish that the compartment is safe. Attempt rescue from outside where possible without exposing yourself to danger. Entry requires appropriately trained and equipped rescuers."
+              "body": "Everyone on deck in fresh air. Never enter a compartment suspected of containing a toxic or oxygen-deficient atmosphere to rescue a casualty. Ventilation alone does not establish that the compartment is safe. Attempt rescue from outside where possible without exposing yourself to danger. Entry requires appropriately trained and equipped rescuers. Stay out until the source has been isolated safely and a competent person has confirmed the atmosphere is safe."
             },
             {
               "title": "Communications",
@@ -2674,12 +2678,12 @@
       "prompt": "An adult has crushing chest pain. When can you help them take 300 mg aspirin?",
       "options": [
         "Always, straight away",
-        "Only if 16 or over, fully alert, able to swallow and not allergic",
+        "If they are alert, can swallow safely and have no known aspirin allergy",
         "Only if they have had a stroke",
         "Never at sea"
       ],
       "answer": 1,
-      "explanation": "Aspirin to chew only if 16 or over, fully alert, able to swallow and not allergic. Tell the medical adviser about anticoagulants, but do not delay aspirin solely for that reason."
+      "explanation": "For an adult with suspected heart attack, help them chew 300 mg aspirin while emergency help is being arranged if these conditions are met. Tell the medical adviser about anticoagulants. Anticoagulant use alone need not delay aspirin."
     },
     {
       "id": "q25",
@@ -3427,9 +3431,9 @@
       "symbol": "heart",
       "points": [
         "Chest pain, or atypical: breathless, indigestion-like, jaw or back pain.",
-        "Half-sitting. Adult: chew 300 mg aspirin as soon as possible if alert, can swallow, no known aspirin allergy. On anticoagulants: tell the doctor, do not delay.",
-        "Stroke FAST. Note time last known well. No aspirin, nothing by mouth.",
-        "Call now, do not wait for collapse: Mayday if immediate help is needed, otherwise the Coastguard at once. AED ready."
+        "Suspected heart attack in an adult: help them chew 300 mg aspirin while help is being arranged if alert, able to swallow and with no known aspirin allergy. Tell the medical adviser about anticoagulants. Stroke: no aspirin and nothing by mouth.",
+        "Stroke FAST. Note time last known well.",
+        "Suspected heart attack or stroke: contact the Coastguard now. At sea, use Mayday if immediate assistance is needed. Give your position and symptoms. Have the AED ready if available."
       ]
     },
     {
@@ -3462,6 +3466,7 @@
         "Headache, dizziness, nausea in several crew: think CO.",
         "Everyone on deck in fresh air; stop the source if safe; open hatches from a safe position.",
         "Never enter to rescue: ventilation alone does not make it safe. Rescue from outside; entry only by trained, equipped rescuers.",
+        "Stay out until the source has been isolated safely and a competent person has confirmed the atmosphere is safe.",
         "Collapsed, confused, pregnant or child: urgent medical care."
       ]
     },

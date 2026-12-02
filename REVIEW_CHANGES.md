@@ -1,4 +1,4 @@
-# Review changes: version 1.2 (4) to (9)
+# Review changes: version 1.2 (4) to (10)
 
 This lists how version 1.2 (build 4, content version 4, and build 5, content version 5, which completes FA-054) responds to the independent clinical review of build 3 (29 November 2026). The review had 21 items: findings FA-041 to FA-060, FA-036 (illustrations) and a recommendation for the CPR rhythm trainer.
 
@@ -6,9 +6,39 @@ Every content change below is in `SkipperFirstAid/Resources/content_en.json`. Le
 
 Lesson content is in English only. The other 15 languages show the English lessons with a notice, so the content corrections need no translation in this version.
 
+## Build 10 (content version 10): independent review of build 9
+
+The independent clinical review of build 9 accepted B8-04 (current notice amendments), A-2 (pocket mask), A-4 (risk-assessed additional items) and the aspirin principle. It asked for revisions to the items below, which build 10 applies. **Every item in this section is awaiting reviewer acceptance; none is closed.**
+
+The reviewer withdrew the 15-minute crush rule from build 9: the crushing force is now released as soon as it is safe to do so, whatever the time trapped.
+
+| Item | Location | New text | Status |
+|---|---|---|---|
+| B8-01 Crush injury | bleeding.trauma, step "Crush injuries" | Make the scene safe and stop or isolate machinery if safe. Send a Mayday for serious entrapment needing immediate assistance. Release the crushing force as soon as it is safe to do so, whatever the time trapped. If release would endanger anyone, wait for specialist rescue and follow Coastguard instructions. Control accessible severe bleeding, monitor response and breathing, and arrange urgent evacuation for suspected serious crush injury. Be ready for deterioration after release. | Awaiting reviewer acceptance |
+| A-1 GTN spray | kit.category-c, step "GTN spray" | Category C stores include GTN spray. Help a person with known angina use their own prescribed GTN as directed, seated if possible. Use GTN from ship's stores only on medical advice. Suspected heart attack needs immediate emergency contact. GTN can cause headache, flushing, dizziness and low blood pressure, sometimes with fainting. If the casualty feels faint or has taken sildenafil, tadalafil or a similar medicine, withhold GTN pending medical advice and report the drug and when it was taken. | Awaiting reviewer acceptance |
+| A-3 Records and checks | kit.category-c, step "Records and checks" | Store medicines securely, dry and at the temperatures specified on their labels. Keep the checklist on board and have a competent person review the stores at least annually. Record the medicine, dose and time in the vessel's medical record or logbook as applicable. Maintain the controlled-drugs register where required. Record restocking and replace expired items. Replace sealed liferaft kits as a unit at expiry if unused. | Awaiting reviewer acceptance |
+| A-5 Stroke | medical.stroke, step "Care" | Suspected stroke is an emergency, even if symptoms improve. Contact the Coastguard immediately. At sea, send a Mayday for suspected acute stroke needing immediate assistance; ongoing FAST signs offshore need immediate assistance. Give your position and the time last known well. Support the casualty, monitor breathing and give nothing by mouth, including aspirin. | Awaiting reviewer acceptance |
+| A-6 Decisions | help.decisions, step "Life-threatening now" | Not breathing, severe bleeding, anaphylaxis, severe head injury, heatstroke, sepsis: Mayday and evacuation. Suspected heart attack or acute stroke needs emergency help now. At sea, send a Mayday when immediate assistance is needed. Give your position, symptoms and time of onset or last known well, and follow the Coastguard's instructions. Ongoing crushing chest pain or ongoing FAST signs offshore need immediate assistance. | Awaiting reviewer acceptance |
+| A-6 (same rule in the heart lesson) | medical.heart, step "Call now" | Suspected heart attack needs emergency help now. At sea, send a Mayday when immediate assistance is needed; ongoing crushing chest pain offshore needs immediate assistance. Give your position, symptoms and time of onset, and follow the Coastguard's instructions. | Awaiting reviewer acceptance |
+| A-7 Skipper scenario | scenarios.skipper-heart, step "Communications" | Send a Mayday now. Give your position, the skipper's ongoing crushing chest pain and sweating, and request immediate assistance. Follow Coastguard instructions. | Awaiting reviewer acceptance |
+| A-7 | scenarios.skipper-heart, step "Casualty care" | Half-sitting, aspirin if criteria met, their own spray, AED ready. Start CPR if unresponsive and not breathing normally. | Awaiting reviewer acceptance |
+| A-8 Card: aspirin | qr.heart-stroke, point 2 | Suspected heart attack in an adult: help them chew 300 mg aspirin while help is being arranged if alert, able to swallow and with no known aspirin allergy. Tell the medical adviser about anticoagulants. Stroke: no aspirin and nothing by mouth. | Awaiting reviewer acceptance |
+| A-8 Card: stroke | qr.heart-stroke, point 3 | Stroke FAST. Note time last known well. | Awaiting reviewer acceptance |
+| A-9 Card: call | qr.heart-stroke, point 4 | Suspected heart attack or stroke: contact the Coastguard now. At sea, use Mayday if immediate assistance is needed. Give your position and symptoms. Have the AED ready if available. | Awaiting reviewer acceptance |
+| A-10 Radio licence | help.calls, step "Radio first" | Use marine VHF/DSC for distress where available and in range. For routine UK marine VHF use, hold an appropriate operator certificate, such as the Short Range Certificate, or operate under the direct supervision of a qualified operator. Anyone may use the radio to summon help when life is at risk. A mobile phone is a backup. | Awaiting reviewer acceptance |
+| A-11 q24 | q24, option 2 (answer index unchanged) | If they are alert, can swallow safely and have no known aspirin allergy | Awaiting reviewer acceptance |
+| A-11 | q24 explanation | For an adult with suspected heart attack, help them chew 300 mg aspirin while emergency help is being arranged if these conditions are met. Tell the medical adviser about anticoagulants. Anticoagulant use alone need not delay aspirin. | Awaiting reviewer acceptance |
+| CO editorial | medical.co, step "Act" | The earlier sentence "Ventilation alone does not establish that the compartment is safe." is deleted; the lesson keeps "Ventilation alone does not establish safety." once, at the end. | Awaiting reviewer acceptance |
+| CO editorial | scenarios.co, step "The crew" | Ends: "Stay out until the source has been isolated safely and a competent person has confirmed the atmosphere is safe." | Awaiting reviewer acceptance |
+| CO editorial | qr.co, new point 4 | Stay out until the source has been isolated safely and a competent person has confirmed the atmosphere is safe. | Awaiting reviewer acceptance |
+| Other medicines (B8-03) | kit.category-c, new step "Other medicines" | Other basic-pack medicines listed in Annex 1, column C include pain relief (paracetamol, and ibuprofen or naproxen), loperamide for diarrhoea and a seasickness tablet; aspirin is covered in Heart attack and angina. Annex 7 of the notice gives each medicine's dose, use and common side effects. Check allergies and the casualty's own medicines first, follow Annex 7 and the label, and get radio medical advice if unsure. Paracetamol is dangerous in overdose. Ibuprofen and naproxen can upset the stomach and may worsen asthma. | Awaiting reviewer acceptance |
+| Syllabus matrix (FA-029) | Review pack syllabus matrix | Official RYA numbering: 12 medical assistance by VHF (help.calls, help.medical-advice); 13 preparation for helicopter evacuation (help.helicopter); 14 Category C stores for coded-vessel skippers (kit.category-c). Row 10a keeps hyperventilation. | Awaiting reviewer acceptance |
+
+`tools/check.py` now also fails on a fixed crush time cutoff, on the two-branch call wording ("otherwise contact the Coastguard"), on "CPR if they collapse", and on the deleted CO sentence in medical.co, and requires "whatever the time trapped", "at least annually", "controlled-drugs register", "Annex 7", GTN from ship's stores only on medical advice, the competent-person re-entry line in the CO lesson, scenario and card, and the q24 anticoagulant sentence.
+
 ## Build 9 (content version 9): independent review of build 8
 
-The independent clinical review of build 8 gave a conditional pass. It accepted 65 of the 75 register items (FA-001 to FA-067 and A1 to A8), 15 of the 16 quick-reference cards, 72 of the 73 quiz questions and all 13 illustrations. Three major findings (B8-01 to B8-03) and one minor finding (B8-04) remain before final sign-off. Build 9 applies the corrections below. **Every item in this section is awaiting reviewer acceptance; none is closed.**
+The independent clinical review of build 8 gave a conditional pass. It accepted 65 of FA-001 to FA-067 and all of A1 to A8 (73 of 75 register items), 15 of the 16 quick-reference cards, 72 of the 73 quiz questions and all 13 illustrations. Three major findings (B8-01 to B8-03) and one minor finding (B8-04) remain before final sign-off. Build 9 applies the corrections below. **Every item in this section is awaiting reviewer acceptance; none is closed.**
 
 FA-014 (heart attack and stroke) is reopened and linked to B8-02. FA-029 (syllabus coverage) is reopened and linked to B8-03.
 
@@ -205,4 +235,4 @@ The full register (FA-001 to FA-067, with the before and after text of every cha
 - The hidden `sources` field on each lesson no longer names training organisations. It is metadata for the review and is not shown in the app.
 - Tests cover the new content counts (12 modules, 68 lessons, 72 questions, 16 cards, content version 4), the illustrations, the trainer timing, and a UI journey in English, Greek, German and Arabic. The journey opens the primary survey illustration, Children › CPR and the Choking card on iPhone and iPad.
 
-This version still needs the reviewer to accept build 9 before it is submitted for App Review.
+This version still needs the reviewer to accept build 10 before it is submitted for App Review.

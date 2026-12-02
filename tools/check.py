@@ -52,18 +52,27 @@ FORBIDDEN = ("mayday has gone", "make sure the mayday", "larger than a coin",
              "until the space is ventilated", "until the boat is ventilated", "while pain", "if still painful",
              "recovery position if drowsy", "drowsy: recovery",
              # build 9: unconditional crush release; aspirin delayed for blood thinners
-             "release a trapped limb as quickly as possible", "on blood thinners or unsure")
+             "release a trapped limb as quickly as possible", "on blood thinners or unsure",
+             # build 10: no fixed crush cutoff; no two-branch cardiac/stroke call; CPR trigger is not "collapse"
+             "trapped for less than 15 minutes", "trapped for 15 minutes", "otherwise contact the coastguard",
+             "cpr if they collapse")
 NO_TWO_FINGERS = {"children.choking", "qr.choking"}
 FORBIDDEN_IN = {"assessment.confined": ("take your time",),
                 # build 9 (B8-02): suspected heart attack and stroke never default to Pan-Pan
                 "medical.heart": ("pan-pan",), "medical.stroke": ("pan-pan",),
-                "scenarios.skipper-heart": ("pan-pan",), "qr.heart-stroke": ("pan-pan",)}
+                "scenarios.skipper-heart": ("pan-pan",), "qr.heart-stroke": ("pan-pan",),
+                # build 10: the CO lesson keeps only the final ventilation sentence
+                "medical.co": ("does not establish that the compartment is safe",)}
 # build 9 (B8-03, B8-04): expanded syllabus content that must stay present, and current notice amendments
 REQUIRED_IN = {"medical.breathing": ("hyperventilation", "paper bag"),
                "help.calls": ("short range certificate", "mobile phone is a backup"),
-               "kit.category-c": ("gtn", "pocket mask", "over-the-head", "at least once a year",
-                                  "controlled drugs", "risk assessment", "amendment 5"),
-               "bleeding.trauma": ("15 minutes", "leave them in position")}
+               "kit.category-c": ("gtn", "pocket mask", "over-the-head", "at least annually",
+                                  "controlled-drugs register", "risk assessment", "amendment 5", "annex 7",
+                                  "use gtn from ship's stores only on medical advice"),
+               "bleeding.trauma": ("whatever the time trapped",),
+               "medical.co": ("ventilation alone does not establish safety", "competent person"),
+               "scenarios.co": ("competent person",), "qr.co": ("competent person",),
+               "q24": ("anticoagulant use alone need not delay aspirin",)}
 NOTICE_RE = re.compile(r"(MSN 1905 \(M\+F\)(?! Amendment 5)|MGN 659 \(M\+F\)(?! Amendment 3))")
 EMERGENCY_NUMBER = re.compile(r"\b(112|999)\b")
 
