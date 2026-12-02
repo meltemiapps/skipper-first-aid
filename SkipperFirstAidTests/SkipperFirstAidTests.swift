@@ -193,7 +193,7 @@ final class ContentTests: XCTestCase {
         XCTAssertEqual(english.totalLessons, 68)
         XCTAssertEqual(english.content.questions.count, 73)
         XCTAssertEqual(english.content.quickReference.count, 16)
-        XCTAssertEqual(english.content.version, 10)
+        XCTAssertEqual(english.content.version, 11)
     }
 
     /// Builds 6 and 7: CPR never waits for a call, no "larger than a coin" threshold, no two-finger chest

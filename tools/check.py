@@ -55,23 +55,31 @@ FORBIDDEN = ("mayday has gone", "make sure the mayday", "larger than a coin",
              "release a trapped limb as quickly as possible", "on blood thinners or unsure",
              # build 10: no fixed crush cutoff; no two-branch cardiac/stroke call; CPR trigger is not "collapse"
              "trapped for less than 15 minutes", "trapped for 15 minutes", "otherwise contact the coastguard",
-             "cpr if they collapse")
+             "cpr if they collapse",
+             # build 11: 60 nm is an outer limit, not a qualifying distance
+             "interprets very close to shore as within 60", "interprets as within 60 nautical miles")
 NO_TWO_FINGERS = {"children.choking", "qr.choking"}
 FORBIDDEN_IN = {"assessment.confined": ("take your time",),
                 # build 9 (B8-02): suspected heart attack and stroke never default to Pan-Pan
                 "medical.heart": ("pan-pan",), "medical.stroke": ("pan-pan",),
                 "scenarios.skipper-heart": ("pan-pan",), "qr.heart-stroke": ("pan-pan",),
                 # build 10: the CO lesson keeps only the final ventilation sentence
-                "medical.co": ("does not establish that the compartment is safe",)}
+                "medical.co": ("does not establish that the compartment is safe", "pan-pan"),
+                # build 11: suspected CO with new confusion is an emergency, not Pan-Pan until collapse
+                "scenarios.co": ("pan-pan", "if anyone collapses"), "qr.co": ("pan-pan",)}
 # build 9 (B8-03, B8-04): expanded syllabus content that must stay present, and current notice amendments
 REQUIRED_IN = {"medical.breathing": ("hyperventilation", "paper bag"),
                "help.calls": ("short range certificate", "mobile phone is a backup"),
                "kit.category-c": ("gtn", "pocket mask", "over-the-head", "at least annually",
                                   "controlled-drugs register", "risk assessment", "amendment 5", "annex 7",
+                                  "aspirin 300 mg is marked ra", "outer limit",
                                   "use gtn from ship's stores only on medical advice"),
                "bleeding.trauma": ("whatever the time trapped",),
-               "medical.co": ("ventilation alone does not establish safety", "competent person"),
-               "scenarios.co": ("competent person",), "qr.co": ("competent person",),
+               "medical.co": ("ventilation alone does not establish safety", "competent person",
+                              "get emergency help immediately for sudden confusion"),
+               "scenarios.co": ("competent person", "send a mayday now"),
+               "qr.co": ("competent person", "get emergency help immediately for sudden confusion"),
+               "q59": ("outer limit",),
                "q24": ("anticoagulant use alone need not delay aspirin",)}
 NOTICE_RE = re.compile(r"(MSN 1905 \(M\+F\)(?! Amendment 5)|MGN 659 \(M\+F\)(?! Amendment 3))")
 EMERGENCY_NUMBER = re.compile(r"\b(112|999)\b")

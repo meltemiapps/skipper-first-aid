@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "modules": [
     {
       "id": "assessment",
@@ -1323,7 +1323,7 @@
             },
             {
               "title": "Get help",
-              "body": "Call for medical advice. Anyone who collapsed, is confused, pregnant, a child or has chest pain needs urgent hospital care."
+              "body": "Seek urgent medical advice for suspected CO exposure. Get emergency help immediately for sudden confusion, difficulty breathing, collapse or chest pain. At sea, send a Mayday when immediate assistance is needed. Anyone who collapsed, is confused, pregnant, a child or has chest pain needs urgent hospital care."
             },
             {
               "title": "Prevent it",
@@ -1737,7 +1737,7 @@
           "steps": [
             {
               "title": "When it applies",
-              "body": "In the UK, the MCA notice on ships' medical stores, MSN 1905 (M+F) Amendment 5, sets categories for vessels it applies to. Category C covers harbour vessels and craft staying very close to shore, which the MCA interprets as within 60 nautical miles of a safe haven. For voyages under 60 miles, the owner or skipper assesses whether the vessel counts as very close to shore. Survival craft also carry Category C kits. It is not a universal requirement: non-commercial pleasure vessels not manned by professional crews are excluded, and small commercial vessels working under a code of practice may have their own medical requirements."
+              "body": "In the UK, the MCA notice on ships' medical stores, MSN 1905 (M+F) Amendment 5, sets categories for vessels it applies to. Category C covers harbour vessels and craft staying very close to shore, for which the MCA sets 60 nautical miles from a safe haven as the outer limit. Distance alone does not qualify a vessel: within that limit, the owner or skipper still assesses whether it counts as very close to shore. Survival craft also carry Category C kits. It is not a universal requirement: non-commercial pleasure vessels not manned by professional crews are excluded, and small commercial vessels working under a code of practice may have their own medical requirements."
             },
             {
               "title": "Other categories",
@@ -1753,7 +1753,7 @@
             },
             {
               "title": "Other medicines",
-              "body": "Other basic-pack medicines listed in Annex 1, column C include pain relief (paracetamol, and ibuprofen or naproxen), loperamide for diarrhoea and a seasickness tablet; aspirin is covered in Heart attack and angina. Annex 7 of the notice gives each medicine's dose, use and common side effects. Check allergies and the casualty's own medicines first, follow Annex 7 and the label, and get radio medical advice if unsure. Paracetamol is dangerous in overdose. Ibuprofen and naproxen can upset the stomach and may worsen asthma."
+              "body": "Examples from Annex 1 column C include paracetamol and either ibuprofen or naproxen for pain, loperamide for diarrhoea, and cinnarizine for seasickness. Aspirin 300 mg is marked RA in column C. For carriage, follow the vessel's applicable rules and documented risk assessment. For first aid use, see Heart attack and angina. Check allergies, medicines already taken and the product leaflet. Use Annex 7 and seek radio medical advice if unsure. Avoid taking ibuprofen and naproxen together. Both can upset the stomach and worsen asthma in some people."
             },
             {
               "title": "Pocket mask",
@@ -2157,7 +2157,7 @@
             },
             {
               "title": "Communications",
-              "body": "Pan-Pan for medical advice; Mayday if anyone collapses."
+              "body": "Send a Mayday now. Report suspected carbon monoxide poisoning, how many people were exposed and that one crew member is newly confused. Give your position and follow the Coastguard's instructions."
             },
             {
               "title": "Casualty care",
@@ -3130,15 +3130,15 @@
     {
       "id": "q59",
       "module": "kit",
-      "prompt": "Under MSN 1905 (M+F), Category C medical stores apply to commercial vessels:",
+      "prompt": "Under MSN 1905 (M+F) Amendment 5, Category C medical stores can apply to commercial vessels:",
       "options": [
         "On ocean passages",
-        "Very close to shore, within 60 nautical miles of a safe haven",
+        "Very close to shore, with 60 nautical miles from a safe haven as the outer limit",
         "Only on inland waters",
         "Only to fishing boats"
       ],
       "answer": 1,
-      "explanation": "The MCA interprets very close to shore as within 60 nautical miles of a safe haven. Pleasure vessels not manned by professional crews are excluded; check your flag state and code for your vessel."
+      "explanation": "The MCA treats 60 nautical miles from a safe haven as the outer limit of very close to shore. Distance alone does not qualify a vessel; the owner or skipper still assesses it. Pleasure vessels not manned by professional crews are excluded; check your flag state and code for your vessel."
     },
     {
       "id": "q60",
@@ -3467,7 +3467,8 @@
         "Everyone on deck in fresh air; stop the source if safe; open hatches from a safe position.",
         "Never enter to rescue: ventilation alone does not make it safe. Rescue from outside; entry only by trained, equipped rescuers.",
         "Stay out until the source has been isolated safely and a competent person has confirmed the atmosphere is safe.",
-        "Collapsed, confused, pregnant or child: urgent medical care."
+        "Seek urgent medical advice for suspected CO exposure. Get emergency help immediately for sudden confusion, difficulty breathing, collapse or chest pain. At sea, send a Mayday when immediate assistance is needed.",
+        "Pregnant or a child: urgent medical care."
       ]
     },
     {

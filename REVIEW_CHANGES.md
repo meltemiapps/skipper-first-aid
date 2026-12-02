@@ -1,10 +1,34 @@
-# Review changes: version 1.2 (4) to (10)
+# Review changes: version 1.2 (4) to (11)
 
 This lists how version 1.2 (build 4, content version 4, and build 5, content version 5, which completes FA-054) responds to the independent clinical review of build 3 (29 November 2026). The review had 21 items: findings FA-041 to FA-060, FA-036 (illustrations) and a recommendation for the CPR rhythm trainer.
 
 Every content change below is in `SkipperFirstAid/Resources/content_en.json`. Lessons are referred to by id; `qr.*` are quick-reference cards and `q*` are quiz questions. Each correction was checked against the actual lesson, card and question text, not only against the change register.
 
 Lesson content is in English only. The other 15 languages show the English lessons with a notice, so the content corrections need no translation in this version.
+
+## Build 11 (content version 11): independent review of build 10
+
+The independent clinical review of build 10 accepted:
+- B8-01 (crush), B8-02 with FA-014 (heart attack and stroke) and B8-04 (sources);
+- B8-03 with FA-029, except for one medicines edit;
+- A-1 (heart lesson call), A-2 (stroke clause) and A-4 (shortened FAST card point);
+- the syllabus matrix rows 10a, 12, 13 and 14.
+
+It asked for two edits before final acceptance: the Category C medicines wording (A-3), with the related Q59 clarification, and the carbon monoxide emergency-call instruction. Build 11 makes them. **Every item in this section is awaiting reviewer acceptance; none is closed.**
+
+| Item | Location | New text | Status |
+|---|---|---|---|
+| A-3 Category C medicines | kit.category-c, step "Other medicines" | Examples from Annex 1 column C include paracetamol and either ibuprofen or naproxen for pain, loperamide for diarrhoea, and cinnarizine for seasickness. Aspirin 300 mg is marked RA in column C. For carriage, follow the vessel's applicable rules and documented risk assessment. For first aid use, see Heart attack and angina. Check allergies, medicines already taken and the product leaflet. Use Annex 7 and seek radio medical advice if unsure. Avoid taking ibuprofen and naproxen together. Both can upset the stomach and worsen asthma in some people. | Awaiting reviewer acceptance |
+| Q59 | q59 prompt | Under MSN 1905 (M+F) Amendment 5, Category C medical stores can apply to commercial vessels: | Awaiting reviewer acceptance |
+| Q59 | q59 option 2 (answer index unchanged) | Very close to shore, with 60 nautical miles from a safe haven as the outer limit | Awaiting reviewer acceptance |
+| Q59 | q59 explanation | The MCA treats 60 nautical miles from a safe haven as the outer limit of very close to shore. Distance alone does not qualify a vessel; the owner or skipper still assesses it. Pleasure vessels not manned by professional crews are excluded; check your flag state and code for your vessel. | Awaiting reviewer acceptance |
+| Q59, same pattern | kit.category-c, step "When it applies" | In the UK, the MCA notice on ships' medical stores, MSN 1905 (M+F) Amendment 5, sets categories for vessels it applies to. Category C covers harbour vessels and craft staying very close to shore, for which the MCA sets 60 nautical miles from a safe haven as the outer limit. Distance alone does not qualify a vessel: within that limit, the owner or skipper still assesses whether it counts as very close to shore. Survival craft also carry Category C kits. It is not a universal requirement: non-commercial pleasure vessels not manned by professional crews are excluded, and small commercial vessels working under a code of practice may have their own medical requirements. | Awaiting reviewer acceptance |
+| CO scenario | scenarios.co, step "Communications" | Send a Mayday now. Report suspected carbon monoxide poisoning, how many people were exposed and that one crew member is newly confused. Give your position and follow the Coastguard's instructions. | Awaiting reviewer acceptance |
+| CO lesson | medical.co, step "Get help" | Seek urgent medical advice for suspected CO exposure. Get emergency help immediately for sudden confusion, difficulty breathing, collapse or chest pain. At sea, send a Mayday when immediate assistance is needed. Anyone who collapsed, is confused, pregnant, a child or has chest pain needs urgent hospital care. | Awaiting reviewer acceptance |
+| CO card | qr.co, point 5 | Seek urgent medical advice for suspected CO exposure. Get emergency help immediately for sudden confusion, difficulty breathing, collapse or chest pain. At sea, send a Mayday when immediate assistance is needed. | Awaiting reviewer acceptance |
+| CO card | qr.co, new point 6 | Pregnant or a child: urgent medical care. | Awaiting reviewer acceptance |
+
+`tools/check.py` now also fails on Pan-Pan anywhere in the carbon monoxide lesson, scenario or card, on "if anyone collapses" in the CO scenario, and on the old "interprets ... as within 60" wording, and requires the CO threshold sentence in the lesson and card, "Send a Mayday now" in the scenario, "Aspirin 300 mg is marked RA", and "outer limit" in the lesson and Q59.
 
 ## Build 10 (content version 10): independent review of build 9
 
@@ -235,4 +259,4 @@ The full register (FA-001 to FA-067, with the before and after text of every cha
 - The hidden `sources` field on each lesson no longer names training organisations. It is metadata for the review and is not shown in the app.
 - Tests cover the new content counts (12 modules, 68 lessons, 72 questions, 16 cards, content version 4), the illustrations, the trainer timing, and a UI journey in English, Greek, German and Arabic. The journey opens the primary survey illustration, Children › CPR and the Choking card on iPhone and iPad.
 
-This version still needs the reviewer to accept build 10 before it is submitted for App Review.
+This version still needs the reviewer to accept build 11 before it is submitted for App Review.
