@@ -7,11 +7,13 @@ An open-source iPhone and iPad app for revising marine first aid: assessing a ca
 >
 > It is a revision aid only, not a substitute for a certified first aid course or medical advice. **In an emergency, call for help first** (VHF channel 16 / DSC, 112 or 999).
 
+The lesson content has been through independent clinical review. The guidance it is based on is listed in [SOURCES.md](SOURCES.md).
+
 Website: https://meltemiapps.co.uk/skipper-first-aid/ · [Privacy policy](https://meltemiapps.co.uk/skipper-first-aid/privacy/) · [Support](https://meltemiapps.co.uk/skipper-first-aid/support/) (support@meltemiapps.co.uk)
 
 ## Content status
 
-English lesson content is awaiting review by a qualified first aider; do not rely on it for real emergencies. Corrections with a source are welcome (see [CONTRIBUTING.md](CONTRIBUTING.md)).
+Corrections with a source are welcome (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## Features
 
