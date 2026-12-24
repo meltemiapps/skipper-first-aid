@@ -1,5 +1,7 @@
 # Skipper First Aid Study Guide
 
+**Coming soon to the App Store.** Website: [meltemiapps.co.uk/skipper-first-aid](https://meltemiapps.co.uk/skipper-first-aid/)
+
 An open-source iPhone and iPad app for revising marine first aid: assessing a casualty, CPR, drowning, cold water and hypothermia, bleeding, burns, injuries, medical emergencies and calling for help at sea.
 
 > [!IMPORTANT]
